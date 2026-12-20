@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>음향 입문: 양자화와 디더링을 쉽게 이해하기 | DAWBEAR</title><meta name="description" content="작아지며 끝나는 피아노를 16비트로 줄일 때는 디더를 어디서 넣는지 확인하세요. 플러그인과 내보내기 창 양쪽에서 켜기 쉬운 옵션입니다."><link rel="icon" href="/dawbear/bear.svg">
+
+<link rel="canonical" href="https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-quantization-dithering.html">
+<meta property="og:title" content="음향 입문: 양자화와 디더링을 쉽게 이해하기 | DAWBEAR"><meta property="og:description" content="작아지며 끝나는 피아노를 16비트로 줄일 때는 디더를 어디서 넣는지 확인하세요. 플러그인과 내보내기 창 양쪽에서 켜기 쉬운 옵션입니다."><meta property="og:type" content="article"><meta property="og:url" content="https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-quantization-dithering.html"><meta property="og:site_name" content="DAWBEAR">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"음향 입문: 양자화와 디더링을 쉽게 이해하기","url":"https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-quantization-dithering.html","description":"작아지며 끝나는 피아노를 16비트로 줄일 때는 디더를 어디서 넣는지 확인하세요. 플러그인과 내보내기 창 양쪽에서 켜기 쉬운 옵션입니다.","inLanguage":"ko-KR","headline":"음향 입문: 양자화와 디더링을 쉽게 이해하기","author":{"@type":"Person","name":"xaeu","url":"https://dubeeubbee.github.io/dawbear/p/blog-page.html#author-xaeu"},"datePublished":"2026-06-17T06:01:42-07:00","dateModified":"2026-12-15T11:48:20-08:00","mainEntityOfPage":"https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-quantization-dithering.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dubeeubbee.github.io/dawbear/"},{"@type":"ListItem","position":2,"name":"음향 입문","item":"https://dubeeubbee.github.io/dawbear/p/sound-basics.html"},{"@type":"ListItem","position":3,"name":"음향 입문: 양자화와 디더링을 쉽게 이해하기","item":"https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-quantization-dithering.html"}]}]}</script>
+<link rel="stylesheet" href="/dawbear/_astro/Shell.ChC6Tknf.css">
+<link rel="stylesheet" href="/dawbear/_astro/_..DKMLfDm2.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<header class="mast"><div class="wrap topbar"><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
+<nav aria-label="주 메뉴"><a href="/dawbear/">홈</a><a href="/dawbear/p/curriculum.html">전체 강의</a><a href="/dawbear/#lab">실습실</a><a href="/dawbear/p/blog-page.html">소개</a></nav>
+<div class="actions"><form action="/dawbear/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/dawbear/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
+</div></header>
+<main id="main" class="wrap">
+<div class="reader">
+<article>
+<div class="head">
+<nav aria-label="현재 위치"><a href="/dawbear/">홈</a><span>›</span><a href="/dawbear/p/sound-basics.html">음향 입문</a><span>›</span><b>64강</b></nav>
+<h1>음향 입문: 양자화와 디더링을 쉽게 이해하기</h1>
+<div class="by"><a href="/dawbear/p/blog-page.html#author-xaeu"><img src="/dawbear/bear.svg" alt="" width="26" height="25"> xaeu</a><span><time datetime="2026-06-17T06:01:42-07:00">2026. 6. 17.</time> 발행</span><span><time datetime="2026-12-15T11:48:20-08:00">2026. 12. 16.</time> 수정</span><button id="save" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg><span>저장</span></button></div>
+
+
+</div>
+<details class="smalltoc"><summary>이 페이지의 목차</summary><a href="#dbx-beginner-1">조용한 꼬리에서 드러나는 숫자 단계</a><a href="#dbx-beginner-2">마지막 감소 지점 하나를 찾기</a><a href="#dbx-beginner-3">손실 압축 파일은 다른 갈래다</a><a href="#dbx-beginner-4">노이즈 셰이핑은 분포를 바꾼다</a><a href="#dbx-misconception">디더는 잡음을 지워 줄까</a><a href="#dbx-practice">마지막 비트 깊이 변환은 어디서 할까?</a><a href="#dbx-references">참고한 자료</a><a href="#db-head-15">아주 작은 음이 반올림만으로 사라지는 이유</a></details>
+<div class="copy"><p class="dbx-beginner-opening">작아지며 끝나는 피아노를 16비트로 줄일 때는 디더를 어디서 넣는지 확인하세요. 플러그인과 내보내기 창 양쪽에서 켜기 쉬운 옵션입니다.</p>
+<p class="dbx-beginner-opening">잔잔하게 사라지는 믹스를 16비트로 내보내며 디더를 켜야 할지 고민된다면, 모든 음량 처리가 끝난 마지막 비트뎁스 감소 지점에서 한 번만 적용하세요.</p>
+<p class="dbx-beginner-opening">디더는 잡음을 없애는 마법이 아니라 아주 작은 무작위 신호를 더해 조용한 부분의 규칙적인 양자화 오차가 거친 왜곡처럼 붙는 일을 줄이는 방법입니다.</p>
+<section aria-labelledby="dbx-beginner-1" class="dbx-beginner-section"><h2 id="dbx-beginner-1">조용한 꼬리에서 드러나는 숫자 단계</h2>
+<p>계산 중인 세밀한 값을 더 적은 고정소수점 단계로 옮기면 가장 가까운 값으로 반올림되면서 차이가 생깁니다. 낮은 레벨의 페이드처럼 신호가 단계 사이를 천천히 지나면 그 차이가 신호와 규칙적으로 엮일 수 있습니다.</p>
+<p>디더는 그 규칙성을 흐트러뜨려 오차가 한결 일정한 잡음처럼 퍼지게 합니다. 잡음 바닥은 조금 올라갈 수 있으므로 많이 넣을수록 좋다는 조절이 아닙니다.</p>
+</section><section aria-labelledby="dbx-beginner-2" class="dbx-beginner-section"><h2 id="dbx-beginner-2">마지막 감소 지점 하나를 찾기</h2>
+<p>샘플레이트 변환, 게인, 페이드, 리미팅이 남아 있다면 디더를 미룹니다. 모든 크기 변화가 끝난 뒤 목적지가 요구하는 고정소수점 비트뎁스로 줄일 때 알고리즘 하나를 선택합니다.</p>
+<p>이미 디더된 16비트 파일을 다시 처리하거나 같은 출력 경로에서 여러 디더를 동시에 켜면 정보가 늘지 않고 잡음만 겹칠 수 있습니다. 가능하면 보존한 고해상도 원본에서 새 전달본을 만듭니다.</p>
+</section><section aria-labelledby="dbx-beginner-3" class="dbx-beginner-section"><h2 id="dbx-beginner-3">손실 압축 파일은 다른 갈래다</h2>
+<p>엠피스리 형식(MP3) 같은 손실 압축은 16비트 고정소수점 파일과 같은 형식이 아닙니다. 압축 전달본을 만들기 위해 먼저 16비트 중간 파일을 의무적으로 거칠 필요는 없으며, 보존한 고품질 펄스 부호 변조(PCM)에서 별도 갈래로 만듭니다.</p>
+</section><section aria-labelledby="dbx-beginner-4" class="dbx-beginner-section"><h2 id="dbx-beginner-4">노이즈 셰이핑은 분포를 바꾼다</h2>
+<p>노이즈 셰이핑은 양자화 잡음의 주파수 분포를 바꾸는 선택이며 잡음 전체를 삭제하지 않습니다. 최종 샘플레이트와 뒤따르는 압축·재생 조건을 모른다면 한 방식이 늘 더 조용하다고 말할 수 없습니다.</p>
+</section><aside aria-labelledby="dbx-misconception" class="dbx-misconception"><h2 id="dbx-misconception">디더는 잡음을 지워 줄까</h2><p>디더는 작은 잡음을 더해 규칙적인 양자화 오차를 덜 거슬리는 형태로 바꾸며 잡음 자체를 없애지는 않습니다.</p></aside><section aria-labelledby="dbx-practice" class="dbx-practice"><h2 id="dbx-practice">마지막 비트 깊이 변환은 어디서 할까?</h2><ol><li>종이에 작업 중 원본, 샘플레이트 변환, 게인과 리미터, 비트뎁스 감소, 최종 파일을 순서대로 적습니다.</li><li>각 단계 옆에 파일의 샘플레이트와 비트뎁스가 유지되는지 또는 바뀌는지 표시합니다.</li><li>마지막으로 비트뎁스가 줄어드는 한 칸에만 디더라고 적습니다.</li><li>엠피스리 형식 전달본이 필요하다면 고품질 펄스 부호 변조 원본에서 갈라지는 별도 화살표를 그립니다.</li></ol>
+<p>마지막 볼륨 조정과 파일 변환을 종이에 순서대로 놓고 비트 깊이가 줄어드는 곳을 표시합니다. 최종 변환 뒤에 다시 페이드를 걸 계획은 없는지도 보세요.</p>
+<p class="dbx-listen-cue">디더 위치 뒤에 다시 게인이나 리미터가 놓이지 않는지, 같은 파일에 두 번 표시하지 않았는지 살펴봅니다.</p><aside class="dbx-safety-note">실제 파일을 덮어쓰지 않고 종이 또는 프로젝트 사본의 흐름만 점검합니다.</aside></section><details class="dbx-deep-dive"><summary>낮은 레벨의 양자화 오차, 삼각 분포 디더, 노이즈 셰이핑과 최종 출력 순서</summary><div class="dbx-deep-dive-body"><h2 id="dawbear-section-1">양자화 오류가 신호와 묶여 왜곡이 되는 경우</h2><p>24비트 정수 또는 32비트 부동소수점 계산 결과를 16비트 정수로 줄이면서 디더 없이 단순 절삭하면 16비트 양자화 간격보다 작은 정보가 버려집니다. 신호 레벨이 낮고 페이드가 코드 경계를 천천히 지날 때 오차열이 신호와 상관되어 반복 패턴을 만들 수 있습니다. 이를 “16비트는 항상 지직거림이 생긴다”고 일반화하지 말고, 특정한 저레벨 조건에서 분석합니다.</p><p>양자화 잡음 모델은 반올림 방식, 신호 진폭, 디더 유무에 달려 있습니다. 풀스케일 사인파의 이상적 신호대잡음비(SNR) 식과 페이드 테일의 상관된 오류는 같은 실험이 아닙니다.</p><div class="dawbear-table-wrap" style="overflow-x:auto;"><table class="dawbear-readable-table dbx-dither-gates"><caption>워드 길이 변화와 디더 판단 기준</caption><thead><tr><th scope="col">변환</th><th scope="col">오류 성격</th><th scope="col">다음 단계</th></tr></thead><tbody><tr><td>24비트 PCM 그대로 복사 · 게인·처리 없음</td><td>새 워드 길이 감소 없음</td><td>새 디더 불필요</td></tr><tr><td>24비트/부동소수점→16비트 정수</td><td>양자화 왜곡 후보</td><td>한 번 디더 검토</td></tr><tr><td>16비트 디더 적용본을 고정밀도로 처리한 뒤 재저장</td><td>기존 디더와 처리 영향</td><td>다시 정수화하는 지점과 원본 이력을 검토</td></tr><tr><td>PCM→MP3</td><td>지각 기반 손실 압축</td><td>16-bit 디더를 자동 전제하지 않음</td></tr></tbody></table></div><h2 id="dawbear-section-2">디더가 잡음을 더해 오류 상관을 끊는 원리</h2><p>삼각 확률 밀도 함수(TPDF) 디더를 더하면 각 샘플의 양자화 결정이 원래 신호와 덜 규칙적으로 연결됩니다. 노이즈 플로어는 조금 올라가지만 저레벨 고조파 왜곡과 변조를 줄일 수 있습니다. 어도비 오디션(Adobe Audition)도 낮은 비트 심도로 변환할 때 디더가 양자화 왜곡을 잡음으로 바꾸는 역할을 설명합니다.</p><p>디더 적용량과 분포는 알고리즘 사양에 따릅니다. “더 많이 넣으면 더 부드럽다”는 노브가 아니며, 서로 다른 플러그인의 디더를 동시에 켜지 않습니다. 최종 리미터 또는 내보내기 단계 가운데 실제 마지막 워드 길이 감소 지점을 하나 정합니다.</p><h2 id="dawbear-section-3">최종 정수 PCM 워드 길이 축소 지점을 한 곳만 찾기</h2><p>마스터링과 추가 편집이 남아 있다면 원본 샘플레이트의 24비트 정수 또는 32비트 부동소수점 사본을 보존하고 디더를 미룹니다. 목적지가 16비트 PCM을 명시했을 때 마지막 게인 변화 처리 뒤에서 <strong>최종 비트 심도 축소</strong>와 디더를 한 번 수행합니다.</p><ol class="dbx-single-dither-pass">
+<li>원본 파일의 비트 심도와 이미 적용된 처리 이력을 확인합니다.</li>
+<li>목적지가 정수 16비트 PCM인지, 코덱 전달본인지 구분합니다.</li>
+<li>샘플레이트 변환과 게인 조정/리미팅을 먼저 끝냅니다.</li>
+<li>정수 PCM 워드 길이를 줄이는 마지막 출력에서 디더 알고리즘 하나만 선택합니다.</li>
+<li>결과를 다시 열어 헤더 비트 심도와 잡음 바닥, 클리핑을 확인합니다.</li>
+</ol><p>Apple Logic도 24-bit 녹음을 16-bit 파일로 렌더할 때 디더를 권고하고 같은 오디오 신호를 여러 번 디더하지 말라고 명시합니다.</p><h2 id="dawbear-section-4">노이즈 셰이핑을 샘플레이트·재생 체인 조건으로 제한하기</h2><p><strong>노이즈 셰이핑</strong>은 디더/양자화 잡음의 스펙트럼 분포를 바꿔 덜 민감한 대역으로 더 많은 에너지를 옮기는 선택입니다. 총 잡음을 없애는 것이 아니며, 납품 샘플레이트, 목표 대역폭, 후단 샘플레이트 변환이나 손실 코덱, 청취자와 음원에 따라 결과가 달라집니다.</p><dl>
+<dt>평탄형/TPDF 후보</dt><dd>예측 가능한 광대역 잡음과 후속 처리 호환성을 우선할 때입니다.</dd>
+<dt>노이즈 셰이핑형 후보</dt><dd>최종 PCM 납품본이고 이후 SRC·EQ·코덱이 없으며 해당 알고리즘을 비교 청취·측정할 때입니다.</dd>
+<dt>보류</dt><dd>후속 마스터링, 샘플레이트 변경, 확인되지 않은 인코더 또는 이미 노이즈 셰이핑 디더를 적용한 원본이 있을 때입니다.</dd>
+</dl><p>Apple POW-r 문서의 노이즈 셰이핑 옵션은 알고리즘별 스펙트럼 차이를 보여 주지만 어느 음원에나 한 번호가 최선이라고 하지 않습니다. 내보낸 파일의 스펙트럼과 후단 사양을 함께 봅니다.</p><h2 id="dawbear-section-5">이미 디더된 파일과 손실 인코딩 경로 보호하기</h2><p>이미 디더를 적용한 16비트 파일을 다시 16비트로 저장하면서 게인, EQ 또는 리미터가 없다면 새 디더를 더할 이유가 없습니다. 처리 뒤 다시 워드 길이를 줄여야 한다면 원본 이력과 누적 잡음을 검토하고 가능한 한 원래의 고해상도 마스터에서 새 납품본을 만듭니다.</p><p>MP3는 고정 16-bit PCM 컨테이너가 아니라 손실 코덱 비트스트림입니다. Logic Pro 문서처럼 MP3 인코딩용 PCM은 디더링 전에 별도 경로에서 사용될 수 있습니다. MP3를 만들기 위해 먼저 16-bit 디더 중간 파일을 의무적으로 만들지 않습니다.</p><h2 id="dawbear-section-6">페이드 테일을 16-bit 세 방식으로 분석하는 오류 스펙트럼 실습</h2><p>−60 dBFS에서 −120 dBFS로 페이드하는 997 Hz 사인파를 부동소수점 원본으로 만듭니다. A는 디더 없이 16비트로 절삭하고, B는 TPDF 디더를 한 번 적용한 뒤 16비트로 양자화합니다. C는 B에 <strong>같은 분포의 독립적인 새 무작위 디더</strong>를 더해 다시 16비트로 양자화합니다. 같은 잡음 샘플열을 그대로 두 번 더하는 실험과 구분하고 시드·반올림 규칙을 남깁니다. 재생 볼륨을 올려 듣기보다 오프라인 파형·오차 스펙트럼·RMS 잡음을 분석합니다.</p><ul>
+<li>A에서 고조파처럼 나타나는 오차가 페이드와 함께 어떻게 변하는지 봅니다.</li>
+<li>B에서 톤성 오차가 줄고 광대역 노이즈 플로어가 일정해지는지 확인합니다.</li>
+<li>C가 B보다 정보가 늘지 않고 잡음만 누적되는지 계산합니다.</li>
+<li>노이즈 셰이핑 후보가 있다면 샘플레이트와 스펙트럼 위치를 함께 저장합니다.</li>
+</ul><p>오류 계산에서는 원본과 A·B·C의 시작 샘플·길이·샘플레이트를 맞추고 <strong>정규화나 레벨 매칭을 하지 않습니다.</strong> 각 양자화본에서 동일한 부동소수점 원본을 빼야 실제 오차와 누적 잡음량을 비교할 수 있습니다. 별도로 청취할 사본만 낮은 재생 음량으로 준비합니다. 원본·정수화 지점·알고리즘·적용 횟수·평탄/노이즈 셰이핑 여부·오차 그래프를 함께 기록합니다.</p><p><strong>오프라인 계산 예:</strong> 48 kHz·6초·997 Hz, −60→−120 dBFS 페이드와 시드 20261027의 독립 TPDF를 사용하면 아래 코드에서 오차 RMS는 A 약 −97.38, B 약 −96.32, C 약 −93.30 dBFS입니다. 이 계산의 두 번째 디더 단계는 B보다 약 3.02 dB의 잡음을 더합니다. A의 낮은 RMS 숫자만으로 더 좋다고 판단하지 말고 신호와 엮인 오차도 구분합니다. 실제 녹음·청취 결과가 아닌 NumPy 수치 계산이며, 재생하지 않고 실행할 수 있습니다.</p><pre style="white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;font-size:0.9em;"><code>import numpy as np
+fs = 48000
+t = np.arange(fs * 6) / fs
+x = 10**(np.linspace(-60, -120, len(t))/20)
+x = x * np.sin(2*np.pi*997*t)
+q = 2**-15
+rng = np.random.default_rng(20261027)
+def tpdf():
+    u = rng.uniform(-.5, .5, len(t))
+    v = rng.uniform(-.5, .5, len(t))
+    return (u + v) * q
+A = np.trunc(x/q) * q
+B = np.rint((x + tpdf())/q) * q
+C = np.rint((B + tpdf())/q) * q
+for name, y in [("A", A), ("B", B), ("C", C)]:
+    rms = np.sqrt(np.mean((y-x)**2))
+    print(name, round(20*np.log10(rms), 2))</code></pre><h2 id="dawbear-section-7">디더 자주 묻는 질문과 DAW 변환 1차 자료</h2><h3>24-bit 파일을 24-bit로 저장할 때도 디더가 필요한가요?</h3><p>실제 워드 길이 축소가 없다면 새 디더를 자동으로 넣지 않습니다. 처리 정밀도와 출력 형식을 먼저 확인합니다.</p><h3>노이즈 셰이핑은 항상 더 조용한가요?</h3><p>대역 분포를 바꿀 뿐 총 오류를 없애지 않습니다. 최종 샘플레이트와 후속 코덱 조건에서 확인합니다.</p><p>관련 강의에서는 비트 심도·샘플레이트·파일 형식과 최종 내보내기에서 디더가 필요한 위치를 이어서 확인합니다.</p><p>DAW 개발자 1차 자료입니다.</p><figure class="dawbear-deterministic-figure" data-asset-sha256="cae103bc4f5dd1a4a2bc967de0db3c1c134fb54b6dc15bbc2b38b09aee1948e6" data-sound-media-key="sound-zero-media:SB-064:F01"><img alt="연속 파형이 양자화 계단으로 옮겨지는 오차와 디더로 오차가 비상관화되는 개념도" class="dbx-p0-clean-svg" data-dbx-public-asset-sha256="c763cc2b1ca8924a70befd6028b39382aeba32fe84b50db6631791948cb2cbe5" decoding="async" height="900" loading="lazy" src="/dawbear/media/c763cc2b1ca8924a70befd6028b39382aeba32fe84b50db6631791948cb2cbe5.svg" width="1600"/><figcaption>그래프는 간단한 사인파를 유한 계단으로 반올림한 계산 예입니다. 디더는 오차를 0으로 만드는 기능이 아니며 소음 형태로 비상관화합니다.</figcaption></figure></div></details>
+<section aria-labelledby="dbx-references" class="dbx-references"><h2 id="dbx-references">참고한 자료</h2>
+<ul class="dbx-source-list"><li><a href="/dawbear/2026/06/sound-basics-bit-depth.html">고정 PCM의 비트 심도</a></li><li><a href="/dawbear/2026/06/sound-basics-export-settings.html">순서가 정해진 내보내기 절차</a></li><li><a href="/dawbear/2026/06/sound-basics-wav-aiff-mp3.html">PCM 컨테이너와 MP3 코덱</a></li></ul>
+<ul class="dbx-source-list"><li><a href="https://support.apple.com/en-nz/guide/logicpro/lgcp44da971f/10.7/mac/11.0">Apple Logic Pro dithering algorithms</a></li><li><a href="https://support.apple.com/en-ph/guide/logicpro/lgcpb7e35135/10.7/mac/11.0">Apple Logic PCM bounce options</a></li><li><a href="https://helpx.adobe.com/audition/desktop/editing-audio-files/converting-sample-types.html">Adobe Audition lower-bit-depth conversion</a></li><li><a href="https://support.apple.com/en-gb/guide/logicpro/lgcp8314da07/10.7/mac/11.0">Apple Logic MP3 encoding path</a></li></ul>
+</section>
+<section id="dbx-lab-quantize-quiet-cycle"><h2 id="db-head-15">아주 작은 음이 반올림만으로 사라지는 이유</h2><ol><li>종이에 0, 0.4, 0, −0.4를 세 번 반복해 씁니다. 정수 한 칸이 저장할 수 있는 가장 작은 간격이라고 가정하세요.</li><li>가장 가까운 정수로 반올림하면 전부 0입니다. 이번에는 0.4에 0.2를 더한 경우와 0.2를 뺀 경우를 따로 반올림해 보세요.</li><li>결과는 1과 0입니다. 작은 흔들림이 경계를 넘길 수 있죠. 실제 디더는 일정한 값을 번갈아 넣는 대신 적절한 무작위 잡음으로 오차의 반복을 줄입니다.</li></ol></section>
+<nav aria-label="음향 입문 이어 읽기" class="dbx-course-links"><ul><li><span>이전 강의</span> <a href="/dawbear/2026/06/sound-basics-bit-depth.html">비트뎁스란 무엇인가</a></li><li><span>다음 강의</span> <a href="/dawbear/2026/06/sound-basics-buffer-size-latency.html">버퍼 사이즈와 레이턴시</a></li><li><span>전체 과정</span> <a href="/dawbear/p/sound-basics.html">음향 입문 전체 강의</a></li></ul></nav></div>
+<div class="pager"><a href="/dawbear/2026/06/sound-basics-bit-depth.html"><small>← 이전 강의</small>음향 입문: 비트뎁스란 무엇인가</a><a href="/dawbear/2026/06/sound-basics-buffer-size-latency.html"><small>다음 강의 →</small>음향 입문: 버퍼 사이즈와 레이턴시</a></div>
+</article>
+<aside class="toc"><b>이 강의의 목차</b><nav><a href="#dbx-beginner-1">조용한 꼬리에서 드러나는 숫자 단계</a><a href="#dbx-beginner-2">마지막 감소 지점 하나를 찾기</a><a href="#dbx-beginner-3">손실 압축 파일은 다른 갈래다</a><a href="#dbx-beginner-4">노이즈 셰이핑은 분포를 바꾼다</a><a href="#dbx-misconception">디더는 잡음을 지워 줄까</a><a href="#dbx-practice">마지막 비트 깊이 변환은 어디서 할까?</a><a href="#dbx-references">참고한 자료</a><a href="#db-head-15">아주 작은 음이 반올림만으로 사라지는 이유</a></nav>
+<a href="#top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"></path></svg>맨 위로</a></aside></div>
+</main>
+<footer class="foot"><div class="wrap"><div><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/dawbear/p/blog-page.html">소개</a><a href="/dawbear/p/blog-page_31.html">문의</a><a href="/dawbear/p/blog-page_563.html">개인정보처리방침</a><a href="/dawbear/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
+<script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
+<script type="module" src="/dawbear/_astro/_...slug_.astro_astro_type_script_index_0_lang.DlVH31xc.js"></script>

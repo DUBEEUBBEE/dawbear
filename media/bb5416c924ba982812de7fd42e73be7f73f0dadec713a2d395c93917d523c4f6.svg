@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img">
+<title>모노 체크, 극성 반전, 샘플 단위 이동으로 콤 필터링을 확인하는 DAW 화면 이미지</title>
+<desc>지연값을 숨긴 콤 필터 blind 카드. 모노 체크, 극성 반전, 샘플 단위 이동으로 콤 필터링을 확인하는 DAW 화면 이미지</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06111f"/><stop offset="1" stop-color="#172554"/></linearGradient>
+<marker id="cyanArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#67e8f9"/></marker>
+<marker id="amberArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fbbf24"/></marker>
+<marker id="redArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fb7185"/></marker>
+<style>
+text{font-family:"Apple SD Gothic Neo","Noto Sans KR",sans-serif}.title{font-size:42px;font-weight:850;fill:#f8fafc}.label{font-size:23px;font-weight:800;fill:#f8fafc}.small{font-size:20px;font-weight:700;fill:#dbeafe}.micro{font-size:18px;font-weight:680;fill:#cbd5e1}.formula{font-size:30px;font-weight:850;fill:#a5f3fc}.mobile-title{font-size:36px;font-weight:850;fill:#f8fafc}.mobile-label{font-size:24px;font-weight:800;fill:#f8fafc}.mobile-small{font-size:21px;font-weight:700;fill:#dbeafe}.mobile-micro{font-size:18px;font-weight:680;fill:#cbd5e1}.mobile-formula{font-size:28px;font-weight:850;fill:#a5f3fc}
+</style></defs>
+<rect width="1536" height="864" fill="url(#bg)"/>
+<rect x="28" y="28" width="1480" height="808" rx="28" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="58" y="88" class="title" text-anchor="start"><tspan x="58" dy="0">지연값을 숨긴 콤 필터 blind 카드</tspan></text>
+<rect x="60" y="160" width="250" height="160" rx="16" fill="#102a43" stroke="#60a5fa" stroke-width="2"/>
+<text x="185" y="247" class="label" text-anchor="middle"><tspan x="185" dy="0">A 원본</tspan></text>
+<rect x="330" y="160" width="250" height="160" rx="16" fill="#32275c" stroke="#a78bfa" stroke-width="2"/>
+<text x="455" y="247" class="label" text-anchor="middle"><tspan x="455" dy="0">B 지연 합산</tspan></text>
+<line x1="310" y1="240" x2="330" y2="240" stroke="#67e8f9" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<line x1="580" y1="240" x2="680" y2="240" stroke="#67e8f9" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<rect x="680" y="150" width="796" height="180" rx="16" fill="#172033" stroke="#64748b" stroke-width="2"/>
+<text x="1078" y="247" class="label" text-anchor="middle"><tspan x="1078" dy="0">지연값 숨김</tspan></text>
+<rect x="60" y="370" width="340.5" height="150" rx="16" fill="#3b2e12" stroke="#fbbf24" stroke-width="2"/>
+<text x="230.25" y="452" class="label" text-anchor="middle"><tspan x="230.25" dy="0">0.5 ms</tspan></text>
+<rect x="418.5" y="370" width="340.5" height="150" rx="16" fill="#3b2e12" stroke="#fbbf24" stroke-width="2"/>
+<text x="588.75" y="452" class="label" text-anchor="middle"><tspan x="588.75" dy="0">1 ms</tspan></text>
+<rect x="777" y="370" width="340.5" height="150" rx="16" fill="#3b2e12" stroke="#fbbf24" stroke-width="2"/>
+<text x="947.25" y="452" class="label" text-anchor="middle"><tspan x="947.25" dy="0">2 ms</tspan></text>
+<rect x="1135.5" y="370" width="340.5" height="150" rx="16" fill="#3b2e12" stroke="#fbbf24" stroke-width="2"/>
+<text x="1305.75" y="452" class="label" text-anchor="middle"><tspan x="1305.75" dy="0">5 ms</tspan></text>
+<rect x="60" y="560" width="460" height="95" rx="16" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="290" y="614.5" class="label" text-anchor="middle"><tspan x="290" dy="0">20회 무작위</tspan></text>
+<rect x="538" y="560" width="460" height="95" rx="16" fill="#143a33" stroke="#34d399" stroke-width="2"/>
+<text x="768" y="614.5" class="label" text-anchor="middle"><tspan x="768" dy="0">정답률 기록</tspan></text>
+<rect x="1016" y="560" width="460" height="95" rx="16" fill="#3a1f24" stroke="#fb7185" stroke-width="2"/>
+<text x="1246" y="614.5" class="label" text-anchor="middle"><tspan x="1246" dy="0">파형을 보기 전에 답하기</tspan></text>
+<rect x="60" y="675" width="699" height="70" rx="16" fill="#172033" stroke="#64748b" stroke-width="2"/>
+<text x="409.5" y="717" class="label" text-anchor="middle"><tspan x="409.5" dy="0">Δf: 2000 Hz · 1000 Hz · 500 Hz · 200 Hz</tspan></text>
+<rect x="777" y="675" width="699" height="70" rx="16" fill="#172033" stroke="#64748b" stroke-width="2"/>
+<text x="1126.5" y="717" class="label" text-anchor="middle"><tspan x="1126.5" dy="0">첫 notch: 1000 Hz · 500 Hz · 250 Hz · 100 Hz</tspan></text>
+<rect x="60" y="755" width="1416" height="65" rx="16" fill="#3b2e12" stroke="#fbbf24" stroke-width="2"/>
+<text x="768" y="794.5" class="label" text-anchor="middle"><tspan x="768" dy="0">첫 notch = 1/(2τ): 같은 레벨·같은 polarity 이상적 합산</tspan></text>
+</svg>

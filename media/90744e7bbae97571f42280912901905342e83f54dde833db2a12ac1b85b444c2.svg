@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img">
+<title>두 마이크 파형을 나란히 비교해 상쇄와 정렬 차이를 보여 주는 DAW 이미지</title>
+<desc>파형 봉우리는 출발점이지 정답이 아니다. 두 마이크 파형을 나란히 비교해 상쇄와 정렬 차이를 보여 주는 DAW 이미지</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06111f"/><stop offset="1" stop-color="#172554"/></linearGradient>
+<marker id="cyanArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#67e8f9"/></marker>
+<marker id="amberArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fbbf24"/></marker>
+<marker id="redArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fb7185"/></marker>
+<style>
+text{font-family:"Apple SD Gothic Neo","Noto Sans KR",sans-serif}.title{font-size:42px;font-weight:850;fill:#f8fafc}.label{font-size:23px;font-weight:800;fill:#f8fafc}.small{font-size:20px;font-weight:700;fill:#dbeafe}.micro{font-size:18px;font-weight:680;fill:#cbd5e1}.formula{font-size:30px;font-weight:850;fill:#a5f3fc}.mobile-title{font-size:36px;font-weight:850;fill:#f8fafc}.mobile-label{font-size:24px;font-weight:800;fill:#f8fafc}.mobile-small{font-size:21px;font-weight:700;fill:#dbeafe}.mobile-micro{font-size:18px;font-weight:680;fill:#cbd5e1}.mobile-formula{font-size:28px;font-weight:850;fill:#a5f3fc}
+</style></defs>
+<rect width="1536" height="864" fill="url(#bg)"/>
+<rect x="28" y="28" width="1480" height="808" rx="28" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="58" y="88" class="title" text-anchor="start"><tspan x="58" dy="0">파형 봉우리는 출발점이지 정답이 아니다</tspan></text>
+<rect x="70" y="160" width="300" height="160" rx="16" fill="#102a43" stroke="#60a5fa" stroke-width="2"/>
+<text x="220" y="247" class="label" text-anchor="middle"><tspan x="220" dy="0">마이크 A 파형</tspan></text>
+<rect x="400" y="160" width="1066" height="160" rx="16" fill="#071d30" stroke="#334155" stroke-width="2"/>
+<polyline points="430.0,240.0 442.5,247.8 455.0,255.5 467.5,262.7 480.0,269.4 492.5,275.4 505.0,280.5 517.5,284.6 530.0,287.6 542.5,289.4 555.0,290.0 567.5,289.4 580.0,287.6 592.5,284.6 605.0,280.5 617.5,275.4 630.0,269.4 642.5,262.7 655.0,255.5 667.5,247.8 680.0,240.0 692.5,232.2 705.0,224.5 717.5,217.3 730.0,210.6 742.5,204.6 755.0,199.5 767.5,195.4 780.0,192.4 792.5,190.6 805.0,190.0 817.5,190.6 830.0,192.4 842.5,195.4 855.0,199.5 867.5,204.6 880.0,210.6 892.5,217.3 905.0,224.5 917.5,232.2 930.0,240.0 942.5,247.8 955.0,255.5 967.5,262.7 980.0,269.4 992.5,275.4 1005.0,280.5 1017.5,284.6 1030.0,287.6 1042.5,289.4 1055.0,290.0 1067.5,289.4 1080.0,287.6 1092.5,284.6 1105.0,280.5 1117.5,275.4 1130.0,269.4 1142.5,262.7 1155.0,255.5 1167.5,247.8 1180.0,240.0 1192.5,232.2 1205.0,224.5 1217.5,217.3 1230.0,210.6 1242.5,204.6 1255.0,199.5 1267.5,195.4 1280.0,192.4 1292.5,190.6 1305.0,190.0 1317.5,190.6 1330.0,192.4 1342.5,195.4 1355.0,199.5 1367.5,204.6 1380.0,210.6 1392.5,217.3 1405.0,224.5 1417.5,232.2 1430.0,240.0" fill="none" stroke="#67e8f9" stroke-width="4"/>
+<rect x="70" y="380" width="300" height="160" rx="16" fill="#32275c" stroke="#a78bfa" stroke-width="2"/>
+<text x="220" y="467" class="label" text-anchor="middle"><tspan x="220" dy="0">마이크 B 파형</tspan></text>
+<rect x="400" y="380" width="1066" height="160" rx="16" fill="#071d30" stroke="#334155" stroke-width="2"/>
+<polyline points="430.0,442.9 442.5,453.1 455.0,463.7 467.5,474.1 480.0,483.9 492.5,492.6 505.0,499.9 517.5,505.3 530.0,508.7 542.5,510.0 555.0,509.0 567.5,505.8 580.0,500.6 592.5,493.5 605.0,485.0 617.5,475.3 630.0,464.9 642.5,454.3 655.0,444.0 667.5,434.4 680.0,425.9 692.5,419.0 705.0,413.9 717.5,410.9 730.0,410.0 742.5,411.4 755.0,415.0 767.5,420.6 780.0,428.0 792.5,436.8 805.0,446.6 817.5,457.0 830.0,467.6 842.5,477.8 855.0,487.3 867.5,495.5 880.0,502.1 892.5,506.8 905.0,509.5 917.5,509.9 930.0,508.1 942.5,504.1 955.0,498.2 967.5,490.5 980.0,481.5 992.5,471.5 1005.0,461.0 1017.5,450.5 1030.0,440.3 1042.5,431.1 1055.0,423.2 1067.5,416.9 1080.0,412.5 1092.5,410.3 1105.0,410.3 1117.5,412.5 1130.0,416.9 1142.5,423.1 1155.0,431.1 1167.5,440.3 1180.0,450.4 1192.5,461.0 1205.0,471.5 1217.5,481.4 1230.0,490.5 1242.5,498.1 1255.0,504.1 1267.5,508.1 1280.0,509.9 1292.5,509.5 1305.0,506.8 1317.5,502.1 1330.0,495.5 1342.5,487.3 1355.0,477.9 1367.5,467.7 1380.0,457.1 1392.5,446.6 1405.0,436.8 1417.5,428.0 1430.0,420.6" fill="none" stroke="#c084fc" stroke-width="4"/>
+<rect x="60" y="620" width="340.5" height="160" rx="16" fill="#172033" stroke="#64748b" stroke-width="2"/>
+<text x="230.25" y="707" class="label" text-anchor="middle"><tspan x="230.25" dy="0">서로 다른 캡슐·위치·각도</tspan></text>
+<rect x="418.5" y="620" width="340.5" height="160" rx="16" fill="#172033" stroke="#64748b" stroke-width="2"/>
+<text x="588.75" y="707" class="label" text-anchor="middle"><tspan x="588.75" dy="0">봉우리 모양이 달라도 정상</tspan></text>
+<rect x="777" y="620" width="340.5" height="160" rx="16" fill="#3a1f24" stroke="#fb7185" stroke-width="2"/>
+<text x="947.25" y="707" class="label" text-anchor="middle"><tspan x="947.25" dy="0">눈 정렬만으로 승인 금지</tspan></text>
+<rect x="1135.5" y="620" width="340.5" height="160" rx="16" fill="#143a33" stroke="#34d399" stroke-width="2"/>
+<text x="1305.75" y="707" class="label" text-anchor="middle"><tspan x="1305.75" dy="0">mono·stereo 청취와 역할로 판정</tspan></text>
+</svg>

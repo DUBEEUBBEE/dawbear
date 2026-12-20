@@ -1,0 +1,1 @@
+var e=`dawbear:library`;function t(){try{let t=JSON.parse(localStorage.getItem(e)||`[]`);return Array.isArray(t)?t:[]}catch{return[]}}function n(n){let r=t();r=r.includes(n)?r.filter(e=>e!==n):[n,...r],localStorage.setItem(e,JSON.stringify(r))}export{n,t};

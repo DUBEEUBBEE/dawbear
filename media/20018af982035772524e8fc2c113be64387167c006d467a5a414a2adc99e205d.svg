@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">Car cabin과 earbud fit의 변수 분리</title>
+<desc id="desc">자동차의 road noise, cabin mode, speaker position, vehicle DSP와 이어버드의 seal, insertion, device DSP, safe level을 서로 다른 재생 변수로 분류한 지도</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">Car cabin과 earbud fit의 변수 분리</text>
+<text x="72.0" y="126.0" fill="#b8c7db" font-size="24" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">car cabin과 earbud fit을 서로 다른 변수 집합으로 기록</text>
+<line x1="72.0" y1="168.0" x2="1464.0" y2="168.0" stroke="#37506f" stroke-width="2"/>
+<rect x="70.0" y="230.0" width="683.0" height="460.0" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="4"/>
+<text x="411.5" y="288.0" fill="#fbbf24" font-size="28" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">CAR</text>
+<rect x="105.0" y="330.0" width="613.0" height="72.0" rx="14" fill="#172945" stroke="#22d3ee" stroke-width="2"/>
+<text x="411.5" y="374.6" fill="#f8fafc" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">ROAD NOISE</text>
+<rect x="105.0" y="420.0" width="613.0" height="72.0" rx="14" fill="#172945" stroke="#2dd4bf" stroke-width="2"/>
+<text x="411.5" y="464.6" fill="#f8fafc" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">CABIN MODE</text>
+<rect x="105.0" y="510.0" width="613.0" height="72.0" rx="14" fill="#172945" stroke="#fbbf24" stroke-width="2"/>
+<text x="411.5" y="554.6" fill="#f8fafc" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SPEAKER POSITION</text>
+<rect x="105.0" y="600.0" width="613.0" height="72.0" rx="14" fill="#172945" stroke="#a78bfa" stroke-width="2"/>
+<text x="411.5" y="644.6" fill="#f8fafc" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">VEHICLE DSP</text>
+<rect x="783.0" y="230.0" width="683.0" height="460.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="4"/>
+<text x="1124.5" y="288.0" fill="#22d3ee" font-size="28" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">EARBUDS</text>
+<rect x="818.0" y="330.0" width="613.0" height="72.0" rx="14" fill="#172945" stroke="#fb7185" stroke-width="2"/>
+<text x="1124.5" y="374.6" fill="#f8fafc" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SEAL / INSERTION</text>
+<rect x="818.0" y="420.0" width="613.0" height="72.0" rx="14" fill="#172945" stroke="#4ade80" stroke-width="2"/>
+<text x="1124.5" y="464.6" fill="#f8fafc" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">DEVICE DSP</text>
+<rect x="818.0" y="510.0" width="613.0" height="72.0" rx="14" fill="#172945" stroke="#b8c7db" stroke-width="2"/>
+<text x="1124.5" y="554.6" fill="#f8fafc" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SAFE LEVEL</text>
+<line x1="72.0" y1="738.0" x2="1464.0" y2="738.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="766.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">CAR · ROAD NOISE · CABIN MODE · SPEAKER POSITION · VEHICLE DSP · EARBUDS · SEAL / INSERTION · DEVICE DSP · SAFE LEVEL</text>
+
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc" data-alt-exact="destination spec부터 SRC·bit-depth·dither·codec·decode 검증까지의 익스포트 순서" data-caption-exact="익스포트는 목적지 문서에서 시작하고 변환을 한 번씩만 거쳐 최종 파일을 다시 열어 검증합니다." data-post-id="5123764062725519991" data-figure-index="1">
+<style>
+      text{font-family:'Apple SD Gothic Neo','Noto Sans KR','Arial',sans-serif;fill:#f8fafc}
+      .title{font-size:44px;font-weight:800;letter-spacing:-.4px}.subtitle{font-size:24px;fill:#b8c7d9}
+      .heading{font-size:28px;font-weight:760}.body{font-size:22px}.small{font-size:19px;fill:#b8c7d9}
+      .formula{font-size:30px;font-weight:760}.strong{font-weight:800}.section{font-size:20px;font-weight:800;letter-spacing:.8px}
+      .m-title{font-size:56px;font-weight:800;letter-spacing:-.6px}.m-subtitle{font-size:48px;fill:#b8c7d9}
+      .m-heading{font-size:48px;font-weight:780}.m-body{font-size:48px}.m-section{font-size:48px;font-weight:800}
+    </style>
+<defs>
+<marker id="cyanArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#38d6e7"/></marker>
+<marker id="redArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fb7185"/></marker>
+<marker id="amberArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fbbf24"/></marker>
+</defs>
+
+<rect width="1536" height="864" fill="#06111f"/>
+<path d="M0 0 H1536 V12 H0 Z" fill="#38d6e7"/>
+<title id="title">Export — 변환 순서와 재검증</title>
+<desc id="desc">destination spec부터 SRC·bit-depth·dither·codec·decode 검증까지의 익스포트 순서</desc>
+<text x="48" y="58" class="title" text-anchor="start">Export — 변환 순서와 재검증</text>
+<text x="48" y="100" class="subtitle" text-anchor="start">destination manifest에서 시작해 필요한 변환만 한 번씩 수행하고 다시 엽니다.</text>
+
+<g data-flow-step="1" data-bounds="48,158,448,152">
+<rect x="48" y="158" width="448" height="152" rx="18" fill="#0d1d30" stroke="#38d6e7" stroke-width="3"/>
+<g data-exact="destination spec"><text x="272" y="198" class="heading" text-anchor="middle">1 · destination spec</text></g>
+</g>
+<g data-flow-step="2" data-bounds="544,158,448,152">
+<rect x="544" y="158" width="448" height="152" rx="18" fill="#0d1d30" stroke="#60a5fa" stroke-width="3"/>
+<g data-exact="native render"><text x="768" y="198" class="heading" text-anchor="middle">2 · native render</text></g>
+</g>
+<g data-flow-step="3" data-bounds="1040,158,448,152">
+<rect x="1040" y="158" width="448" height="152" rx="18" fill="#0d1d30" stroke="#4ade80" stroke-width="3"/>
+<g data-exact="SRC"><text x="1264" y="198" class="heading" text-anchor="middle">3 · SRC</text></g>
+</g>
+<g data-flow-step="4" data-bounds="1040,348,448,152">
+<rect x="1040" y="348" width="448" height="152" rx="18" fill="#0d1d30" stroke="#fbbf24" stroke-width="3"/>
+<g data-exact="bit-depth+dither once"><text x="1264" y="388" class="heading" text-anchor="middle">4 · bit-depth+dither once</text></g>
+</g>
+<g data-flow-step="5" data-bounds="544,348,448,152">
+<rect x="544" y="348" width="448" height="152" rx="18" fill="#0d1d30" stroke="#c084fc" stroke-width="3"/>
+<g data-exact="codec"><text x="768" y="388" class="heading" text-anchor="middle">5 · codec</text></g>
+</g>
+<g data-flow-step="6" data-bounds="48,348,448,152">
+<rect x="48" y="348" width="448" height="152" rx="18" fill="#0d1d30" stroke="#38d6e7" stroke-width="3"/>
+<g data-exact="decode/reopen"><text x="272" y="388" class="heading" text-anchor="middle">6 · decode/reopen</text></g>
+</g>
+<g data-flow-edge="1-2">
+<line x1="496" y1="234" x2="534" y2="234" stroke="#38d6e7" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+</g>
+<g data-flow-edge="2-3">
+<line x1="992" y1="234" x2="1030" y2="234" stroke="#38d6e7" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+</g>
+<g data-flow-edge="3-4">
+<line x1="1264" y1="310" x2="1264" y2="338" stroke="#38d6e7" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+</g>
+<g data-flow-edge="4-5">
+<line x1="1040" y1="424" x2="1002" y2="424" stroke="#38d6e7" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+</g>
+<g data-flow-edge="5-6">
+<line x1="544" y1="424" x2="506" y2="424" stroke="#38d6e7" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+</g>
+<rect x="390" y="530" width="756" height="60" rx="16" fill="#112740" stroke="#fbbf24" stroke-width="3"/>
+<g data-exact="라우드니스와 트루 피크를 따로 확인"><text x="768" y="568" class="body strong" text-anchor="middle">라우드니스와 트루 피크를 따로 확인</text></g>
+<text x="48" y="623" class="section" text-anchor="start">측정 조건</text>
+<rect x="40" y="640" width="1456" height="76" rx="16" fill="#0d1d30" stroke="#40566f" stroke-width="2"/>
+<g data-exact="explicit skip when rate/depth unchanged"><text x="60" y="674" class="body" text-anchor="start">explicit skip when rate/depth unchanged</text></g>
+<g data-exact="new output file"><text x="545.333" y="674" class="body" text-anchor="start">new output file</text></g>
+<g data-exact="decoded delivery inspected"><text x="1030.67" y="674" class="body" text-anchor="start">decoded delivery inspected</text></g>
+<text x="48" y="750" class="section" text-anchor="start">이렇게 단정하지 않기</text>
+<rect x="40" y="767" width="1456" height="66" rx="16" fill="#26151e" stroke="#fb7185" stroke-width="3"/>
+<g data-exact="codec before SRC"><text x="60" y="802" class="body" text-anchor="start">codec before SRC</text></g>
+<g data-exact="dither every stage"><text x="424" y="802" class="body" text-anchor="start">dither every stage</text></g>
+<g data-exact="loudness target equals bit depth"><text x="788" y="802" class="body" text-anchor="start">loudness target equals bit depth</text></g>
+<g data-exact="export success without reopen"><text x="1152" y="802" class="body" text-anchor="start">export success without reopen</text></g>
+
+</svg>

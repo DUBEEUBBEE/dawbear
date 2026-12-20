@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#081426"/>
+<text x="72" y="96.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="58" font-weight="700">피아노 모노·스테레오 증거 지도</text>
+<text x="72" y="140.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="400">grand와 upright를 분리 · mono baseline 통과 뒤 두 번째 마이크</text>
+<rect x="55" y="240" width="705" height="455" rx="22" fill="#10233b" stroke="#38d6d0" stroke-width="3"/>
+<circle cx="95" cy="280" r="23" fill="#38d6d0"/>
+<text x="88.0" y="288.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">G</text>
+<text x="133" y="285.0" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">GRAND PIANO</text>
+<text x="82" y="332.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">middle strings baseline</text>
+<text x="82" y="359.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">~30 cm above strings · ~20 cm from hammers</text>
+<text x="82" y="386.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400"></text>
+<text x="82" y="413.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">move toward bass strings / treble strings</text>
+<text x="82" y="440.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">log lid height + hammer distance</text>
+<rect x="840" y="240" width="705" height="455" rx="22" fill="#10233b" stroke="#ffad42" stroke-width="3"/>
+<circle cx="880" cy="280" r="23" fill="#ffad42"/>
+<text x="873.0" y="288.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">U</text>
+<text x="918" y="285.0" fill="#ffad42" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">UPRIGHT PIANO</text>
+<text x="867" y="332.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">open top · player side · rear soundboard</text>
+<text x="867" y="359.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400"></text>
+<text x="867" y="386.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">log wall distance + surface</text>
+<text x="867" y="413.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">건반 소리 · 페달 소리 · 방 소리 비교</text>
+<rect x="55" y="740" width="1490" height="140" rx="22" fill="#142c47" stroke="#73df9b" stroke-width="3"/>
+<text x="85" y="793.0" fill="#73df9b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="700">모노 먼저</text>
+<text x="310" y="791.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="26" font-weight="700">bass · mid · treble · pedal</text>
+<polyline points="690,800 830,800" fill="none" stroke="#73df9b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="830,800 812.9495095588098,810.4537445786132 812.9495095588098,789.5462554213868" fill="#73df9b"/>
+<text x="860" y="793.0" fill="#73df9b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="700">조건을 만족할 때만 스테레오</text>
+<text x="1165" y="789.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="24" font-weight="400">center stable · mono compatibility</text>
+</svg>

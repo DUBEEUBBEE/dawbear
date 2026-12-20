@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">오버헤드가 맡는 세 가지 기준</title>
+<desc id="desc">오버헤드 좌우 마이크가 심벌뿐 아니라 키트 전체상, 중앙상, 방과 누설을 함께 포착하는 역할 지도</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">오버헤드가 맡는 세 가지 기준</text>
+<text x="72.0" y="120.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">역할·좌표·중앙상은 서로 다른 확인 항목</text>
+<line x1="72.0" y1="165.0" x2="1464.0" y2="165.0" stroke="#37506f" stroke-width="2"/>
+<rect x="78.0" y="210.0" width="1380.0" height="540.0" rx="22" fill="#111f35" stroke="#37506f" stroke-width="2"/>
+<circle cx="768.0" cy="480.0" r="76.0" fill="#172945" stroke="#fbbf24" stroke-width="4"/>
+<text x="768.0" y="487.0" fill="#fbbf24" font-size="18" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SNARE</text>
+<circle cx="623.0" cy="540.0" r="68.0" fill="#172945" stroke="#2dd4bf" stroke-width="4"/>
+<text x="623.0" y="547.0" fill="#2dd4bf" font-size="18" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">FLOOR TOM</text>
+<circle cx="913.0" cy="550.0" r="64.0" fill="#172945" stroke="#a78bfa" stroke-width="4"/>
+<text x="913.0" y="557.0" fill="#a78bfa" font-size="18" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">RACK TOM</text>
+<circle cx="768.0" cy="635.0" r="88.0" fill="#172945" stroke="#fb7185" stroke-width="4"/>
+<text x="768.0" y="642.0" fill="#fb7185" font-size="18" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">KICK</text>
+<circle cx="438.0" cy="290.0" r="18.0" fill="#172945" stroke="#22d3ee" stroke-width="4"/>
+<line x1="438.0" y1="290.0" x2="438.0" y2="218.0" stroke="#22d3ee" stroke-width="5" marker-end="url(#arrow)"/>
+<text x="438.0" y="338.0" fill="#22d3ee" font-size="18" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">OH-L</text>
+<circle cx="1098.0" cy="290.0" r="18.0" fill="#172945" stroke="#4ade80" stroke-width="4"/>
+<line x1="1098.0" y1="290.0" x2="1098.0" y2="218.0" stroke="#4ade80" stroke-width="5" marker-end="url(#arrow)"/>
+<text x="1098.0" y="338.0" fill="#4ade80" font-size="18" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">OH-R</text>
+<line x1="438.0" y1="290.0" x2="768.0" y2="480.0" stroke="#22d3ee" stroke-width="3" stroke-dasharray="9 7"/>
+<line x1="1098.0" y1="290.0" x2="768.0" y2="480.0" stroke="#4ade80" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="768.0" y="714.0" fill="#f8fafc" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">PAIR CENTER → KIT AXIS · VERIFY FULL PATTERN</text>
+<line x1="72.0" y1="744.0" x2="1464.0" y2="744.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="772.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">KIT PICTURE · CYMBAL DETAIL · CENTER IMAGE · ROOM / BLEED · 심벌 전용이 아님</text>
+
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#081426"/>
+<text x="72" y="96.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="58" font-weight="700">어쿠스틱 기타 좌표 이동표</text>
+<text x="72" y="140.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="400">capsule center 기준 · 한 번에 거리/수평/각도 중 하나만 변경</text>
+<rect x="55" y="245" width="1490" height="340" rx="28" fill="#142c47" stroke="#29435f" stroke-width="3"/>
+<text x="100" y="292.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">NECK</text>
+<polyline points="170,415 1420,415" fill="none" stroke="#f7fbff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="320" cy="415" r="22" fill="#38d6d0"/>
+<polyline points="320,393 320,320" fill="none" stroke="#38d6d0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="272.0" y="288.625" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">12th FRET</text>
+<text x="273.0" y="479.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="19" font-weight="400">20 cm start</text>
+<text x="243.0" y="502.75" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="19" font-weight="400">string detail + body</text>
+<circle cx="600" cy="415" r="22" fill="#6fa8ff"/>
+<polyline points="600,393 600,320" fill="none" stroke="#6fa8ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="541.0" y="288.625" fill="#6fa8ff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">NECK JOINT</text>
+<text x="543.0" y="479.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="19" font-weight="400">same distance</text>
+<text x="545.5" y="502.75" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="19" font-weight="400">body + attack</text>
+<circle cx="880" cy="415" r="22" fill="#ff6b6b"/>
+<polyline points="880,393 880,320" fill="none" stroke="#ff6b6b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="813.0" y="288.625" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">SOUND HOLE</text>
+<text x="815.0" y="479.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="19" font-weight="400">comparison only</text>
+<text x="823.0" y="502.75" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="19" font-weight="400">boom / air risk</text>
+<circle cx="1180" cy="415" r="22" fill="#ffad42"/>
+<polyline points="1180,393 1180,320" fill="none" stroke="#ffad42" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1143.5" y="288.625" fill="#ffad42" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">BRIDGE</text>
+<text x="1123.0" y="479.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="19" font-weight="400">same distance</text>
+<text x="1126.5" y="502.75" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="19" font-weight="400">top definition</text>
+<polyline points="320,640 1180,640" fill="none" stroke="#38d6d0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1180,640 1166.3596076470478,648.3629956628905 1166.3596076470478,631.6370043371095" fill="#38d6d0"/>
+<text x="555.5" y="683.625" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">horizontal sweep · same capsule distance</text>
+<rect x="55" y="725" width="445" height="155" rx="22" fill="#10233b" stroke="#38d6d0" stroke-width="3"/>
+<circle cx="95" cy="765" r="23" fill="#38d6d0"/>
+<text x="91.0" y="773.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">1</text>
+<text x="133" y="770.0" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">PASS 1</text>
+<text x="82" y="817.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">position only</text>
+<text x="82" y="844.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">12F → joint → bridge</text>
+<rect x="575" y="725" width="445" height="155" rx="22" fill="#10233b" stroke="#6fa8ff" stroke-width="3"/>
+<circle cx="615" cy="765" r="23" fill="#6fa8ff"/>
+<text x="609.0" y="773.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">2</text>
+<text x="653" y="770.0" fill="#6fa8ff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">PASS 2</text>
+<text x="602" y="817.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">angle only</text>
+<text x="602" y="844.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">0° → 20° off-axis</text>
+<rect x="1095" y="725" width="450" height="155" rx="22" fill="#10233b" stroke="#73df9b" stroke-width="3"/>
+<circle cx="1135" cy="765" r="23" fill="#73df9b"/>
+<text x="1129.0" y="773.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">3</text>
+<text x="1173" y="770.0" fill="#73df9b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">VERIFY</text>
+<text x="1122" y="817.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">level-matched · room</text>
+<text x="1122" y="844.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">mono sum · movement</text>
+</svg>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ableton Live 가상악기 사용법: 내장 Instrument와 Preset 선택하기 | DAWBEAR</title><meta name="description" content="Ableton Live 12.3.2 Suite에서 빈 MIDI 트랙에 Wavetable의 Aqueous Pad 프리셋을 불러오고 Browser·Device View·Hot-Swap·장치 체인·라우팅을 구분합니다."><link rel="icon" href="/dawbear/bear.svg">
+
+<link rel="canonical" href="https://dubeeubbee.github.io/dawbear/2026/06/ableton-live-instrument-preset.html">
+<meta property="og:title" content="Ableton Live 가상악기 사용법: 내장 Instrument와 Preset 선택하기 | DAWBEAR"><meta property="og:description" content="Ableton Live 12.3.2 Suite에서 빈 MIDI 트랙에 Wavetable의 Aqueous Pad 프리셋을 불러오고 Browser·Device View·Hot-Swap·장치 체인·라우팅을 구분합니다."><meta property="og:type" content="article"><meta property="og:url" content="https://dubeeubbee.github.io/dawbear/2026/06/ableton-live-instrument-preset.html"><meta property="og:site_name" content="DAWBEAR">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Ableton Live 가상악기 사용법: 내장 Instrument와 Preset 선택하기","url":"https://dubeeubbee.github.io/dawbear/2026/06/ableton-live-instrument-preset.html","description":"Ableton Live 12.3.2 Suite에서 빈 MIDI 트랙에 Wavetable의 Aqueous Pad 프리셋을 불러오고 Browser·Device View·Hot-Swap·장치 체인·라우팅을 구분합니다.","inLanguage":"ko-KR","headline":"Ableton Live 가상악기 사용법: 내장 Instrument와 Preset 선택하기","author":{"@type":"Person","name":"xaeu","url":"https://dubeeubbee.github.io/dawbear/p/blog-page.html#author-xaeu"},"datePublished":"2026-06-05T14:08:19-07:00","dateModified":"2026-12-15T12:29:12-08:00","mainEntityOfPage":"https://dubeeubbee.github.io/dawbear/2026/06/ableton-live-instrument-preset.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dubeeubbee.github.io/dawbear/"},{"@type":"ListItem","position":2,"name":"Ableton Live","item":"https://dubeeubbee.github.io/dawbear/p/ableton-live.html"},{"@type":"ListItem","position":3,"name":"Ableton Live 가상악기 사용법: 내장 Instrument와 Preset 선택하기","item":"https://dubeeubbee.github.io/dawbear/2026/06/ableton-live-instrument-preset.html"}]}]}</script>
+<link rel="stylesheet" href="/dawbear/_astro/Shell.ChC6Tknf.css">
+<link rel="stylesheet" href="/dawbear/_astro/_..DKMLfDm2.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<header class="mast"><div class="wrap topbar"><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
+<nav aria-label="주 메뉴"><a href="/dawbear/">홈</a><a href="/dawbear/p/curriculum.html">전체 강의</a><a href="/dawbear/#lab">실습실</a><a href="/dawbear/p/blog-page.html">소개</a></nav>
+<div class="actions"><form action="/dawbear/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/dawbear/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
+</div></header>
+<main id="main" class="wrap">
+<div class="reader">
+<article>
+<div class="head">
+<nav aria-label="현재 위치"><a href="/dawbear/">홈</a><span>›</span><a href="/dawbear/p/ableton-live.html">Ableton Live</a><span>›</span><b>13강</b></nav>
+<h1>Ableton Live 가상악기 사용법: 내장 Instrument와 Preset 선택하기</h1>
+<div class="by"><a href="/dawbear/p/blog-page.html#author-xaeu"><img src="/dawbear/bear.svg" alt="" width="26" height="25"> xaeu</a><span><time datetime="2026-06-05T14:08:19-07:00">2026. 6. 6.</time> 발행</span><span><time datetime="2026-12-15T12:29:12-08:00">2026. 12. 16.</time> 수정</span><button id="save" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg><span>저장</span></button></div>
+
+
+</div>
+<details class="smalltoc"><summary>이 페이지의 목차</summary><a href="#db-attack-title">같은 노트인데 패드의 첫 음이 잘 안 들린다면</a><a href="#dawbear-section-1">한 마디를 빌려 두 프리셋에 같은 질문 던지기</a><a href="#dawbear-section-2">패드 음색을 바꾸기 전에 정할 것</a><a href="#dawbear-section-3">빈 트랙에서 시작할 때 먼저 볼 줄</a><a href="#dawbear-section-4">Browser에서 악기 이름을 먼저 찾는 이유</a><a href="#dawbear-section-5">Aqueous Pad.adv가 선택됐는데 왜 그대로일까</a><a href="#dawbear-section-6">로드 후에는 Device View로 확인하기</a><a href="#dawbear-section-7">화음이 생기면 악기 앞, 음색이 달라지면 뒤도 확인</a><a href="#dawbear-section-8">클립을 들을 때와 건반을 칠 때의 차이</a><a href="#dawbear-section-9">같은 악기에서 8 ms와 200 ms 비교하기</a><a href="#dawbear-section-10">고른 소리를 곡에 넣기 전 마지막 판정</a><a href="#dawbear-section-11">클립 입력과 악기 로딩 관련 자료</a><a href="#db-head-13">미리듣기에서 좋았던 패드가 내 멜로디에서는 사라질 때</a></details>
+<div class="copy"><style id="dawbear-master-quality-style">.ableton-live-lesson img{max-width:100%;height:auto}
+.ableton-live-lesson figure{margin:18px 0 24px}
+.ableton-live-lesson figcaption{font-size:.95em;line-height:1.65;color:#374151;margin-top:8px}
+.ableton-live-lesson code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f3f4f6;border-radius:4px;padding:.08em .32em}
+.ableton-compare-table{width:100%;border-collapse:collapse;table-layout:fixed;margin:18px 0 24px;line-height:1.6}
+.ableton-compare-table th,.ableton-compare-table td{border:1px solid #d8dee8;padding:9px 10px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.ableton-compare-table th{background:#f5f7fa}
+.dawbear-scope-note{border-left:4px solid #6b7280;background:#f8fafc;margin:18px 0;padding:12px 14px;line-height:1.7}
+.dawbear-status-list{display:grid;grid-template-columns:max-content 1fr;gap:8px 12px;margin:16px 0}
+.dawbear-status-list dt{font-weight:800}
+.dawbear-status-list dd{margin:0}
+@media(max-width:640px){.ableton-compare-table{font-size:.9em}.ableton-compare-table th,.ableton-compare-table td{padding:7px 6px}.dawbear-status-list{grid-template-columns:1fr;gap:3px}.dawbear-status-list dd{margin:0 0 8px}}</style>
+<article class="ableton-live-lesson"><p><strong>두 음은 사라지고 마지막 한 음만 들리나요?</strong> 패드 프리셋을 고를 때 긴 코드 한 번으로는 짧은 리듬을 어떻게 받아 줄지 짐작하기 어렵습니다. 같은 세 음을 두 소리에 넣어 어디서부터 달라지는지 들어봅니다.</p>
+<p class="db-practice-link"><a href="#db-attack-check">어택 시간과 노트 길이 계산로 바로 가기</a></p>
+<section aria-labelledby="db-attack-title" class="db-ear" id="db-attack" lang="ko">
+<style>#db-attack{color:#31241f;background:#fff9f3;border:1px solid #e6cbb7;box-sizing:border-box;max-width:100%;margin:1.6rem 0;padding:clamp(14px,3vw,24px);border-radius:16px;line-height:1.75;overflow-wrap:anywhere;word-break:keep-all;scroll-margin-top:94px;text-align:left}
+#db-attack h2{color:#552a1d;font-size:1.23rem;line-height:1.48;margin:0 0 .65em;padding:0;border:0;background:none}
+#db-attack p,#db-attack li,#db-attack summary,#db-attack label{font-size:1rem;color:#31241f;line-height:1.72}#db-attack p{margin:.65rem 0}
+#db-attack ol{padding-inline-start:1.3rem;margin:.8rem 0}#db-attack li+li{margin-top:.55rem}
+#db-attack .db-line{display:flex;flex-wrap:wrap;gap:8px;margin:.7rem 0;align-items:center}
+#db-attack button,#db-attack select{box-sizing:border-box;max-width:100%;margin:0;padding:.55rem .8rem;border-radius:9px;color:#74301f;background:white;border:1px solid #ae8372;font:inherit;font-weight:600;min-height:44px;cursor:pointer}
+#db-attack button:first-child,#db-attack button[aria-pressed=true]{background:#803822;color:white;border-color:#803822}
+#db-attack button[aria-pressed=false]{background:white;color:#74301f}
+#db-attack :focus-visible{outline:3px solid #146c88;outline-offset:3px}
+#db-attack audio{max-width:100%;width:100%;margin:.35rem 0}#db-attack [hidden]{display:none!important}
+#db-attack a{color:#76351f;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+#db-attack [role=status],#db-attack output{display:block;font-size:.96rem;line-height:1.6;color:#653724;font-variant-numeric:tabular-nums}
+#db-attack details{margin:.3rem 0;border-top:1px solid #e1c9b8;padding:.3rem 0;background:transparent}
+#db-attack summary{font-weight:700;cursor:pointer;padding:.55rem 0}#db-attack label{display:flex;flex-direction:column;gap:5px;font-weight:600}</style><h2 id="db-attack-title">같은 노트인데 패드의 첫 음이 잘 안 들린다면</h2>
+<p>두 번 모두 첫 두 음은 125 ms, 마지막 음은 875 ms입니다. 음높이, 노트 길이, 세기와 파형은 그대로 두고 소리가 커지는 시간만 바꿨습니다. 아래 소리는 원리를 들려주는 사인파 예시입니다.</p><div class="db-line"><button data-label="8 ms 어택" data-mode="fast" type="button">A · 빠른 어택</button><button data-label="200 ms 어택" data-mode="slow" type="button">B · 느린 어택</button><button data-stop="" type="button">정지</button></div>
+<div aria-live="polite" role="status">처음에는 음량을 낮춰 주세요. 브라우저가 합성한 연습음입니다.</div>
+<audio aria-label="선택한 연습음 다시 듣기" controls="" hidden="" preload="none"></audio>
+<a data-file="" download="" hidden="">WAV 저장</a>
+<noscript>이 소리 도구에는 자바스크립트가 필요합니다. 아래 실습은 가지고 있는 파일로도 진행할 수 있습니다.</noscript><p>첫 두 음은 B의 어택이 끝나기 전에 노트가 끝납니다. 마지막 음은 두 설정 모두 충분히 길어서 소리가 커질 시간이 있습니다. Aqueous Pad 자체의 녹음이나 측정값으로 해석하지 마세요.</p>
+<details><summary>내가 고른 프리셋에서도 짧은 음이 묻힐까요?</summary><p>120 BPM의 빈 한 마디에서 1박과 2박 시작에 16분음표를 하나씩 놓고 3박 시작부터 길게 한 음을 넣습니다. 세기는 모두 80으로 둡니다. 같은 클립을 짧은 피아노 계열과 긴 패드 계열로 각각 재생합니다.</p><p>긴 음의 크기를 비슷하게 맞춘 뒤 짧은 음이 시작되는 부분만 비교하세요. 프리셋을 바꾸면 필터와 이펙트까지 달라질 수 있습니다. 원인을 더 좁히려면 하나의 악기에서 앰프 어택만 바꿔 보세요.</p></details>
+<p><a href="/dawbear/2026/06/ableton-live-midi-clip-note-editor.html#db-ending">8마디 MIDI로 마지막 음도 비교하기</a></p>
+<script>(function(){
+"use strict";
+var root=document.getElementById("db-attack");
+if(!root||root.dataset.bound)return;
+root.dataset.bound="1";
+var player=root.querySelector("audio"),link=root.querySelector("a[data-file]"),status=root.querySelector("[role=status]"),buttons=root.querySelectorAll("button[data-mode]"),current=null;
+var rate=44100,score={"fast":[[0,0.25,60,80],[1,0.25,64,80],[2,1.75,67,80]],"slow":[[0,0.25,60,80],[1,0.25,64,80],[2,1.75,67,80]]},duration=2;
+function render(mode){
+  var frames=duration*rate,size=frames*2,b=new ArrayBuffer(44+size),v=new DataView(b);
+  function str(pos,x){for(var i=0;i<x.length;i++)v.setUint8(pos+i,x.charCodeAt(i));}
+  function w(pos,num){v.setUint16(pos,num,true);}
+  function d(pos,num){v.setUint32(pos,num,true);}
+  str(0,"RIFF");d(4,size+36);str(8,"WAVEfmt ");d(16,16);w(20,1);w(22,1);d(24,rate);d(28,rate*2);w(32,2);w(34,16);str(36,"data");d(40,size);
+  var sum=new Float32Array(frames),attack=mode==="slow" ? 0.20 : 0.008;
+  score[mode].forEach(function(n){
+    var at=Math.round(n[0]*rate/2),len=Math.round(n[1]*rate/2),hz=440*Math.pow(2,(n[2]-69)/12),amp=.105*n[3]/100;
+    for(var i=0;i<len&&at+i<frames;i++){
+      var t=i/rate,env=Math.min(1,t/attack)*Math.min(1,(len-i-1)/(rate*.03));
+      sum[at+i]+=Math.sin(t*2*Math.PI*hz)*amp*env;
+    }
+  });
+  for(var i=0;i<frames;i++)v.setInt16(44+i*2,Math.round(32767*sum[i]),true);
+  return new Blob([b],{type:"audio/wav"});
+}
+function set(mode,label){
+  var b=render(mode),next=URL.createObjectURL(b),prev=current;
+  player.pause();player.src=next;player.hidden=false;link.href=next;
+  link.download="DAWBEAR-"+mode+"-44100.wav";link.textContent=label+" WAV 저장";link.hidden=false;
+  current=next;if(prev)URL.revokeObjectURL(prev);
+  for(var j=0;j<buttons.length;j++)buttons[j].setAttribute("aria-pressed",String(buttons[j].dataset.mode===mode));
+  status.textContent=label+" \u00b7 "+(duration+"초 모노")+" \u00b7 44.1 kHz / 16 bit";
+  var p=player.play();if(p&&p.catch)p.catch(function(){if(current===next)status.textContent="아래 재생 버튼을 누르거나 WAV를 저장해 들어 보세요.";});
+}
+for(var i=0;i<buttons.length;i++)buttons[i].addEventListener("click",function(){
+  try{set(this.dataset.mode,this.dataset.label);}catch(err){status.textContent="이 브라우저에서 WAV를 만들 수 없습니다. 아래 순서를 기존 파일로 따라 해 보세요.";}
+});
+root.querySelector("[data-stop]").addEventListener("click",function(){player.pause();if(player.getAttribute("src"))player.currentTime=0;});
+})();</script>
+</section>
+<h2 id="dawbear-section-1">한 마디를 빌려 두 프리셋에 같은 질문 던지기</h2>
+<p>빈 Live 세트를 120 BPM, 4/4로 열고 아래 파일을 빈 MIDI 트랙에 놓으세요. 1마디 첫 박과 둘째 박에 한 음씩 짧게 끊고, 셋째 박에서 긴 음을 누릅니다. 첫 두 음이 제대로 시작되는지, 마지막 음의 몸통이 들리는지를 나눠 들으면 프리셋을 고르기 쉬워집니다.</p>
+<p><strong><a download="DAWBEAR-attack-120.mid" href="/dawbear/media/295dc9dcf7d7035d9e1858aade1175d4ea6d4f6b6c4c13d3db44212df436c9e8.mid">비교용 한 마디 MIDI 저장</a></strong> · 3개 노트, 세기 80, 박자 해상도 480 PPQ</p>
+<div aria-label="브라우저 연습음과 MIDI의 공통 악보" class="dawbear-table-wrap" role="region" tabindex="0"><table><caption>브라우저 연습음과 MIDI의 공통 악보</caption><thead><tr><th scope="col">시작</th><th scope="col">음높이</th><th scope="col">길이</th></tr></thead><tbody><tr><th scope="row">1.1.1 · 0초</th><td>C3 (60)</td><td>120틱 · 125 ms</td></tr><tr><th scope="row">1.2.1 · 0.5초</th><td>E3 (64)</td><td>120틱 · 125 ms</td></tr><tr><th scope="row">1.3.1 · 1초</th><td>G3 (67)</td><td>840틱 · 875 ms</td></tr></tbody></table></div>
+<p>긴 음 뒤에도 125 ms의 쉼이 있습니다. MIDI를 가져온 뒤 반복 길이가 달라 보인다면 첫 박부터 다음 마디 첫 박까지 루프 괄호를 맞추세요. 파일에는 악기나 프리셋이 들어 있지 않습니다.</p>
+<h2 id="dawbear-section-2">패드 음색을 바꾸기 전에 정할 것</h2>
+<p>지금 들어갈 자리가 노래 뒤를 길게 채우는 부분인지, 여린 박자를 잘게 짚어 주는 부분인지 먼저 정합니다. 긴 음이 매끄럽게 이어지는 프리셋도 짧은 리듬을 입력하면 첫 소리가 여물기 전에 다음 음으로 넘어갈 수 있습니다.</p>
+<p>화면에 쓰인 악기는 <strong>Wavetable</strong>, 그 악기의 설정을 담은 파일은 <strong>Aqueous Pad.adv</strong>입니다. 이 조합은 Live 12.3.2 Suite의 DawBear-Instrument-Preset 세트에서 가져왔습니다. 다른 에디션에서 같은 항목을 찾을 수 없다면 가지고 있는 악기 중 앰프의 Attack을 바꿀 수 있는 것을 쓰세요.</p>
+<h2 id="dawbear-section-3">빈 트랙에서 시작할 때 먼저 볼 줄</h2>
+<p>세션의 MIDI 트랙을 한 번 선택하고 아래쪽에 Device View를 엽니다. 노트가 그려진 격자가 보이면 Clip View를 보고 있습니다. 장치를 올릴 곳은 그 격자 바깥입니다.</p>
+<figure>
+<img alt="Ableton Live 12.3.2에서 Instrument Target - Wavetable MIDI 트랙을 선택하고 빈 Device View의 Drop an Instrument or Sample Here 영역을 표시한 화면" decoding="async" height="687" loading="lazy" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpBQsUZhIOtWtTRJYWsNx0YnQR8CyD3TyI6IDNhV8xlD0yrXpazmgYJxHNxqZOevYNdQ6VYLqlnZbMa4smXPDoi0mWRp_JTzchz_YjdeSteQolgSOX_67dySJlXCkAjKuH1I21mRpHyRDH15CwG8I7Nbfw8q9Qb70gEtfZg5wjbE3AY9hbjjrDzSeD-CNK/s0/01-empty-midi-device-drop-zone--d7620321b31c.webp" title="빈 Instrument Target - Wavetable MIDI 트랙의 Device View" width="1100"/>
+<figcaption>화면의 Instrument Target - Wavetable 트랙은 아직 비어 있습니다. 장치를 놓을 영역은 Drop an Instrument or Sample Here라고 표시된 곳입니다.</figcaption>
+</figure>
+<h2 id="dawbear-section-4">Browser에서 악기 이름을 먼저 찾는 이유</h2>
+<p>Instruments를 고르고 Wavetable을 찾습니다. 여기서 상위 악기 이름을 바로 불러오면 기본 설정으로 출발합니다. 이번에는 옆의 펼침 표시를 눌러 이 악기에 속한 소리 목록을 먼저 보세요.</p>
+<figure>
+<img alt="Ableton Live 12.3.2 Browser의 Instruments에서 Wavetable 상위 장치와 선택된 Instrument Target - Wavetable MIDI 트랙을 함께 표시한 화면" decoding="async" height="687" loading="lazy" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixDwKrAJT_HF9TkJ_-qk18bo4MYGJnYQV0zwjJnmTViLEg5raw7wBTY_vAgO5yG8Mo9gxMINTlsjWA0Aq8EjSZKtfzOUTYZCj0m47r1vp09DBuBEWoQPiSsfUBri5dcP8iANZAKezqeAuNj9AgT-RD-sYD64IahJxuemCmOw1nnlxdWU-CUhRK1y71jdqD/s0/02-instruments-wavetable-device--61f1ed6ed97e.webp" title="Instruments 레이블의 Wavetable 상위 장치" width="1100"/>
+<figcaption>왼쪽은 악기를 찾는 곳이고 오른쪽은 선택한 트랙입니다. 왼쪽 선택 표시가 바뀌어도 아래 장치 목록이 그대로라면 트랙의 소리도 바뀌지 않습니다.</figcaption>
+</figure>
+<h2 id="dawbear-section-5">Aqueous Pad.adv가 선택됐는데 왜 그대로일까</h2>
+<p>검색어를 넣어 좁혔다면 필터가 악기까지 숨기지 않는지 봅니다. 찾은 파일을 한 번 눌렀을 때 들리는 미리 듣기로는 지금 만든 세 음이 어떻게 재생될지 알기 어렵습니다. 클립과 같은 타이밍으로 비교하려면 직접 트랙에 불러와야 합니다.</p>
+<figure>
+<img alt="Ableton Live 12.3.2 Browser에서 Wavetable 상위 장치 아래 실제 Aqueous Pad.adv Preset을 선택하고 대상 MIDI 트랙을 표시한 화면" decoding="async" height="687" loading="lazy" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZ7YjzCjDP_pTOS3tyAejsZnZelPm0hJJPzFgywHfo4ILhNZHUDhBo9dfE-xhCzWIjTae9EQEz4D5Id7z2UyJelJkZ0HA3-yITWizpFaW0-JYx1ByXrTtzR6cM7IgJUMfWpjLJNLeS7fJyqff0FlTrP6dRRdloQRjZHkQ_1LuM87h0jO9k0UmNeCHsYMiI/s0/03-wavetable-real-preset-selected--58d761d29178.webp" title="Wavetable 아래 실제 Aqueous Pad Preset 선택" width="1100"/>
+<figcaption>이 장면에서는 Wavetable 안의 Aqueous Pad.adv 행이 선택됐습니다. 다음 그림에서 트랙 아래쪽도 달라지는지 비교하세요.</figcaption>
+</figure>
+<h2 id="dawbear-section-6">로드 후에는 Device View로 확인하기</h2>
+<p>선택한 프리셋을 빈 트랙의 장치 영역으로 드래그합니다. 트랙 아래에 Wavetable과 프리셋 이름이 함께 나타나면 위에서 받은 한 마디를 재생합니다. 사운드를 바꾸기 전에는 소리가 나는 클립과 트랙 이름을 적어 두세요.</p>
+<figure>
+<img alt="Ableton Live 12.3.2의 Instrument Target - Wavetable MIDI 트랙에 Wavetable — Aqueous Pad 장치가 로드되고 Browser의 Aqueous Pad.adv와 정적 Preview 탭 파형이 보이는 화면" decoding="async" height="687" loading="lazy" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrY3FXv-MkOKKkzKJ3y28-QYshFDBfPC0o7yUfy1GpBFuDlMxAq-zybDtCl09pylG_bMpoyJI4_fxF1k-L19fdM2PbHaBkUpk2wUS_mV8Fm3Qx3u3T4QlowHdJYsH9CiXMgDTOalKZ9cx5EZnuhQIj0lCatuWX_R-G3jFLehiLkAq7roANGBmXmGsVeK2V/s0/04-wavetable-preset-loaded-device-view--ad6abbd05e10.webp" title="Wavetable — Aqueous Pad 장치와 선택된 Aqueous Pad.adv" width="1100"/>
+<figcaption>아래에 Wavetable — Aqueous Pad가 보입니다. Browser의 Preview 파형과 지금 연주할 클립을 구별하세요.</figcaption>
+</figure>
+<p>같은 장치에서 다른 후보로 넘어갈 때는 그 장치의 Hot-Swap을 사용합니다. 원래 설정을 남기려면 먼저 트랙을 복제하고 한 쪽씩만 재생하세요. 두 쪽이 동시에 들리면 느린 음의 시작을 빠른 쪽이 가립니다.</p>
+<h2 id="dawbear-section-7">화음이 생기면 악기 앞, 음색이 달라지면 뒤도 확인</h2>
+<p>이 장면을 그대로 따라 하면 패치 하나만 비교하는 조건에서 벗어납니다. Chord는 한 노트를 여러 노트로 늘릴 수 있고 EQ Eight는 악기에서 나온 소리를 바꿉니다. 둘 다 잠시 꺼 둔 사본으로 시작해 하나씩 켜 보세요.</p>
+<figure>
+<img alt="Ableton Live 12.3.2 MIDI 트랙에서 Chord Wavetable — Aqueous Pad EQ Eight 장치 순서와 MIDI From Monitor Audio To 항목을 함께 표시한 정지 화면" decoding="async" height="687" loading="lazy" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8qBVD5jfZmjPd4HS4DMoQjT7vsIMbHhoanjbapa73sZJwXxCFCC3F36CPQVbiqLuIDEExKFwUAt95pc3YcZNIcEtP-t2bhAqIx2IiV-3PD672jawOrttg9Pt8QX2hUm1nVNqUcna-U85KqCvBuTrpoM4dk6y6jK8SXi-beW80UgZFrGB9nHya18qY3qsa/s0/05-midi-instrument-audio-chain-routing--99e9883dabb9.webp" title="Chord Wavetable — Aqueous Pad EQ Eight 장치 체인과 트랙 I/O" width="1100"/>
+<figcaption>왼쪽부터 Chord, Wavetable — Aqueous Pad, EQ Eight입니다. 오른쪽의 Audio To가 Main인지도 볼 수 있습니다. 이 그림만으로 세 장치의 소리를 판정할 수는 없습니다.</figcaption>
+</figure>
+<h2 id="dawbear-section-8">클립을 들을 때와 건반을 칠 때의 차이</h2>
+<p>저장한 노트를 반복하는 동안은 외부 건반이 필요 없습니다. 클립을 발사한 트랙을 보고 Monitor가 In에 고정됐는지 확인합니다. 클립 재생으로 비교할 때는 입력을 듣지 않도록 Off로 두고, 연주로 넘어갈 때는 MIDI From에서 건반을 고른 뒤 Auto와 녹음 대기 상태를 확인하세요.</p>
+<h2 id="dawbear-section-9">같은 악기에서 8 ms와 200 ms 비교하기</h2>
+<p>이 페이지의 A와 B는 같은 사인파에 서로 다른 길이의 선형 어택을 적용한 예시입니다. 세 음 모두 끝나기 전 30 ms 동안 소리를 줄입니다. 125 ms짜리 음은 어택이 200 ms일 때 최대치에 이르기 전에 약해지고, 875 ms짜리 음에는 여유가 있습니다.</p>
+<section aria-labelledby="db-attack-check-heading" id="db-attack-check"><style>#db-attack-check{border:1px solid #c6d7ce;border-left:4px solid #245f54;background:#f4faf6;color:#193e36;max-width:100%;min-width:0;margin:1.5rem 0;box-sizing:border-box;padding:clamp(14px,3.6vw,24px);border-radius:12px;overflow-wrap:anywhere;word-break:keep-all;scroll-margin-top:96px}
+#db-attack-check *{box-sizing:border-box;max-width:100%}
+#db-attack-check h3{font-size:1.13rem;line-height:1.52;color:#123d34;background:none;padding:0;margin:0 0 .7rem;border:0}
+#db-attack-check p,#db-attack-check label,#db-attack-check output,#db-attack-check summary{font-size:1rem;line-height:1.72;color:#203d36;margin:.65rem 0}
+#db-attack-check label{font-weight:600;display:block}
+#db-attack-check input,#db-attack-check select,#db-attack-check button{min-height:44px;max-width:100%;border-radius:8px;border:1px solid #52766f;background:#fff;color:#13332f;font:inherit;padding:.55em .75em;white-space:normal}
+#db-attack-check input,#db-attack-check select{display:block;width:100%;margin:.3em 0 0}
+#db-attack-check button{cursor:pointer;background:#17584c;color:#fff;font-weight:650;margin:.25em .25em .25em 0}
+#db-attack-check button:disabled{opacity:.6;cursor:default}
+#db-attack-check button:hover{background:#103d34}
+#db-attack-check :focus-visible{outline:3px solid #2168bf;outline-offset:3px}
+#db-attack-check a{color:#135246;text-decoration:underline;text-underline-offset:3px}
+#db-attack-check output{display:block;padding:.7rem .85rem;background:#e2f2e9;border-radius:8px;font-variant-numeric:tabular-nums}
+#db-attack-check summary{cursor:pointer;font-weight:650}
+#db-attack-check [hidden]{display:none!important}</style><h3 id="db-attack-check-heading">내 템포에서는 첫 음이 얼마나 길까?</h3><label>템포 (BPM)<input id="dba-bpm" inputmode="decimal" max="300" min="30" step="0.1" type="number" value="120"/></label><label>앰프 어택 (ms)<input id="dba-rise" inputmode="decimal" max="5000" min="0" step="1" type="number" value="200"/></label><output aria-live="polite">120 BPM에서 16분음표는 125 ms입니다.</output><p>노트 길이와 어택 시간을 비교합니다. 위의 재생 파일은 120 BPM으로 고정됩니다. 실제 음량은 엔벌로프 곡선, 필터와 릴리스에 따라서도 바뀝니다.</p><script>(function(){
+"use strict";
+var root=document.getElementById("db-attack-check");
+if(!root||root.dataset.attached)return;
+root.dataset.attached="yes";
+var out=root.querySelector("output");
+var f=root.querySelectorAll("input");
+function calc(){
+ if(!f[0].value||!f[1].value||!f[0].checkValidity()||!f[1].checkValidity()){out.textContent="템포는 30~300, 어택은 0~5000 사이로 입력하세요.";return;}
+ var length=15000/Number(f[0].value),rise=Number(f[1].value);
+ out.textContent="첫 음 "+length.toFixed(1)+" ms, 마지막 음 "+(length*7).toFixed(1)+" ms. "+(rise>length*7?"긴 음도 어택이 끝나기 전에 놓습니다.":rise>length?"짧은 두 음은 어택이 끝나기 전에 놓습니다.":"짧은 음의 길이가 어택보다 짧지 않습니다. 필터나 음량도 비교하세요.");
+}
+f.forEach(function(el){el.addEventListener("input",calc);});calc();
+})();</script></section>
+<h2 id="dawbear-section-10">고른 소리를 곡에 넣기 전 마지막 판정</h2>
+<p>첫 두 음이 약하면 프리셋을 유지한 채 앰프 어택만 짧게 해 봅니다. 첫 음의 윤곽이 살아나고 셋째 음의 질감이 여전히 좋다면 그 상태를 저장합니다. 긴 음까지 작다면 두 버전의 출력 레벨부터 다시 맞춥니다.</p>
+<p>첫 두 음이 잘 들리는데도 리듬이 뭉개지면 반대로 음을 놓은 뒤를 들어 보세요. 다음 음이 오기 전 375 ms 동안 앞 음이나 리버브가 얼마나 남는지 비교하면 어택을 더 줄일지, 뒤쪽 잔향을 손볼지 정하기 쉽습니다.</p>
+<h2 id="dawbear-section-11">클립 입력과 악기 로딩 관련 자료</h2>
+<ul>
+<li><a href="/dawbear/2026/06/ableton-live-browser-collections-tags.html">Ableton Live Browser, Collections, Tags로 소리와 파일 찾는 법</a></li>
+<li><a href="/dawbear/2026/06/ableton-live-midi-clip-note-editor.html">Ableton Live MIDI Clip Note Editor에서 노트를 입력하고 수정하는 법</a></li>
+<li><a href="/dawbear/2026/06/ableton-live-10.html">Ableton Live 소리 안 날 때 가장 먼저 확인할 10가지</a></li>
+<li><a href="/dawbear/p/ableton-live.html">Ableton Live 커리큘럼 목차</a></li>
+</ul>
+<nav aria-label="Ableton Live 공식 근거" class="dawbear-official-sources">
+<ul>
+<li><a href="https://www.ableton.com/en/manual/working-with-the-browser/">Working with the Browser</a>: Sounds, Instruments, Preset과 Browser 로드 기준</li>
+<li><a href="https://www.ableton.com/en/manual/working-with-instruments-and-effects/">Working with Instruments and Effects</a>: Device View, default Preset, 장치 체인과 Hot-Swap</li>
+<li><a href="https://www.ableton.com/en/manual/live-keyboard-shortcuts/">Live Keyboard Shortcuts</a>: Device View와 Hot-Swap 단축키</li>
+<li><a href="https://www.ableton.com/en/manual/live-concepts/">Live Concepts</a>: MIDI 트랙과 자동 Arm 조건</li>
+<li><a href="https://www.ableton.com/en/manual/live-instrument-reference/">Live Instrument Reference</a>: Wavetable의 장치 구조</li>
+<li><a href="https://www.ableton.com/en/manual/editing-midi/">Editing MIDI</a>: MIDI Clip의 노트와 컨트롤러 데이터</li>
+<li><a href="https://www.ableton.com/en/manual/routing-and-i-o/">Routing and I/O</a>: Monitor, Arm, 트랙 입력과 출력</li>
+<li><a href="https://www.ableton.com/en/live/compare-editions/">Compare Live editions</a>: Wavetable의 Suite 포함 범위</li>
+<li><a href="https://www.ableton.com/en/release-notes/live-12/">Live 12 Release Notes</a>: 현재 Live 12 Browser 변경 이력</li>
+</ul>
+</nav>
+<section id="dbx-lab-live-preset-note-window"><h2 id="db-head-13">미리듣기에서 좋았던 패드가 내 멜로디에서는 사라질 때</h2><ol><li>한 MIDI 클립에 같은 높이와 세기로 첫 마디에는 8분음표 네 개를 한 박 간격으로, 둘째 마디에는 온음표 하나를 놓습니다. 다음 한 마디는 소리가 사라지는 시간을 들으려고 비워 둡니다.</li><li>같은 클립으로 패드 계열 프리셋 두 개를 번갈아 연주합니다. 긴 음이 비슷한 크기로 들리도록 재생 음량을 맞춘 뒤 첫 마디의 네 번과 마지막 빈 마디를 따로 듣습니다.</li><li>긴 음은 잘 들리는데 짧은 음만 흐리다면 볼륨부터 올리지 마세요. 첫 마디에서는 시작이 빠른 소리가, 셋째 마디에서는 여운이 짧은 소리가 필요한지 구분하면 프리셋을 고를 기준이 생깁니다.</li></ol></section>
+<nav aria-label="Ableton Live lesson navigation" class="dawbear-lesson-nav"><p><a href="/dawbear/2026/06/ableton-live-10.html">이전 강의: Ableton Live 소리 안 날 때 가장 먼저 확인할 10가지</a><br/><a href="/dawbear/2026/06/ableton-live-midi-clip-note-editor.html">다음 강의: Ableton Live MIDI Clip 만드는 법: Note Editor에서 노트 입력과 수정</a><br/><a href="/dawbear/p/ableton-live.html">Ableton Live 커리큘럼 목차</a></p></nav></article></div>
+<div class="pager"><a href="/dawbear/2026/06/ableton-live-10.html"><small>← 이전 강의</small>Ableton Live 소리 안 날 때 가장 먼저 확인할 10가지</a><a href="/dawbear/2026/06/ableton-live-midi-clip-note-editor.html"><small>다음 강의 →</small>Ableton Live MIDI Clip 만드는 법: Note Editor에서 노트 입력과 수정</a></div>
+</article>
+<aside class="toc"><b>이 강의의 목차</b><nav><a href="#db-attack-title">같은 노트인데 패드의 첫 음이 잘 안 들린다면</a><a href="#dawbear-section-1">한 마디를 빌려 두 프리셋에 같은 질문 던지기</a><a href="#dawbear-section-2">패드 음색을 바꾸기 전에 정할 것</a><a href="#dawbear-section-3">빈 트랙에서 시작할 때 먼저 볼 줄</a><a href="#dawbear-section-4">Browser에서 악기 이름을 먼저 찾는 이유</a><a href="#dawbear-section-5">Aqueous Pad.adv가 선택됐는데 왜 그대로일까</a><a href="#dawbear-section-6">로드 후에는 Device View로 확인하기</a><a href="#dawbear-section-7">화음이 생기면 악기 앞, 음색이 달라지면 뒤도 확인</a><a href="#dawbear-section-8">클립을 들을 때와 건반을 칠 때의 차이</a><a href="#dawbear-section-9">같은 악기에서 8 ms와 200 ms 비교하기</a><a href="#dawbear-section-10">고른 소리를 곡에 넣기 전 마지막 판정</a><a href="#dawbear-section-11">클립 입력과 악기 로딩 관련 자료</a><a href="#db-head-13">미리듣기에서 좋았던 패드가 내 멜로디에서는 사라질 때</a></nav>
+<a href="#top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"></path></svg>맨 위로</a></aside></div>
+</main>
+<footer class="foot"><div class="wrap"><div><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/dawbear/p/blog-page.html">소개</a><a href="/dawbear/p/blog-page_31.html">문의</a><a href="/dawbear/p/blog-page_563.html">개인정보처리방침</a><a href="/dawbear/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
+<script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
+<script type="module" src="/dawbear/_astro/_...slug_.astro_astro_type_script_index_0_lang.DlVH31xc.js"></script>

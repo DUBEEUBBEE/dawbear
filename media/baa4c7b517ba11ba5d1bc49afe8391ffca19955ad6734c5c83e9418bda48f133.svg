@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">Input·GR·Output을 같은 pass에서 읽기</title>
+<desc id="desc">input meter, detector threshold ratio, gain reduction, makeup output, external output trim, level matched bypass를 분리한 측정 흐름</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">Input·GR·Output을 같은 pass에서 읽기</text>
+<text x="72.0" y="126.0" fill="#b8c7db" font-size="24" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">input·detector·GR·makeup·output을 분리</text>
+<line x1="72.0" y1="168.0" x2="1464.0" y2="168.0" stroke="#37506f" stroke-width="2"/>
+<rect x="60.0" y="300.0" width="188.6" height="220.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="3"/>
+<text x="154.3" y="408.0" fill="#22d3ee" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">INPUT METER</text>
+<line x1="248.6" y1="410.0" x2="264.6" y2="410.0" stroke="#37506f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="264.6" y="300.0" width="188.6" height="220.0" rx="22" fill="#111f35" stroke="#2dd4bf" stroke-width="3"/>
+<text x="358.9" y="408.0" fill="#2dd4bf" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">THRESHOLD / RATIO</text>
+<line x1="453.1" y1="410.0" x2="469.1" y2="410.0" stroke="#37506f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="469.1" y="300.0" width="188.6" height="220.0" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="3"/>
+<text x="563.4" y="408.0" fill="#fbbf24" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">GAIN REDUCTION</text>
+<line x1="657.7" y1="410.0" x2="673.7" y2="410.0" stroke="#37506f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="673.7" y="300.0" width="188.6" height="220.0" rx="22" fill="#111f35" stroke="#a78bfa" stroke-width="3"/>
+<text x="768.0" y="408.0" fill="#a78bfa" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">MAKEUP GAIN</text>
+<line x1="862.3" y1="410.0" x2="878.3" y2="410.0" stroke="#37506f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="878.3" y="300.0" width="188.6" height="220.0" rx="22" fill="#111f35" stroke="#fb7185" stroke-width="3"/>
+<text x="972.6" y="408.0" fill="#fb7185" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">OUTPUT METER</text>
+<line x1="1066.9" y1="410.0" x2="1082.9" y2="410.0" stroke="#37506f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1082.9" y="300.0" width="188.6" height="220.0" rx="22" fill="#111f35" stroke="#4ade80" stroke-width="3"/>
+<text x="1177.1" y="408.0" fill="#4ade80" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">OUTPUT TRIM</text>
+<line x1="1271.4" y1="410.0" x2="1287.4" y2="410.0" stroke="#37506f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1287.4" y="300.0" width="188.6" height="220.0" rx="22" fill="#111f35" stroke="#b8c7db" stroke-width="3"/>
+<text x="1381.7" y="408.0" fill="#b8c7db" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">LEVEL-MATCHED</text>
+<text x="1381.7" y="429.2" fill="#b8c7db" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">BYPASS</text>
+<line x1="72.0" y1="738.0" x2="1464.0" y2="738.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="766.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">INPUT METER · THRESHOLD / RATIO · GAIN REDUCTION · MAKEUP GAIN · OUTPUT METER · OUTPUT TRIM · LEVEL-MATCHED BYPASS</text>
+
+</svg>

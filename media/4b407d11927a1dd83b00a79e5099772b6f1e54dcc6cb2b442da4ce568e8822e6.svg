@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">한 시스템의 인상보다 반복 증거</title>
+<desc id="desc">studio, car, earbuds에서 같은 짧은 구간을 듣고 증상을 기록한 뒤 둘 이상에서 같은 문제인지 판정하고 mono와 reference track으로 재검증하는 translation evidence loop</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">한 시스템의 인상보다 반복 증거</text>
+<text x="72.0" y="126.0" fill="#b8c7db" font-size="24" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">한 시스템 인상보다 두 환경 이상 반복되는 증거</text>
+<line x1="72.0" y1="168.0" x2="1464.0" y2="168.0" stroke="#37506f" stroke-width="2"/>
+<rect x="58.0" y="280.0" width="145.3" height="245.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="3"/>
+<text x="72.0" y="307.0" fill="#22d3ee" font-size="15" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">01</text>
+<text x="130.7" y="407.5" fill="#22d3ee" font-size="16" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SAME EXPORT</text>
+<line x1="203.3" y1="402.5" x2="217.3" y2="402.5" stroke="#b8c7db" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="217.3" y="280.0" width="145.3" height="245.0" rx="22" fill="#111f35" stroke="#2dd4bf" stroke-width="3"/>
+<text x="231.3" y="307.0" fill="#2dd4bf" font-size="15" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">02</text>
+<text x="290.0" y="407.5" fill="#2dd4bf" font-size="16" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SAME TIMESTAMP</text>
+<line x1="362.7" y1="402.5" x2="376.7" y2="402.5" stroke="#b8c7db" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="376.7" y="280.0" width="145.3" height="245.0" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="3"/>
+<text x="390.7" y="307.0" fill="#fbbf24" font-size="15" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">03</text>
+<text x="449.3" y="407.5" fill="#fbbf24" font-size="16" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">STUDIO</text>
+<line x1="522.0" y1="402.5" x2="536.0" y2="402.5" stroke="#b8c7db" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="536.0" y="280.0" width="145.3" height="245.0" rx="22" fill="#111f35" stroke="#a78bfa" stroke-width="3"/>
+<text x="550.0" y="307.0" fill="#a78bfa" font-size="15" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">04</text>
+<text x="608.7" y="407.5" fill="#a78bfa" font-size="16" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">CAR</text>
+<line x1="681.3" y1="402.5" x2="695.3" y2="402.5" stroke="#b8c7db" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="695.3" y="280.0" width="145.3" height="245.0" rx="22" fill="#111f35" stroke="#fb7185" stroke-width="3"/>
+<text x="709.3" y="307.0" fill="#fb7185" font-size="15" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">05</text>
+<text x="768.0" y="407.5" fill="#fb7185" font-size="16" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">EARBUDS</text>
+<line x1="840.7" y1="402.5" x2="854.7" y2="402.5" stroke="#b8c7db" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="854.7" y="280.0" width="145.3" height="245.0" rx="22" fill="#111f35" stroke="#4ade80" stroke-width="3"/>
+<text x="868.7" y="307.0" fill="#4ade80" font-size="15" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">06</text>
+<text x="927.3" y="407.5" fill="#4ade80" font-size="16" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">REPEATS ON 2+?</text>
+<line x1="1000.0" y1="402.5" x2="1014.0" y2="402.5" stroke="#b8c7db" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1014.0" y="280.0" width="145.3" height="245.0" rx="22" fill="#111f35" stroke="#b8c7db" stroke-width="3"/>
+<text x="1028.0" y="307.0" fill="#b8c7db" font-size="15" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">07</text>
+<text x="1086.7" y="407.5" fill="#b8c7db" font-size="16" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">MONO CHECK</text>
+<line x1="1159.3" y1="402.5" x2="1173.3" y2="402.5" stroke="#b8c7db" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1173.3" y="280.0" width="145.3" height="245.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="3"/>
+<text x="1187.3" y="307.0" fill="#22d3ee" font-size="15" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">08</text>
+<text x="1246.0" y="407.5" fill="#22d3ee" font-size="16" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">REFERENCE CHECK</text>
+<line x1="1318.7" y1="402.5" x2="1332.7" y2="402.5" stroke="#b8c7db" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1332.7" y="280.0" width="145.3" height="245.0" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="3"/>
+<text x="1346.7" y="307.0" fill="#fbbf24" font-size="15" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">09</text>
+<text x="1405.3" y="407.5" fill="#fbbf24" font-size="16" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">TRANSLATION LOG</text>
+<line x1="72.0" y1="738.0" x2="1464.0" y2="738.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="766.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SAME EXPORT · SAME TIMESTAMP · STUDIO · CAR · EARBUDS · REPEATS ON 2+? · MONO CHECK · REFERENCE CHECK · TRANSLATION LOG</text>
+
+</svg>

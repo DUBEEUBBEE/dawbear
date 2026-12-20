@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>음향 입문: 샘플레이트란 무엇인가 | DAWBEAR</title><meta name="description" content="48kHz로 녹음한 모노 파일은 1초에 48,000개의 샘플을 담습니다. 10초짜리 파일이라면 한 채널에 48만 개가 들어가는 셈입니다."><link rel="icon" href="/dawbear/bear.svg">
+
+<link rel="canonical" href="https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-sample-rate.html">
+<meta property="og:title" content="음향 입문: 샘플레이트란 무엇인가 | DAWBEAR"><meta property="og:description" content="48kHz로 녹음한 모노 파일은 1초에 48,000개의 샘플을 담습니다. 10초짜리 파일이라면 한 채널에 48만 개가 들어가는 셈입니다."><meta property="og:type" content="article"><meta property="og:url" content="https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-sample-rate.html"><meta property="og:site_name" content="DAWBEAR">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"음향 입문: 샘플레이트란 무엇인가","url":"https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-sample-rate.html","description":"48kHz로 녹음한 모노 파일은 1초에 48,000개의 샘플을 담습니다. 10초짜리 파일이라면 한 채널에 48만 개가 들어가는 셈입니다.","inLanguage":"ko-KR","headline":"음향 입문: 샘플레이트란 무엇인가","author":{"@type":"Person","name":"xaeu","url":"https://dubeeubbee.github.io/dawbear/p/blog-page.html#author-xaeu"},"datePublished":"2026-06-17T05:28:28-07:00","dateModified":"2026-12-13T05:08:43-08:00","mainEntityOfPage":"https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-sample-rate.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dubeeubbee.github.io/dawbear/"},{"@type":"ListItem","position":2,"name":"음향 입문","item":"https://dubeeubbee.github.io/dawbear/p/sound-basics.html"},{"@type":"ListItem","position":3,"name":"음향 입문: 샘플레이트란 무엇인가","item":"https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-sample-rate.html"}]}]}</script>
+<link rel="stylesheet" href="/dawbear/_astro/Shell.ChC6Tknf.css">
+<link rel="stylesheet" href="/dawbear/_astro/_..DKMLfDm2.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<header class="mast"><div class="wrap topbar"><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
+<nav aria-label="주 메뉴"><a href="/dawbear/">홈</a><a href="/dawbear/p/curriculum.html">전체 강의</a><a href="/dawbear/#lab">실습실</a><a href="/dawbear/p/blog-page.html">소개</a></nav>
+<div class="actions"><form action="/dawbear/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/dawbear/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
+</div></header>
+<main id="main" class="wrap">
+<div class="reader">
+<article>
+<div class="head">
+<nav aria-label="현재 위치"><a href="/dawbear/">홈</a><span>›</span><a href="/dawbear/p/sound-basics.html">음향 입문</a><span>›</span><b>62강</b></nav>
+<h1>음향 입문: 샘플레이트란 무엇인가</h1>
+<div class="by"><a href="/dawbear/p/blog-page.html#author-xaeu"><img src="/dawbear/bear.svg" alt="" width="26" height="25"> xaeu</a><span><time datetime="2026-06-17T05:28:28-07:00">2026. 6. 17.</time> 발행</span><span><time datetime="2026-12-13T05:08:43-08:00">2026. 12. 13.</time> 수정</span><button id="save" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg><span>저장</span></button></div>
+
+
+</div>
+<details class="smalltoc"><summary>이 페이지의 목차</summary><a href="#dbx-beginner-1">시간축을 얼마나 자주 읽는가</a><a href="#dbx-beginner-2">높은 값이 요구하는 비용</a><a href="#dbx-beginner-3">처음 정하고 작업 중에는 맞춰 두기</a><a href="#dbx-misconception">96 kHz면 언제나 더 좋은 녹음일까</a><a href="#dbx-practice">1초에 몇 개의 샘플을 담을까?</a><a href="#dbx-references">참고한 자료</a><a href="#db-head-15">파일이 빠르고 높게 들릴 때: 변환과 잘못된 해석 구분하기</a></details>
+<div class="copy"><p class="dbx-beginner-opening">48kHz로 녹음한 모노 파일은 1초에 48,000개의 샘플을 담습니다. 10초짜리 파일이라면 한 채널에 48만 개가 들어가는 셈입니다.</p>
+<p class="dbx-beginner-opening">샘플레이트가 높아지면 1초 동안 저장하고 처리할 값이 늘지만, 그 숫자만으로 모든 음악에서 들리는 품질의 순위가 정해지지는 않습니다.</p>
+<section aria-labelledby="dbx-beginner-1" class="dbx-beginner-section"><h2 id="dbx-beginner-1">시간축을 얼마나 자주 읽는가</h2>
+<p>샘플레이트는 아날로그 신호의 값을 1초에 몇 번 읽는지를 나타냅니다. 보존하려는 최고 주파수보다 충분히 높은 속도로 읽고, 입력 필터로 그 범위를 벗어난 성분이 낮은 대역에 접히지 않게 줄이는 과정이 함께 필요합니다.</p>
+<p>샘플레이트 절반은 이론상의 중요한 한계이지만, 그 지점까지 실제 장비가 똑같은 성능을 낸다는 약속은 아닙니다. 변환기의 필터와 통과 대역도 함께 봐야 합니다.</p>
+</section><section aria-labelledby="dbx-beginner-2" class="dbx-beginner-section"><h2 id="dbx-beginner-2">높은 값이 요구하는 비용</h2>
+<p>같은 비트뎁스와 채널 수라면 샘플레이트가 두 배일 때 압축하지 않은 오디오의 데이터 양도 두 배가 됩니다. 저장 공간뿐 아니라 플러그인이 초당 처리할 값과 컴퓨터 부하도 늘 수 있습니다.</p>
+<p>버퍼가 같은 샘플 수라면 한 묶음의 시간은 짧아지지만, 전체 지연에는 장치와 드라이버의 다른 구간도 포함되므로 왕복 지연이 반드시 절반이 된다고 단정할 수는 없습니다.</p>
+</section><section aria-labelledby="dbx-beginner-3" class="dbx-beginner-section"><h2 id="dbx-beginner-3">처음 정하고 작업 중에는 맞춰 두기</h2>
+<p>음악 배포가 중심이면 해당 배포 규격을, 영상과 함께 움직이면 영상 작업 규격과 동기 조건을 먼저 살펴봅니다. 협업 파일과 오디오 장치의 설정도 같은지 살펴본 뒤 프로젝트를 시작합니다.</p>
+<p>이미 녹음한 뒤 숫자 표기만 바꾸면 재생 속도와 음높이가 달라질 수 있습니다. 실제 변환이 필요하면 원본을 남기고 목적지용 사본에 한 번만 적용합니다.</p>
+</section><aside aria-labelledby="dbx-misconception" class="dbx-misconception"><h2 id="dbx-misconception">96 kHz면 언제나 더 좋은 녹음일까</h2><p>높은 샘플레이트는 처리할 대역과 데이터 양을 늘리지만, 변환기·플러그인·컴퓨터·최종 규격을 떠나 보편적인 음질 우위를 보장하지 않습니다.</p></aside><section aria-labelledby="dbx-practice" class="dbx-practice"><h2 id="dbx-practice">1초에 몇 개의 샘플을 담을까?</h2><ol><li>다음 작업의 최종 용도가 음악 파일인지 영상 파일인지 한 줄로 적습니다.</li><li>사용할 프로젝트, 오디오 장치, 가져올 파일에서 표시된 샘플레이트를 각각 살펴봅니다.</li><li>서로 다른 값이 있다면 작업 시작 전에 어느 단계에서 변환할지 적고 원본 보존 위치를 정합니다.</li><li>더 높은 값을 고르려 한다면 저장 공간, 컴퓨터 부하, 후속 변환 가운데 실제 이유 하나를 써 봅니다.</li></ol>
+<p>같은 10초를 44.1kHz로 만들면 한 채널에 441,000개입니다. 올바르게 변환한 두 파일은 샘플 수가 달라도 재생 시간이 같습니다.</p>
+<p class="dbx-listen-cue">설정 숫자가 목적지와 장치 사이에서 일치하는지, 높은 값을 선택할 이유와 비용이 함께 적혔는지 살펴봅니다.</p><aside class="dbx-safety-note">설정을 살펴보는 동안 기존 프로젝트의 샘플레이트를 저장하거나 덮어쓰지 않습니다.</aside></section><details class="dbx-deep-dive"><summary>나이퀴스트 한계, 입력 필터의 전이 대역, 데이터 용량</summary><div class="dbx-deep-dive-body"><h2 id="dawbear-section-1">초당 샘플 수와 fs/2 한계를 같은 식으로 읽기</h2><p>첫 Nyquist 영역에서 대역 제한 신호를 일반적으로 복원하려면 <strong>fₘₐₓ &lt; fₛ/2</strong>, 즉 보존하려는 최고 주파수의 두 배보다 샘플레이트가 높아야 합니다. 경계에 정확히 걸친 성분까지 임의의 진폭·위상으로 복원한다고 보장하지 않습니다. 샘플레이트를 fₛ라고 하면 이론상의 경계 주파수는 fₛ/2이며, 44.1·48·96 kHz에서 각각 22.05·24·48 kHz입니다.</p><p>예를 들어 1 kHz 사인파를 fₛ=2 kHz에서 영점부터 표본화하면 sin(πn)=0이 되어 샘플이 모두 0입니다. 같은 경계 주파수라도 시작 위상이 달라지면 값이 달라집니다. 이 반례 때문에 정확히 두 샘플이면 충분하다고 외우지 않고, 실제 필터의 통과·전이 대역까지 포함해 여유를 둡니다.</p><div class="dawbear-table-wrap" style="overflow-x:auto;"><table class="dawbear-readable-table dbx-sample-rate-math"><caption>컨테이너 헤더를 제외한 24-bit 스테레오 선형 PCM 계산</caption><thead><tr><th scope="col">샘플레이트</th><th scope="col">Nyquist fs/2</th><th scope="col">1초 스테레오 24-bit PCM</th><th scope="col">60초 오디오 데이터</th></tr></thead><tbody><tr><td>44.1 kHz</td><td>22.05 kHz</td><td>2,116,800 bit</td><td>15.876 MB</td></tr><tr><td>48 kHz</td><td>24 kHz</td><td>2,304,000 bit</td><td>17.280 MB</td></tr><tr><td>96 kHz</td><td>48 kHz</td><td>4,608,000 bit</td><td>34.560 MB</td></tr></tbody></table></div><p>fs/2는 “그 지점까지 완벽한 음질”이라는 선이 아닙니다. 실제 변환기는 샘플링 전후에 필터를 사용하고, 통과 대역·전이 대역·저지 대역과 아날로그 회로 성능이 결과를 바꿉니다.</p><section aria-labelledby="dawbear-alias-title" class="dawbear-practice-widget" id="dawbear-alias-fold">
+<style>.dawbear-practice-widget {
+  border: 1px solid #bfcbd5;
+  border-radius: 12px;
+  margin: 1.8rem 0;
+  padding: clamp(1rem, 4vw, 1.5rem);
+  scroll-margin-top: 5rem;
+}
+.dawbear-practice-widget :is(h2, h3) { margin-top: 0; }
+.dawbear-practice-widget .dawbear-widget-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: .75rem;
+  margin: .8rem 0;
+}
+.dawbear-practice-widget label { display: grid; gap: .35rem; min-width: 0; font-weight: 650; }
+.dawbear-practice-widget input, .dawbear-practice-widget select {
+  width: 100%;
+  min-height: 44px;
+  box-sizing: border-box;
+  border: 1px solid #717f8d;
+  border-radius: 6px;
+  padding: .35rem .55rem;
+  font: inherit;
+  color: #172533;
+  background: #fff;
+}
+.dawbear-practice-widget :focus-visible { outline: 2px solid #274f79; outline-offset: 3px; }
+.dawbear-practice-widget [hidden] { display: none !important; }
+.dawbear-practice-widget .dawbear-widget-result { min-height: 2.7em; font-variant-numeric: tabular-nums; }
+.dawbear-practice-widget figure { margin: .9rem 0; }
+.dawbear-practice-widget canvas {
+  display: block;
+  width: 100%;
+  height: clamp(196px, 45vw, 300px);
+  box-sizing: border-box;
+  border: 1px solid #ccd5df;
+  border-radius: 6px;
+  background: #fff;
+}
+</style>
+<h2 id="dawbear-alias-title">샘플링에서 주파수가 접히는 위치 찾기</h2>
+<p>8 kHz로 표본을 뜨면 나이퀴스트 경계는 4 kHz입니다. 필터 없이 6 kHz를 읽으면 그 표본은 2 kHz 코사인과 구분할 수 없습니다. 한 샘플 주기마다 파형을 찍어 두 곡선이 같은 점을 지나는지 확인해 보세요.</p>
+<div class="dawbear-widget-controls" hidden="">
+<label for="dawbear-alias-rate">샘플레이트<select id="dawbear-alias-rate"><option value="8000">8,000 Hz</option><option value="16000">16,000 Hz</option><option value="44100">44,100 Hz</option><option value="48000">48,000 Hz</option></select></label>
+<label for="dawbear-alias-hz">입력 주파수 (0~24,000 Hz)<input id="dawbear-alias-hz" inputmode="numeric" max="24000" min="0" required="" step="1" type="number" value="6000"/></label>
+</div>
+<p class="dawbear-widget-result" role="status">기본 예시에서 6,000 Hz는 2,000 Hz로 접힙니다.</p>
+<figure>
+<canvas aria-label="샘플링 전 파형과 접힌 주파수" hidden="" role="img">두 파형은 8 kHz 표본 위치에서 같은 값을 가집니다.</canvas>
+<figcaption>가로축은 샘플 간격입니다. 갈색 점선은 입력 파형, 파란 실선은 접힌 파형, 파란 점은 실제로 읽는 위치입니다.</figcaption>
+</figure>
+<p>입력 주파수를 샘플레이트로 나눈 나머지가 r이면, 접힌 주파수는 r과 (샘플레이트 − r) 중 작은 값입니다. 계산은 위상이 0인 코사인 예시입니다. 0 Hz는 DC이며 나이퀴스트 경계에 걸친 신호는 위상에 따라 관측 진폭이 달라집니다.</p>
+<p><strong>작업에 적용하기.</strong> 피치가 높은 신스에 강한 새츄레이션을 걸었을 때 낮은 대역에 새 소리가 들리면, 플러그인의 오버샘플링을 바꾸고 출력 레벨을 맞춘 뒤 비교해 보세요. 실제 변환기는 안티앨리어싱 필터를 쓰며 이 그림은 특정 플러그인이나 변환기의 측정이 아닙니다. <a href="https://www.analog.com/media/en/technical-documentation/dsp-book/dsp_book_Ch3.pdf#page=6">디지털 신호 처리의 샘플링 정리</a></p>
+<script id="dawbear-alias-widget-script">
+(() => {
+'use strict';
+const accent = '#22517c';
+const comparison = '#9c4b29';
+const format = (value, digits = 2) => Number(value.toFixed(digits)).toLocaleString('ko-KR');
+
+function plot(canvas, chart) {
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  const width = canvas.clientWidth || 580;
+  const height = canvas.clientHeight || 250;
+  const resolution = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = Math.round(width * resolution);
+  canvas.height = Math.round(height * resolution);
+  ctx.scale(resolution, resolution);
+  const area = {left: 44, right: width - 18, top: 15, bottom: height - 29};
+  const px = value => area.left + (area.right - area.left) * (value - chart.x[0]) / (chart.x[1] - chart.x[0]);
+  const py = value => area.bottom - (area.bottom - area.top) * (value - chart.y[0]) / (chart.y[1] - chart.y[0]);
+
+  ctx.font = '11px system-ui, sans-serif';
+  ctx.lineWidth = 1;
+  function grid(ax, ticks) {
+    for (const [value, label] of ticks) {
+      const x = px(value), y = py(value);
+      ctx.strokeStyle = '#d9e0e7';
+      ctx.beginPath();
+      if (ax === 'x') {
+        ctx.moveTo(x, area.top);
+        ctx.lineTo(x, area.bottom);
+        ctx.textAlign = 'center';
+      } else {
+        ctx.moveTo(area.left, y);
+        ctx.lineTo(area.right, y);
+        ctx.textAlign = 'right';
+      }
+      ctx.stroke();
+      ctx.fillStyle = '#233645';
+      ctx.fillText(label, ax === 'x' ? x : area.left - 5, ax === 'x' ? area.bottom + 17 : y + 4);
+    }
+  }
+  grid('x', chart.xTicks);
+  grid('y', chart.yTicks);
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(area.left - 3, area.top - 3, area.right - area.left + 6, area.bottom - area.top + 6);
+  ctx.clip();
+  for (const series of chart.lines) {
+    ctx.strokeStyle = series.color;
+    ctx.lineWidth = series.width || 2;
+    ctx.setLineDash(series.dashed ? [5,4] : []);
+    ctx.beginPath();
+    series.points.forEach(([a,b], i) => {
+      const x = px(a), y = py(Math.max(chart.y[0], Math.min(chart.y[1], b)));
+      if (i === 0) ctx.moveTo(x,y);
+      else ctx.lineTo(x,y);
+    });
+    ctx.stroke();
+  }
+  for (const point of chart.dots || []) {
+    ctx.fillStyle = point.color || accent;
+    ctx.beginPath();
+    ctx.arc(px(point.x), py(point.y), point.size || 3.5, 0, 2 * Math.PI);
+    ctx.fill();
+  }
+  ctx.restore();
+}
+
+function bind(root, calculate) {
+  const controls = root.querySelector('.dawbear-widget-controls');
+  const result = root.querySelector('.dawbear-widget-result');
+  const canvas = root.querySelector('canvas');
+  function update() {
+    if ([...controls.querySelectorAll('input,select')].some(control => !control.validity.valid)) {
+      result.textContent = '표시된 범위의 숫자를 입력하면 새 결과를 볼 수 있습니다.';
+      canvas.hidden = true;
+      return;
+    }
+    const model = calculate();
+    result.textContent = model.result;
+    canvas.setAttribute('aria-label', model.description);
+    canvas.hidden = false;
+    plot(canvas, model.chart);
+  }
+  controls.hidden = false;
+  controls.addEventListener('input', update);
+  controls.addEventListener('change', update);
+  if (typeof ResizeObserver !== 'undefined') {
+    const observer = new ResizeObserver(update);
+    observer.observe(root.querySelector('figure'));
+  }
+  update();
+}
+
+function foldedFrequency(frequency, sampleRate) {
+  const remainder = frequency % sampleRate;
+  return Math.min(remainder, sampleRate - remainder);
+}
+
+function start(root) {
+  const controls = id => Number(root.querySelector('#'+id).value);
+  bind(root, () => {
+    const sampleRate = controls('dawbear-alias-rate');
+    const frequency = controls('dawbear-alias-hz');
+    const folded = foldedFrequency(frequency,sampleRate);
+    const nyquist = sampleRate/2;
+    const wave = (hz, index) => Math.cos(2*Math.PI*hz*index/sampleRate);
+    const modelLine = hz => Array.from({length:481}, (_,index) => {
+      const ordinal=index/60;
+      return [ordinal,wave(hz,ordinal)];
+    });
+    return {
+      result: `나이퀴스트 ${format(nyquist,0)} Hz \u00b7 입력 ${format(frequency,0)} Hz \u2192 샘플에서 구별할 수 있는 접힌 주파수 ${format(folded,0)} Hz`,
+      description: `입력 ${frequency} Hz와 접힌 ${folded} Hz의 파형은 샘플 위치에서 일치합니다. 샘플레이트는 ${sampleRate} Hz입니다.`,
+      chart: {
+        x:[0,8], y:[-1,1], xTicks:[0,2,4,6,8].map(x=>[x,x]), yTicks:[[-1,'\u22121'],[0,'0'],[1,'1']],
+        lines:[
+          {color:comparison,dashed:true,points:modelLine(frequency)},
+          {color:accent,points:modelLine(folded)}
+        ],
+        dots:Array.from({length:9},(_,index)=>({x:index,y:wave(frequency,index)}))
+      }
+    };
+  });
+}
+
+start(document.getElementById('dawbear-alias-fold'));
+})();
+</script>
+</section>
+<h2 id="dawbear-section-2">안티앨리어싱 필터에 전이 대역이 필요한 까닭</h2><p>ADC에 fs/2보다 높은 성분이 충분히 들어오면 첫 Nyquist 영역으로 접혀 원래 없던 낮은 주파수처럼 나타날 수 있습니다. 이를 앨리어싱이라고 합니다. 입력의 안티앨리어싱 필터는 보존 대역 밖 에너지를 샘플링 전에 줄입니다. 반도체 회사 아나로그디바이스(Analog Devices) 자료가 설명하듯 실제 필터는 벽처럼 즉시 떨어지지 않으므로 전이 대역이 필요합니다.</p><ul class="dbx-antialias-questions">
+<li>보존할 최고 대역과 변환기 통과대역을 구분합니다.</li>
+<li>fs/2 바로 아래까지 같은 성능이라고 추정하지 않고 필터 응답을 확인합니다.</li>
+<li>소프트웨어 오실레이터나 왜곡 플러그인도 내부 오버샘플링 또는 대역 제한 방식에 따라 앨리어싱이 달라질 수 있습니다.</li>
+<li>높은 프로젝트 샘플레이트가 모든 플러그인의 내부 설계를 자동으로 개선한다고 가정하지 않습니다.</li>
+</ul><p>디지털 발진기의 파형 고조파를 Nyquist 주파수 아래로 제한하면 앨리어싱을 줄일 수 있습니다. 이는 샘플 점을 촘촘하게 그리는 문제보다, 보존할 성분과 접혀 들어올 성분을 주파수 영역에서 구분하는 문제입니다.</p><h2 id="dawbear-section-3">44.1·48·96 kHz를 목적지 사양에서 거꾸로 고르기</h2><figure class="dbx-sound-figure"><img alt="목적지 사양과 Nyquist·CPU·저장공간 비용으로 44.1·48·96 kHz를 고르는 결정도" class="dbx-p0-clean-svg" data-dbx-public-asset-sha256="d570ff43706bb13a957fc627ed15c8e644b3a1427fca67043462595cfc153864" decoding="async" fetchpriority="high" height="864" loading="lazy" src="/dawbear/media/2423910aaba6d1960bd0a59fa8da2d30f3e2c2c04f6584f6cd4980fadb2bc43e.svg" width="1536"/><figcaption>샘플레이트(sample rate)는 목적지 사양과 변환·처리 비용으로 선택합니다. 세 값 사이에 보편적인 음질 서열을 두지 않습니다.</figcaption></figure><p>목적지가 CD-DA 또는 특정 음악 유통사의 44.1 kHz를 요구하면 그 문서를 따릅니다. 영상 제작이 48 kHz와 기준 동기를 요구하면 48 kHz가 작업 절차의 기준입니다. EBU R83도 텔레비전 환경에서 48 kHz와 영상 기준 동기화를 권고합니다. 이것은 48 kHz가 모든 음악 세션에서 더 좋다는 뜻이 아닙니다.</p><p>목적지가 여러 개면 원본 세션 샘플레이트의 고해상도 PCM 마스터를 보존하고 각 납품 사본에서 필요한 SRC를 한 번 수행합니다. 목적지 문서가 없을 때는 인터페이스 안정성, 협업 상대의 세션, CPU 헤드룸, 예상 녹음 시간과 저장 용량을 비교합니다.</p><dl>
+<dt>44.1 kHz 후보</dt><dd>44.1 kHz 납품 중심이고 원본 자산도 같은 샘플레이트며 불필요한 변환을 피할 때입니다.</dd>
+<dt>48 kHz 후보</dt><dd>영상·방송 또는 48 kHz 클록 환경과 맞추고 교환 사양이 명시될 때입니다.</dd>
+<dt>88.2/96 kHz 후보</dt><dd>특정 처리, 측정 또는 변환기 작업 절차의 이점과 두 배 안팎의 비용을 실제로 검증할 때입니다.</dd>
+</dl><h2 id="dawbear-section-4">높은 샘플레이트의 CPU·저장 공간·지연 비용 계산</h2><p>압축되지 않은 PCM 오디오 데이터는 <strong>sample rate × bit depth × channel 수</strong>에 비례합니다. 96 kHz·24비트 스테레오는 48 kHz·24비트 스테레오의 정확히 두 배인 초당 4.608메가비트(4.608 Mbit/s)입니다. 컨테이너 헤더는 작지만 메타데이터와 정렬에 따라 총 파일 크기는 조금 달라질 수 있습니다.</p><p>CPU도 대체로 초당 처리해야 할 샘플 수와 함께 늘지만 정확히 선형이라고 약속할 수는 없습니다. 플러그인 오버샘플링, FFT 블록, 보이스 수, 디스크 캐시와 오디오 드라이버 버퍼가 관여합니다. 같은 프로젝트를 복제해 실제 실시간 성능과 오프라인 바운스 시간을 재야 합니다.</p><p>지연을 샘플 단위로 고정하면 높은 샘플레이트에서 같은 샘플 수가 더 짧은 시간에 해당하지만, 인터페이스가 버퍼를 바꾸거나 변환기 안전 버퍼가 달라지면 전체 왕복 지연이 단순히 절반이 되지는 않습니다.</p><h2 id="dawbear-section-5">세션 중간 샘플레이트 변경을 피하는 이유</h2><p>Logic Pro는 프로젝트 샘플레이트와 오디오 장치 샘플레이트를 맞추고, 이미 녹음·가져오기한 뒤 프로젝트 샘플레이트를 바꾸면 자산 불일치와 음높이/속도 문제가 생길 수 있다고 경고합니다. 따라서 새 세션을 만들 때 샘플레이트와 클록을 결정하고, 변경이 필요하면 원본을 보존한 사본과 명시적 SRC 계획을 만듭니다.</p><ol>
+<li>인터페이스, 통합 기기(Aggregate Device), 디지털 입력의 클록 소스와 지원 샘플레이트를 확인합니다.</li>
+<li>프로젝트, 녹음기, 가져온 파일의 샘플레이트를 목록에 적습니다.</li>
+<li>불일치 자산은 재생 중 자동 SRC를 하는지, 복사하면서 변환했는지 구분합니다.</li>
+<li>변환 뒤 지속 시간, 음높이, 시작 오프셋과 디코딩한 헤더를 다시 확인합니다.</li>
+</ol><p>샘플레이트가 불일치하는 파일의 메타데이터만 44.1↔48로 바꾸면 샘플값의 시간 해석이 달라져 속도와 음높이가 변합니다. 실제 리샘플링과 헤더 값만 바꾸는 작업을 혼동하지 않습니다.</p><h2 id="dawbear-section-6">60초 PCM과 오프라인 SRC로 비용·변환을 검증하는 실습</h2><p>같은 60초 스테레오 프로젝트를 44.1, 48, 96 kHz 세 사본으로 만듭니다. 시험 음원과 플러그인 설정, 버퍼, 렌더 모드를 고정하고 각 사본의 PCM 오디오 데이터, 프로젝트 CPU 피크, 드롭아웃, 오프라인 바운스 시간을 기록합니다. 청취 선호를 먼저 쓰지 않습니다.</p><p>48 kHz 원본을 보존하고 44.1 kHz 납품 사본에는 필요한 SRC를 한 번 적용합니다. 원본과 차이를 살피려는 별도 진단 사본만 다시 48 kHz로 바꿔 널 잔차를 확인합니다. 이 진단 사본은 왕복 SRC 두 회를 거친 결과이므로 납품 사본과 구분합니다. 완전 상쇄만을 SRC 합격 조건으로 삼지 말고 통과·전이 대역, 앨리어싱·이미징, 길이와 시작·끝을 함께 봅니다.</p><p>세 비교본은 플러그인 모드와 게인을 같게 두고, 컨테이너 부가 정보를 PCM 데이터량에 넣지 않습니다. 파일 사이의 음량 차이를 샘플레이트의 우열로 읽지 말고, 목적지 사양·나이퀴스트 한계·분당 용량·CPU 사용량·샘플레이트 변환 횟수와 검증 파일을 한 표에 남깁니다.</p><h2 id="dawbear-section-7">샘플레이트 자주 묻는 질문과 변환기·DAW 1차 자료</h2><h3>96 kHz는 무조건 더 좋은 녹음인가요?</h3><p>아닙니다. 변환기/필터와 처리 목적, CPU·저장 용량, 납품 변환을 함께 검증해야 합니다.</p><h3>44.1 kHz를 영상에 사용하면 소리가 나쁜가요?</h3><p>음질 서열보다 동기와 납품 사양 문제입니다. 상대 시스템이 48 kHz를 요구하면 변환·클록 계획을 따릅니다.</p><p>관련 강의에서는 비트 심도·녹음 파일 사양과 최종 내보내기 변환 순서를 이어서 확인합니다.</p><p>공식 개발자·표준 자료입니다.</p></div></details>
+<section aria-labelledby="dbx-references" class="dbx-references"><h2 id="dbx-references">참고한 자료</h2>
+<ul class="dbx-source-list"><li><a href="/dawbear/2026/06/sound-basics-bit-depth.html">고정 PCM의 비트 심도와 양자화</a></li><li><a href="/dawbear/2026/06/sound-basics-recording-file-settings.html">녹음 파일 설정 확인</a></li><li><a href="/dawbear/2026/06/sound-basics-export-settings.html">목적지 규격에 따른 내보내기 순서</a></li></ul>
+<ul class="dbx-source-list"><li><a href="https://www.analog.com/en/resources/glossary/nyquist.html">Analog Devices Nyquist definition</a></li><li><a href="https://www.analog.com/en/resources/technical-articles/guide-to-antialiasing-filter-basics.html">Analog Devices anti-alias filter basics</a></li><li><a href="https://support.apple.com/en-gb/guide/logicpro/lgcpce0958b8/mac">Apple Logic Pro project sample rate</a></li><li><a href="https://developer.apple.com/documentation/avfaudio/building-a-signal-generator">Apple Developer band-limited signal generator</a></li><li><a href="https://tech.ebu.ch/files/live/sites/tech/files/shared/r/r083.pdf">EBU R83 television digital-audio synchronization</a></li></ul>
+</section>
+<section id="dbx-lab-sample-rate-label"><h2 id="db-head-15">파일이 빠르고 높게 들릴 때: 변환과 잘못된 해석 구분하기</h2><p>48 kHz로 저장된 10초 WAV에는 채널당 480,000개의 샘플이 들어 있습니다. 제대로 44.1 kHz로 변환하면 샘플 수는 441,000개가 되고 길이와 음정은 유지됩니다. 반대로 샘플 수를 건드리지 않고 같은 데이터를 44.1 kHz라고 잘못 읽으면 약 10.88초가 되어 느리고 낮게 들립니다. 반대 방향도 같습니다. 44.1 kHz로 만든 파일을 48 kHz처럼 읽으면 더 빠르고 높게 들립니다.</p><ol><li>프로젝트에는 손대지 말고, 48 kHz로 저장한 10초 WAV와 정상 변환한 44.1 kHz 사본을 만듭니다. 두 파일의 샘플레이트와 길이를 파일 정보 또는 오디오 편집기에서 확인합니다. 템포를 자동으로 맞추는 기능은 끕니다.</li><li>44.1 kHz 사본이 10초가 아니거나 음정이 바뀌었다면 프로젝트에 다시 올려 Warp·Flex 같은 템포 맞춤이 꺼졌는지 먼저 확인합니다. 정상적인 샘플레이트 변환 자체가 의도적으로 음정을 옮기는 기능은 아닙니다.</li><li>인터페이스의 클록 설정이나 이미 손상된 파일 헤더가 원인인 경우 일반 변환으로 해결할 수 없을 수 있습니다. 원본을 보존하고 녹음 당시 샘플레이트와 장치 설정이 무엇이었는지부터 확인하세요.</li></ol><p>길이 변화가 약 8.84%인지 확인하면 48/44.1 kHz 불일치를 의심할 근거는 생깁니다. 다만 그 수치만으로 실제 원인을 확정하지는 않습니다.</p></section>
+<nav aria-label="음향 입문 이어 읽기" class="dbx-course-links"><ul><li><span>이전 강의</span> <a href="/dawbear/2026/06/sound-basics-analog-digital-audio.html">아날로그와 디지털 오디오 차이</a></li><li><span>다음 강의</span> <a href="/dawbear/2026/06/sound-basics-bit-depth.html">비트뎁스란 무엇인가</a></li><li><span>전체 과정</span> <a href="/dawbear/p/sound-basics.html">음향 입문 전체 강의</a></li></ul></nav></div>
+<div class="pager"><a href="/dawbear/2026/06/sound-basics-analog-digital-audio.html"><small>← 이전 강의</small>음향 입문: 아날로그와 디지털 오디오 차이</a><a href="/dawbear/2026/06/sound-basics-bit-depth.html"><small>다음 강의 →</small>음향 입문: 비트뎁스란 무엇인가</a></div>
+</article>
+<aside class="toc"><b>이 강의의 목차</b><nav><a href="#dbx-beginner-1">시간축을 얼마나 자주 읽는가</a><a href="#dbx-beginner-2">높은 값이 요구하는 비용</a><a href="#dbx-beginner-3">처음 정하고 작업 중에는 맞춰 두기</a><a href="#dbx-misconception">96 kHz면 언제나 더 좋은 녹음일까</a><a href="#dbx-practice">1초에 몇 개의 샘플을 담을까?</a><a href="#dbx-references">참고한 자료</a><a href="#db-head-15">파일이 빠르고 높게 들릴 때: 변환과 잘못된 해석 구분하기</a></nav>
+<a href="#top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"></path></svg>맨 위로</a></aside></div>
+</main>
+<footer class="foot"><div class="wrap"><div><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/dawbear/p/blog-page.html">소개</a><a href="/dawbear/p/blog-page_31.html">문의</a><a href="/dawbear/p/blog-page_563.html">개인정보처리방침</a><a href="/dawbear/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
+<script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
+<script type="module" src="/dawbear/_astro/_...slug_.astro_astro_type_script_index_0_lang.DlVH31xc.js"></script>

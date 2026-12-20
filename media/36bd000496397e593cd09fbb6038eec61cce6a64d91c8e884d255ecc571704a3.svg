@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img">
+<title data-alt-exact="청취점 주변 아홉 좌표와 공통·국소·보류 판정을 표시한 3×3 저음 측정도">청취점 주변 아홉 좌표와 공통·국소·보류 판정을 표시한 3×3 저음 측정도</title>
+<desc data-caption-exact="아홉 점 비교는 문제의 공간 범위를 가늠하는 로컬 실험입니다. 7/9와 1–2/9 기준은 교육용 휴리스틱이며 표준 판정값이 아닙니다.">아홉 점 비교는 문제의 공간 범위를 가늠하는 로컬 실험입니다. 7/9와 1–2/9 기준은 교육용 휴리스틱이며 표준 판정값이 아닙니다.</desc>
+
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06111f"/><stop offset="1" stop-color="#172554"/></linearGradient>
+<marker id="cyanArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#67e8f9"/></marker>
+<marker id="amberArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fbbf24"/></marker>
+<marker id="redArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fb7185"/></marker>
+<style>
+text{font-family:"Apple SD Gothic Neo","Noto Sans KR",sans-serif}.title{font-size:42px;font-weight:850;fill:#f8fafc}.subtitle{font-size:19px;font-weight:650;fill:#bae6fd}.panel-title{font-size:23px;font-weight:850;fill:#f8fafc}.label{font-size:19px;font-weight:750;fill:#e2e8f0}.small{font-size:20px;font-weight:650;fill:#cbd5e1}.tiny{font-size:18px;font-weight:650;fill:#cbd5e1}.micro{font-size:18px;font-weight:650;fill:#cbd5e1}.accent{font-size:19px;font-weight:850;fill:#a5f3fc}.amber{font-size:18px;font-weight:850;fill:#fde68a}.danger{font-size:18px;font-weight:850;fill:#fecaca}.dark{font-size:18px;font-weight:900;fill:#0f172a}.mobile-title{font-size:38px;font-weight:850;fill:#f8fafc}.mobile-subtitle{font-size:21px;font-weight:650;fill:#bae6fd}.mobile-panel{font-size:26px;font-weight:850;fill:#f8fafc}.mobile-label{font-size:22px;font-weight:750;fill:#e2e8f0}.mobile-small{font-size:19px;font-weight:650;fill:#cbd5e1}.mobile-tiny{font-size:17px;font-weight:650;fill:#cbd5e1}.mobile-micro{font-size:18px;font-weight:650;fill:#cbd5e1}.mobile-accent{font-size:23px;font-weight:850;fill:#a5f3fc}.mobile-danger{font-size:21px;font-weight:850;fill:#fecaca}.mobile-dark{font-size:20px;font-weight:900;fill:#0f172a}
+</style></defs>
+<rect width="1536" height="864" fill="url(#bg)"/>
+<rect x="28" y="28" width="1480" height="808" rx="28" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="58" y="82" class="title" text-anchor="start">3×3 아홉 좌표 저음 지도</text>
+<text x="58" y="116" class="subtitle" text-anchor="start">아홉 좌표의 공통·국소·보류 후보를 비표준 로컬 휴리스틱으로 기록합니다.</text>
+
+<rect x="46" y="145" width="1444" height="395" rx="20" fill="#071d30" stroke="#38bdf8" stroke-width="2"/>
+<rect x="64" y="151" width="1408" height="35" rx="12" fill="#172033" stroke="#a78bfa" stroke-width="2"/>
+<text x="768" y="175" class="small" text-anchor="middle">ROOM HUB → 저주파 peak·null → 원인 분리</text>
+<text x="221" y="207" class="label" text-anchor="middle" data-exact="x −20/0/+20 cm">x −20/0/+20 cm</text>
+<text x="58" y="347" class="label" text-anchor="middle" transform="rotate(-90 58 347)" data-exact="y −20/0/+20 cm">y −20/0/+20 cm</text>
+<rect x="92" y="218" width="86" height="86" rx="4" fill="#17324d" stroke="#60a5fa" stroke-width="1"/>
+<circle cx="135" cy="261" r="15" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="135" y="266" class="dark" text-anchor="middle">1</text>
+<rect x="178" y="218" width="86" height="86" rx="4" fill="#17324d" stroke="#60a5fa" stroke-width="1"/>
+<circle cx="221" cy="261" r="15" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="221" y="266" class="dark" text-anchor="middle">2</text>
+<rect x="264" y="218" width="86" height="86" rx="4" fill="#17324d" stroke="#60a5fa" stroke-width="1"/>
+<circle cx="307" cy="261" r="15" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="307" y="266" class="dark" text-anchor="middle">3</text>
+<rect x="92" y="304" width="86" height="86" rx="4" fill="#17324d" stroke="#60a5fa" stroke-width="1"/>
+<circle cx="135" cy="347" r="15" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="135" y="352" class="dark" text-anchor="middle">4</text>
+<rect x="178" y="304" width="86" height="86" rx="4" fill="#17324d" stroke="#60a5fa" stroke-width="1"/>
+<circle cx="221" cy="347" r="15" fill="#fbbf24" stroke="none" stroke-width="0"/>
+<text x="221" y="352" class="dark" text-anchor="middle">5</text>
+<rect x="264" y="304" width="86" height="86" rx="4" fill="#17324d" stroke="#60a5fa" stroke-width="1"/>
+<circle cx="307" cy="347" r="15" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="307" y="352" class="dark" text-anchor="middle">6</text>
+<rect x="92" y="390" width="86" height="86" rx="4" fill="#17324d" stroke="#60a5fa" stroke-width="1"/>
+<circle cx="135" cy="433" r="15" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="135" y="438" class="dark" text-anchor="middle">7</text>
+<rect x="178" y="390" width="86" height="86" rx="4" fill="#17324d" stroke="#60a5fa" stroke-width="1"/>
+<circle cx="221" cy="433" r="15" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="221" y="438" class="dark" text-anchor="middle">8</text>
+<rect x="264" y="390" width="86" height="86" rx="4" fill="#17324d" stroke="#60a5fa" stroke-width="1"/>
+<circle cx="307" cy="433" r="15" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="307" y="438" class="dark" text-anchor="middle">9</text>
+<text x="221" y="493" class="accent" text-anchor="middle" data-exact="9개 좌표">9개 좌표</text>
+<text x="221" y="517" class="tiny" text-anchor="middle">same z · same orientation</text>
+<rect x="420" y="222" width="300" height="140" rx="16" fill="#164e46" stroke="#34d399" stroke-width="2"/>
+<text x="570" y="276" class="panel-title" text-anchor="middle" data-exact="≥7/9 공통 후보">≥7/9 공통 후보</text>
+<text x="570" y="322" class="small" text-anchor="middle">다음 검사 후보 · 원인 확정 아님</text>
+<rect x="760" y="222" width="300" height="140" rx="16" fill="#3a2f12" stroke="#fbbf24" stroke-width="2"/>
+<text x="910" y="276" class="panel-title" text-anchor="middle" data-exact="1–2/9 국소 후보">1–2/9 국소 후보</text>
+<text x="910" y="322" class="small" text-anchor="middle">다음 검사 후보 · 원인 확정 아님</text>
+<rect x="1100" y="222" width="300" height="140" rx="16" fill="#32275c" stroke="#a78bfa" stroke-width="2"/>
+<text x="1250" y="276" class="panel-title" text-anchor="middle" data-exact="3–6/9 보류">3–6/9 보류</text>
+<text x="1250" y="322" class="small" text-anchor="middle">다음 검사 후보 · 원인 확정 아님</text>
+<rect x="660" y="392" width="500" height="66" rx="14" fill="#3a1f24" stroke="#fb7185" stroke-width="2"/>
+<text x="910" y="433" class="danger" text-anchor="middle" data-exact="교육용 휴리스틱">교육용 휴리스틱</text>
+<text x="910" y="455" class="tiny" text-anchor="middle">표준/방 전체 판정 아님</text>
+<rect x="64" y="495" width="1408" height="39" rx="13" fill="#3a1f24" stroke="#fb7185" stroke-width="2"/>
+<text x="768" y="520" class="danger" text-anchor="middle" data-exact="dBFS ≠ SPL">dBFS ≠ SPL  ·  lowest usable-SNR  ·  휴식/누적 A-weighted exposure  ·  증상/distortion/rattle/limiter 즉시 중단</text>
+<rect x="46" y="552" width="900" height="266" rx="20" fill="#0b2338" stroke="#38bdf8" stroke-width="2"/>
+<text x="72" y="587" class="panel-title" text-anchor="start">측정 조건 · 기록할 조건</text>
+<rect x="962" y="552" width="528" height="266" rx="20" fill="#3a1f24" stroke="#f87171" stroke-width="2"/>
+<text x="988" y="587" class="panel-title" text-anchor="start">오해 방지 · 금지 문구</text>
+<g data-exact="same mic height/orientation"><text x="72" y="622" class="small" text-anchor="start">• same mic height/orientation</text></g>
+<g data-exact="same sweep and gain"><text x="72" y="658" class="small" text-anchor="start">• same sweep and gain</text></g>
+<g data-exact="same speaker/channel state"><text x="72" y="694" class="small" text-anchor="start">• same speaker/channel state</text></g>
+<g data-exact="방 전체의 공식 판정"><text x="988" y="622" class="tiny" text-anchor="start">× 방 전체의 공식 판정</text></g>
+<g data-exact="ISO 판정 임계값"><text x="1235" y="622" class="tiny" text-anchor="start">× ISO 판정 임계값</text></g>
+<g data-exact="한 점 측정으로 결론"><text x="988" y="686" class="tiny" text-anchor="start">× 한 점 측정으로 결론</text></g>
+<g data-exact="마이크 높이 변경"><text x="1235" y="686" class="tiny" text-anchor="start">× 마이크 높이 변경</text></g>
+
+</svg>

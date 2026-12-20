@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">Headphone과 speaker의 귀 도달 경로</title>
+<desc id="desc">헤드폰은 좌우 드라이버가 각 귀에 주로 직접 도달하고 스피커는 양쪽 스피커가 두 귀에 도달하며 interaural crosstalk와 early room reflection이 더해지는 경로 비교</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">Headphone과 speaker의 귀 도달 경로</text>
+<text x="72.0" y="126.0" fill="#b8c7db" font-size="24" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">귀 도달 경로·fit·room을 우열 판단보다 먼저 분리</text>
+<line x1="72.0" y1="168.0" x2="1464.0" y2="168.0" stroke="#37506f" stroke-width="2"/>
+<rect x="70.0" y="230.0" width="683.0" height="450.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="4"/>
+<text x="411.5" y="285.0" fill="#22d3ee" font-size="25" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">HEADPHONE</text>
+<circle cx="254.4" cy="385.0" r="45.0" fill="#172945" stroke="#22d3ee" stroke-width="2"/>
+<text x="254.4" y="392.0" fill="#22d3ee" font-size="16" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">L DRIVER</text>
+<line x1="254.4" y1="432.0" x2="254.4" y2="515.0" stroke="#2dd4bf" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="254.4" y="555.0" fill="#2dd4bf" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">LEFT EAR</text>
+<circle cx="568.6" cy="385.0" r="45.0" fill="#172945" stroke="#22d3ee" stroke-width="2"/>
+<text x="568.6" y="392.0" fill="#22d3ee" font-size="16" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">R DRIVER</text>
+<line x1="568.6" y1="432.0" x2="568.6" y2="515.0" stroke="#2dd4bf" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="568.6" y="555.0" fill="#2dd4bf" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">RIGHT EAR</text>
+<text x="411.5" y="595.0" fill="#b8c7db" font-size="18" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">DIRECT TO EACH EAR · SEAL / FIT</text>
+<rect x="783.0" y="230.0" width="683.0" height="450.0" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="4"/>
+<text x="1124.5" y="285.0" fill="#fbbf24" font-size="25" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SPEAKER</text>
+<rect x="911.8" y="330.0" width="84.0" height="80.0" rx="12" fill="#172945" stroke="#fbbf24" stroke-width="3"/>
+<text x="953.8" y="380.0" fill="#fbbf24" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">L</text>
+<rect x="1253.2" y="330.0" width="84.0" height="80.0" rx="12" fill="#172945" stroke="#fbbf24" stroke-width="3"/>
+<text x="1295.2" y="380.0" fill="#fbbf24" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">R</text>
+<circle cx="1056.2" cy="500.0" r="37.0" fill="#172945" stroke="#2dd4bf" stroke-width="2"/>
+<text x="1056.2" y="507.0" fill="#2dd4bf" font-size="14" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">L EAR</text>
+<circle cx="1192.8" cy="500.0" r="37.0" fill="#172945" stroke="#2dd4bf" stroke-width="2"/>
+<text x="1192.8" y="507.0" fill="#2dd4bf" font-size="14" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">R EAR</text>
+<line x1="953.8" y1="410.0" x2="1056.2" y2="460.0" stroke="#2dd4bf" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="953.8" y1="410.0" x2="1192.8" y2="460.0" stroke="#2dd4bf" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1295.2" y1="410.0" x2="1056.2" y2="460.0" stroke="#2dd4bf" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1295.2" y1="410.0" x2="1192.8" y2="460.0" stroke="#2dd4bf" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1124.5" y="560.0" fill="#a78bfa" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">BOTH EARS · INTERAURAL CROSSTALK</text>
+<text x="1124.5" y="590.0" fill="#b8c7db" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">EARLY REFLECTION · ROOM</text>
+<line x1="72.0" y1="738.0" x2="1464.0" y2="738.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="766.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">HEADPHONE · DIRECT TO EACH EAR · SEAL / FIT · SPEAKER · BOTH EARS · INTERAURAL CROSSTALK · EARLY REFLECTION · ROOM</text>
+
+</svg>

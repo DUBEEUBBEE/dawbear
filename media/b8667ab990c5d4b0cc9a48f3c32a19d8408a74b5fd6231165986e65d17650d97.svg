@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#081426"/>
+<text x="72" y="96.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="58" font-weight="700">기타 앰프 콘 이동 격자</text>
+<text x="72" y="140.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="400">그릴 밖 capsule center · 같은 거리에서 2–3 cm 이동</text>
+<circle cx="420" cy="520" r="285" fill="#142c47" stroke="#f7fbff" stroke-width="5"/>
+<circle cx="420" cy="520" r="105" fill="#10233b" stroke="#ffad42" stroke-width="5"/>
+<text x="363.5" y="519.75" fill="#ffad42" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="26" font-weight="700">DUST CAP</text>
+<text x="359.5" y="784.0" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="24" font-weight="700">CONE EDGE</text>
+<circle cx="420" cy="520" r="19" fill="#ff6b6b"/>
+<text x="406.5" y="578.625" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">C0</text>
+<circle cx="565" cy="520" r="19" fill="#ffad42"/>
+<text x="554.5" y="578.625" fill="#ffad42" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">C1</text>
+<circle cx="695" cy="520" r="19" fill="#38d6d0"/>
+<text x="682.0" y="578.625" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">E0</text>
+<polyline points="420,875 695,875" fill="none" stroke="#38d6d0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="695,875 681.3596076470479,883.3629956628905 681.3596076470479,866.6370043371095" fill="#38d6d0"/>
+<text x="497.0" y="833.625" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">2–3 cm steps</text>
+<rect x="815" y="240" width="730" height="205" rx="22" fill="#10233b" stroke="#6fa8ff" stroke-width="3"/>
+<circle cx="855" cy="280" r="23" fill="#6fa8ff"/>
+<text x="851.0" y="288.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">1</text>
+<text x="893" y="285.0" fill="#6fa8ff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">이동 전 조건 고정</text>
+<text x="842" y="332.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">grille distance · amp controls · preamp gain · riff</text>
+<rect x="815" y="475" width="730" height="205" rx="22" fill="#10233b" stroke="#c597ff" stroke-width="3"/>
+<circle cx="855" cy="515" r="23" fill="#c597ff"/>
+<text x="849.0" y="523.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">2</text>
+<text x="893" y="520.0" fill="#c597ff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">위치 후 각도 비교</text>
+<text x="842" y="567.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">C0/C1/E0 on-axis first · then selected point 0° → 20° off-axis</text>
+<rect x="815" y="710" width="730" height="170" rx="22" fill="#10233b" stroke="#ff6b6b" stroke-width="3"/>
+<circle cx="855" cy="750" r="23" fill="#ff6b6b"/>
+<text x="852.0" y="758.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">!</text>
+<text x="893" y="755.0" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">안전 확인</text>
+<text x="842" y="802.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">청력 보호 · 전원 커비닛 개방 금지 · 스탠드 고정</text>
+</svg>

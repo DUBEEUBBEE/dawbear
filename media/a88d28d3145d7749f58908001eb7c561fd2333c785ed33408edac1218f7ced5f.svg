@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">공간 단서와 모노 위험을 같은 표에서 보기</title>
+<desc id="desc">A B XY ORTF의 시간차, 레벨차, 공간감, 모노 합산 위험을 절대 순위 없이 비교하는 의사결정 표</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">공간 단서와 모노 위험을 같은 표에서 보기</text>
+<text x="72.0" y="120.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">절대 순위 대신 현재 소스·방·납품 조건으로 선택</text>
+<line x1="72.0" y1="165.0" x2="1464.0" y2="165.0" stroke="#37506f" stroke-width="2"/>
+<rect x="75.0" y="225.0" width="330.0" height="185.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="3"/>
+<text x="99.0" y="267.0" fill="#22d3ee" font-size="18" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">01</text>
+<text x="240.0" y="316.0" fill="#f8fafc" font-size="21" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">METHOD</text>
+<rect x="427.0" y="225.0" width="330.0" height="185.0" rx="22" fill="#111f35" stroke="#4ade80" stroke-width="3"/>
+<text x="451.0" y="267.0" fill="#4ade80" font-size="18" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">02</text>
+<text x="592.0" y="316.0" fill="#f8fafc" font-size="21" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">TIME Δ</text>
+<rect x="779.0" y="225.0" width="330.0" height="185.0" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="3"/>
+<text x="803.0" y="267.0" fill="#fbbf24" font-size="18" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">03</text>
+<text x="944.0" y="316.0" fill="#f8fafc" font-size="21" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">LEVEL Δ</text>
+<rect x="1131.0" y="225.0" width="330.0" height="185.0" rx="22" fill="#111f35" stroke="#a78bfa" stroke-width="3"/>
+<text x="1155.0" y="267.0" fill="#a78bfa" font-size="18" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">04</text>
+<text x="1296.0" y="316.0" fill="#f8fafc" font-size="21" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">AMBIENCE</text>
+<rect x="75.0" y="432.0" width="330.0" height="185.0" rx="22" fill="#111f35" stroke="#fb7185" stroke-width="3"/>
+<text x="99.0" y="474.0" fill="#fb7185" font-size="18" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">05</text>
+<text x="240.0" y="523.0" fill="#f8fafc" font-size="21" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">CENTER</text>
+<rect x="427.0" y="432.0" width="330.0" height="185.0" rx="22" fill="#111f35" stroke="#2dd4bf" stroke-width="3"/>
+<text x="451.0" y="474.0" fill="#2dd4bf" font-size="18" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">06</text>
+<text x="592.0" y="523.0" fill="#f8fafc" font-size="21" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">MONO CHECK</text>
+<rect x="779.0" y="432.0" width="330.0" height="185.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="3"/>
+<text x="803.0" y="474.0" fill="#22d3ee" font-size="18" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">07</text>
+<text x="944.0" y="523.0" fill="#f8fafc" font-size="21" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">NO UNIVERSAL WINNER</text>
+<line x1="72.0" y1="744.0" x2="1464.0" y2="744.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="772.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">METHOD · TIME Δ · LEVEL Δ · AMBIENCE · CENTER · MONO CHECK · NO UNIVERSAL WINNER</text>
+
+</svg>

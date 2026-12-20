@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc" data-alt-exact="fixed PCM 양자화 단계와 이상적 full-scale sine SNR 모델을 분리한 계산도" data-caption-exact="6.02N+1.76 dB는 이상적 full-scale sine의 quantization-noise 모델이며 실제 analog chain SNR이 아닙니다." data-post-id="4122963983919104148" data-figure-index="1">
+<style>
+      text{font-family:'Apple SD Gothic Neo','Noto Sans KR','Arial',sans-serif;fill:#f8fafc}
+      .title{font-size:44px;font-weight:800;letter-spacing:-.4px}.subtitle{font-size:24px;fill:#b8c7d9}
+      .heading{font-size:28px;font-weight:760}.body{font-size:22px}.small{font-size:19px;fill:#b8c7d9}
+      .formula{font-size:30px;font-weight:760}.strong{font-weight:800}.section{font-size:20px;font-weight:800;letter-spacing:.8px}
+      .m-title{font-size:56px;font-weight:800;letter-spacing:-.6px}.m-subtitle{font-size:48px;fill:#b8c7d9}
+      .m-heading{font-size:48px;font-weight:780}.m-body{font-size:48px}.m-section{font-size:48px;font-weight:800}
+    </style>
+<defs>
+<marker id="cyanArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#38d6e7"/></marker>
+<marker id="redArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fb7185"/></marker>
+<marker id="amberArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fbbf24"/></marker>
+</defs>
+
+<rect width="1536" height="864" fill="#06111f"/>
+<path d="M0 0 H1536 V12 H0 Z" fill="#38d6e7"/>
+<title id="title">Fixed PCM — code와 이상적 SNR</title>
+<desc id="desc">fixed PCM 양자화 단계와 이상적 full-scale sine SNR 모델을 분리한 계산도</desc>
+<text x="48" y="58" class="title" text-anchor="start">Fixed PCM — code와 이상적 SNR</text>
+<text x="48" y="100" class="subtitle" text-anchor="start">code 수와 이상적 quantization-noise 모델을 실제 analog chain과 분리합니다.</text>
+
+<rect x="48" y="142" width="690" height="330" rx="18" fill="#0d1d30" stroke="#60a5fa" stroke-width="3"/>
+<g data-exact="fixed PCM"><text x="393" y="182" class="heading" text-anchor="middle">fixed PCM</text></g>
+<g data-exact="2^N code values"><text x="393" y="220" class="body" text-anchor="middle">2^N code values</text></g>
+<g data-exact="quantization step Δ"><text x="393" y="247" class="body" text-anchor="middle">quantization step Δ</text></g>
+<g data-exact="Δ = full-scale range / 2^N"><text x="393" y="274" class="body" text-anchor="middle">Δ = full-scale range / 2^N</text></g>
+<line x1="100" y1="418" x2="178" y2="418" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="178" y1="418" x2="178" y2="384" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="178" y1="384" x2="256" y2="384" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="256" y1="384" x2="256" y2="350" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="256" y1="350" x2="334" y2="350" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="334" y1="350" x2="334" y2="316" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="334" y1="316" x2="412" y2="316" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="412" y1="316" x2="412" y2="282" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="412" y1="282" x2="490" y2="282" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="490" y1="282" x2="490" y2="248" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="490" y1="248" x2="568" y2="248" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="568" y1="248" x2="568" y2="214" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<line x1="568" y1="214" x2="646" y2="214" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+<rect x="798" y="142" width="690" height="330" rx="18" fill="#0d1d30" stroke="#38d6e7" stroke-width="3"/>
+<g data-exact="ideal model"><text x="1143" y="182" class="heading" text-anchor="middle">ideal model</text></g>
+<g data-exact="SNR=6.02N+1.76"><text x="1143" y="220" class="body" text-anchor="middle">SNR=6.02N+1.76</text></g>
+<g data-exact="16-bit 98.08 dB"><text x="1143" y="247" class="body" text-anchor="middle">16-bit 98.08 dB</text></g>
+<g data-exact="24-bit 146.24 dB"><text x="1143" y="274" class="body" text-anchor="middle">24-bit 146.24 dB</text></g>
+<g data-relationship="noise+distortion-&gt;SINAD-&gt;ENOB">
+<rect x="324" y="500" width="888" height="76" rx="16" fill="#112740" stroke="#fbbf24" stroke-width="3"/>
+<g><text x="768" y="546" class="body strong" text-anchor="middle">real ADC: noise + distortion → SINAD → ENOB</text></g>
+</g>
+<text x="48" y="623" class="section" text-anchor="start">측정 조건</text>
+<rect x="40" y="640" width="1456" height="76" rx="16" fill="#0d1d30" stroke="#40566f" stroke-width="2"/>
+<g data-exact="full-scale sine"><text x="60" y="674" class="body" text-anchor="start">full-scale sine</text></g>
+<g data-exact="ideal uniform quantizer"><text x="545.333" y="674" class="body" text-anchor="start">ideal uniform quantizer</text></g>
+<g data-exact="quantization noise only"><text x="1030.67" y="674" class="body" text-anchor="start">quantization noise only</text></g>
+<text x="48" y="750" class="section" text-anchor="start">이렇게 단정하지 않기</text>
+<rect x="40" y="767" width="1456" height="66" rx="16" fill="#26151e" stroke="#fb7185" stroke-width="3"/>
+<g data-exact="파형이 더 매끈"><text x="60" y="802" class="body" text-anchor="start">파형이 더 매끈</text></g>
+<g data-exact="실제 mic dynamic range와 동일"><text x="545.333" y="802" class="body" text-anchor="start">실제 mic dynamic range와 동일</text></g>
+<g data-exact="24-bit면 clip 없음"><text x="1030.67" y="802" class="body" text-anchor="start">24-bit면 clip 없음</text></g>
+
+</svg>

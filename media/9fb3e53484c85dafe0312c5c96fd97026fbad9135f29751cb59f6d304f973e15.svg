@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">극성·도달 시간·위상을 한 버튼으로 묶지 않기</title>
+<desc id="desc">극성 반전은 파형 부호를 뒤집고 도달 시간은 신호를 이동시키며 위상 관계는 주파수별로 달라짐을 구분한 경계도</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">극성·도달 시간·위상을 한 버튼으로 묶지 않기</text>
+<text x="72.0" y="120.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">polarity·arrival time·phase는 같은 조작이 아님</text>
+<line x1="72.0" y1="165.0" x2="1464.0" y2="165.0" stroke="#37506f" stroke-width="2"/>
+<rect x="75.0" y="235.0" width="442.0" height="410.0" rx="22" fill="#111f35" stroke="#fb7185" stroke-width="4"/>
+<text x="296.0" y="305.0" fill="#fb7185" font-size="25" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">POLARITY ±</text>
+<text x="296.0" y="370.0" fill="#f8fafc" font-size="21" font-weight="600" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">sample 부호를 반전</text>
+<text x="296.0" y="603.0" fill="#b8c7db" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">별도 시험 사본</text>
+<rect x="547.0" y="235.0" width="442.0" height="410.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="4"/>
+<text x="768.0" y="305.0" fill="#22d3ee" font-size="25" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">ARRIVAL TIME Δt</text>
+<text x="768.0" y="370.0" fill="#f8fafc" font-size="21" font-weight="600" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">사건 도착 시각을 이동</text>
+<text x="768.0" y="603.0" fill="#b8c7db" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">별도 시험 사본</text>
+<rect x="1019.0" y="235.0" width="442.0" height="410.0" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="4"/>
+<text x="1240.0" y="305.0" fill="#fbbf24" font-size="25" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">PHASE vs FREQUENCY</text>
+<text x="1240.0" y="370.0" fill="#f8fafc" font-size="21" font-weight="600" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">주파수별 주기 관계</text>
+<text x="1240.0" y="603.0" fill="#b8c7db" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">별도 시험 사본</text>
+<text x="768.0" y="714.0" fill="#4ade80" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">같은 조절이 아님 · 두 트랙과 모노로 확인</text>
+<line x1="72.0" y1="744.0" x2="1464.0" y2="744.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="772.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">POLARITY ± · ARRIVAL TIME Δt · PHASE vs FREQUENCY · NOT THE SAME CONTROL · PAIR LISTEN · MONO SUM</text>
+
+</svg>

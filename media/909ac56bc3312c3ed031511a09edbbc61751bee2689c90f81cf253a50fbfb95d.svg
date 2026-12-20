@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc" data-alt-exact="고해상도 PCM master에서 linear PCM과 MP3 전달본을 독립 생성하고 decode 검증하는 분기" data-caption-exact="lossy codec은 보존된 PCM에서 별도 생성합니다. MP3를 다시 PCM으로 풀어도 제거된 정보는 돌아오지 않습니다." data-post-id="5123764062725519991" data-figure-index="2">
+<style>
+      text{font-family:'Apple SD Gothic Neo','Noto Sans KR','Arial',sans-serif;fill:#f8fafc}
+      .title{font-size:44px;font-weight:800;letter-spacing:-.4px}.subtitle{font-size:24px;fill:#b8c7d9}
+      .heading{font-size:28px;font-weight:760}.body{font-size:22px}.small{font-size:19px;fill:#b8c7d9}
+      .formula{font-size:30px;font-weight:760}.strong{font-weight:800}.section{font-size:20px;font-weight:800;letter-spacing:.8px}
+      .m-title{font-size:56px;font-weight:800;letter-spacing:-.6px}.m-subtitle{font-size:48px;fill:#b8c7d9}
+      .m-heading{font-size:48px;font-weight:780}.m-body{font-size:48px}.m-section{font-size:48px;font-weight:800}
+    </style>
+<defs>
+<marker id="cyanArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#38d6e7"/></marker>
+<marker id="redArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fb7185"/></marker>
+<marker id="amberArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fbbf24"/></marker>
+</defs>
+
+<rect width="1536" height="864" fill="#06111f"/>
+<path d="M0 0 H1536 V12 H0 Z" fill="#38d6e7"/>
+<title id="title">PCM master에서 독립 delivery</title>
+<desc id="desc">고해상도 PCM master에서 linear PCM과 MP3 전달본을 독립 생성하고 decode 검증하는 분기</desc>
+<text x="48" y="58" class="title" text-anchor="start">PCM master에서 독립 delivery</text>
+<text x="48" y="100" class="subtitle" text-anchor="start">보존 PCM에서 목적지별 branch를 만들고 각 delivery를 독립적으로 QC합니다.</text>
+
+<rect x="500" y="144" width="536" height="132" rx="18" fill="#0d1d30" stroke="#4ade80" stroke-width="3"/>
+<g data-exact="preserved PCM master"><text x="768" y="184" class="heading" text-anchor="middle">preserved PCM master</text></g>
+<g data-exact="checksum · immutable"><text x="768" y="222" class="body" text-anchor="middle">checksum · immutable</text></g>
+<line x1="768" y1="276" x2="768" y2="324" stroke="#38d6e7" stroke-width="4" stroke-linecap="round"/>
+<line x1="384" y1="324" x2="1152" y2="324" stroke="#38d6e7" stroke-width="4" stroke-linecap="round"/>
+<line x1="384" y1="324" x2="384" y2="360" stroke="#38d6e7" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<line x1="1152" y1="324" x2="1152" y2="360" stroke="#38d6e7" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<g data-branch-id="pcm-delivery" data-qc-node="pcm-decoded-qc" data-transform="optional SRC/word reduction/dither">
+<rect x="80" y="370" width="608" height="180" rx="18" fill="#0d1d30" stroke="#60a5fa" stroke-width="3"/>
+<g data-exact="PCM delivery branch"><text x="384" y="410" class="heading" text-anchor="middle">PCM delivery branch</text></g>
+<g data-exact="optional SRC / word reduction / dither"><text x="384" y="448" class="body" text-anchor="middle">optional SRC / word reduction / dither</text></g>
+<g data-exact="decoded QC"><text x="384" y="475" class="body" text-anchor="middle">decoded QC</text></g>
+</g>
+<g data-branch-id="lossy-codec" data-qc-node="lossy-decoded-qc" data-transform="encode from PCM">
+<rect x="848" y="370" width="608" height="180" rx="18" fill="#0d1d30" stroke="#c084fc" stroke-width="3"/>
+<g data-exact="lossy codec branch"><text x="1152" y="410" class="heading" text-anchor="middle">lossy codec branch</text></g>
+<g data-exact="no forced 16-bit before MP3"><text x="1152" y="448" class="body" text-anchor="middle">no forced 16-bit before MP3</text></g>
+<g data-exact="decoded QC"><text x="1152" y="475" class="body" text-anchor="middle">decoded QC</text></g>
+</g>
+<text x="768" y="586" class="small" text-anchor="middle">각 branch는 독립 decode/reopen QC · master로 return 없음</text>
+<text x="48" y="623" class="section" text-anchor="start">측정 조건</text>
+<rect x="40" y="640" width="1456" height="76" rx="16" fill="#0d1d30" stroke="#40566f" stroke-width="2"/>
+<g data-exact="source copy"><text x="60" y="674" class="body" text-anchor="start">source copy</text></g>
+<g data-exact="destination-specific"><text x="545.333" y="674" class="body" text-anchor="start">destination-specific</text></g>
+<g data-exact="master immutable"><text x="1030.67" y="674" class="body" text-anchor="start">master immutable</text></g>
+<text x="48" y="750" class="section" text-anchor="start">이렇게 단정하지 않기</text>
+<rect x="40" y="767" width="1456" height="66" rx="16" fill="#26151e" stroke="#fb7185" stroke-width="3"/>
+<g data-exact="MP3에서 PCM 복구"><text x="60" y="802" class="body" text-anchor="start">MP3에서 PCM 복구</text></g>
+<g data-exact="MP3를 master로 덮어쓰기"><text x="545.333" y="802" class="body" text-anchor="start">MP3를 master로 덮어쓰기</text></g>
+<g data-exact="모든 codec 전에 16-bit dither"><text x="1030.67" y="802" class="body" text-anchor="start">모든 codec 전에 16-bit dither</text></g>
+
+</svg>

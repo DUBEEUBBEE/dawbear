@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#081426"/>
+<text x="72" y="96.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="58" font-weight="700">베이스 DI·앰프 병렬 경로</text>
+<text x="72" y="140.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="400">instrument-level THRU 분기 · speaker output은 일반 DI 입력 금지</text>
+<rect x="55" y="410" width="295" height="285" rx="22" fill="#10233b" stroke="#38d6d0" stroke-width="3"/>
+<circle cx="95" cy="450" r="23" fill="#38d6d0"/>
+<text x="88.0" y="458.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">0</text>
+<text x="133" y="455.0" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">BASS / Hi-Z</text>
+<text x="82" y="502.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">short TS cable</text>
+<text x="82" y="529.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">into DI input</text>
+<polyline points="360,550 475,550" fill="none" stroke="#38d6d0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="475,550 457.9495095588099,560.4537445786132 457.9495095588099,539.5462554213868" fill="#38d6d0"/>
+<rect x="485" y="365" width="305" height="375" rx="22" fill="#10233b" stroke="#6fa8ff" stroke-width="3"/>
+<circle cx="525" cy="405" r="23" fill="#6fa8ff"/>
+<text x="518.0" y="413.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">D</text>
+<text x="563" y="410.0" fill="#6fa8ff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">DI BOX</text>
+<text x="512" y="457.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">balanced OUT</text>
+<text x="512" y="484.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">+ instrument THRU</text>
+<text x="512" y="511.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400"></text>
+<text x="512" y="538.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">ground lift ≠ safety-earth</text>
+<text x="512" y="565.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">removal</text>
+<polyline points="800,460 925,360" fill="none" stroke="#6fa8ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="925,360 918.2162062954267,378.81436002030875 905.1554013621095,362.4883538536623" fill="#6fa8ff"/>
+<polyline points="800,645 925,745" fill="none" stroke="#ffad42" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="925,745 905.1554013621095,742.5116461463377 918.2162062954267,726.1856399796912" fill="#ffad42"/>
+<rect x="935" y="240" width="335" height="265" rx="22" fill="#10233b" stroke="#6fa8ff" stroke-width="3"/>
+<circle cx="975" cy="280" r="23" fill="#6fa8ff"/>
+<text x="971.0" y="288.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">1</text>
+<text x="1013" y="285.0" fill="#6fa8ff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">CLEAN PATH</text>
+<text x="962" y="332.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">XLR → mic preamp</text>
+<text x="962" y="359.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">→ DI track</text>
+<rect x="935" y="615" width="335" height="265" rx="22" fill="#10233b" stroke="#ffad42" stroke-width="3"/>
+<circle cx="975" cy="655" r="23" fill="#ffad42"/>
+<text x="969.0" y="663.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">2</text>
+<text x="1013" y="660.0" fill="#ffad42" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">AMP PATH</text>
+<text x="962" y="707.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">THRU → amp input</text>
+<text x="962" y="734.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">→ cabinet → mic</text>
+<polyline points="1280,370 1370,510" fill="none" stroke="#73df9b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1370,510 1351.9863529316945,501.31043618479464 1369.573282784922,490.00455270771977" fill="#73df9b"/>
+<polyline points="1280,745 1370,605" fill="none" stroke="#73df9b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1370,605 1369.573282784922,624.9954472922802 1351.9863529316945,613.6895638152054" fill="#73df9b"/>
+<rect x="1375" y="460" width="170" height="215" rx="22" fill="#10233b" stroke="#73df9b" stroke-width="3"/>
+<circle cx="1415" cy="500" r="23" fill="#73df9b"/>
+<text x="1409.0" y="508.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">3</text>
+<text x="1453" y="505.0" fill="#73df9b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">SUM</text>
+<text x="1402" y="552.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">polarity</text>
+<text x="1402" y="579.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">time</text>
+<text x="1402" y="606.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">mono</text>
+<rect x="55" y="795" width="735" height="85" rx="18" fill="#142c47" stroke="#ff6b6b" stroke-width="3"/>
+<text x="80" y="841.0" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="24" font-weight="700">스피커 출력을 일반 DI·인터페이스에 연결 금지</text>
+</svg>

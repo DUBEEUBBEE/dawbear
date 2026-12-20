@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img">
+<title data-alt-exact="baseline 뒤에 청취점·스피커 거리·port 설정·책상을 각각 한 번씩만 바꾸는 측정표">baseline 뒤에 청취점·스피커 거리·port 설정·책상을 각각 한 번씩만 바꾸는 측정표</title>
+<desc data-caption-exact="각 pass에는 바뀐 항목이 하나뿐이어야 합니다. 반복 결과가 맞지 않으면 원인 판정을 보류합니다.">각 pass에는 바뀐 항목이 하나뿐이어야 합니다. 반복 결과가 맞지 않으면 원인 판정을 보류합니다.</desc>
+
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06111f"/><stop offset="1" stop-color="#172554"/></linearGradient>
+<marker id="cyanArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#67e8f9"/></marker>
+<marker id="amberArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fbbf24"/></marker>
+<marker id="redArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fb7185"/></marker>
+<style>
+text{font-family:"Apple SD Gothic Neo","Noto Sans KR",sans-serif}.title{font-size:42px;font-weight:850;fill:#f8fafc}.subtitle{font-size:19px;font-weight:650;fill:#bae6fd}.panel-title{font-size:23px;font-weight:850;fill:#f8fafc}.label{font-size:19px;font-weight:750;fill:#e2e8f0}.small{font-size:20px;font-weight:650;fill:#cbd5e1}.tiny{font-size:18px;font-weight:650;fill:#cbd5e1}.micro{font-size:18px;font-weight:650;fill:#cbd5e1}.accent{font-size:19px;font-weight:850;fill:#a5f3fc}.amber{font-size:18px;font-weight:850;fill:#fde68a}.danger{font-size:18px;font-weight:850;fill:#fecaca}.dark{font-size:18px;font-weight:900;fill:#0f172a}.mobile-title{font-size:38px;font-weight:850;fill:#f8fafc}.mobile-subtitle{font-size:21px;font-weight:650;fill:#bae6fd}.mobile-panel{font-size:26px;font-weight:850;fill:#f8fafc}.mobile-label{font-size:22px;font-weight:750;fill:#e2e8f0}.mobile-small{font-size:19px;font-weight:650;fill:#cbd5e1}.mobile-tiny{font-size:17px;font-weight:650;fill:#cbd5e1}.mobile-micro{font-size:18px;font-weight:650;fill:#cbd5e1}.mobile-accent{font-size:23px;font-weight:850;fill:#a5f3fc}.mobile-danger{font-size:21px;font-weight:850;fill:#fecaca}.mobile-dark{font-size:20px;font-weight:900;fill:#0f172a}
+</style></defs>
+<rect width="1536" height="864" fill="url(#bg)"/>
+<rect x="28" y="28" width="1480" height="808" rx="28" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="58" y="82" class="title" text-anchor="start">한 pass에 한 변수</text>
+<text x="58" y="116" class="subtitle" text-anchor="start">변경 1개·고정 조건·파일명·반복 결과를 한 행에 함께 남깁니다.</text>
+
+<rect x="46" y="145" width="1444" height="395" rx="20" fill="#071d30" stroke="#38bdf8" stroke-width="2"/>
+<rect x="64" y="151" width="1408" height="35" rx="12" fill="#172033" stroke="#a78bfa" stroke-width="2"/>
+<text x="768" y="175" class="small" text-anchor="middle">ROOM HUB → 저주파 peak·null → 원인 분리</text>
+<rect x="1210" y="155" width="232" height="26" rx="10" fill="#164e46" stroke="#34d399" stroke-width="1"/>
+<text x="1326" y="174" class="tiny" text-anchor="middle" data-exact="재측정 일치">재측정 일치</text>
+<rect x="70" y="202" width="260" height="44" rx="4" fill="#164e63" stroke="#22d3ee" stroke-width="1"/>
+<text x="84" y="231" class="label" text-anchor="start">pass</text>
+<rect x="330" y="202" width="330" height="44" rx="4" fill="#164e63" stroke="#22d3ee" stroke-width="1"/>
+<text x="344" y="231" class="label" text-anchor="start">changed variable</text>
+<rect x="660" y="202" width="430" height="44" rx="4" fill="#164e63" stroke="#22d3ee" stroke-width="1"/>
+<text x="674" y="231" class="label" text-anchor="start">fixed controls</text>
+<rect x="1090" y="202" width="376" height="44" rx="4" fill="#164e63" stroke="#22d3ee" stroke-width="1"/>
+<text x="1104" y="231" class="label" text-anchor="start">result / filename</text>
+<rect x="70" y="246" width="260" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="82" y="276" class="small" text-anchor="start" data-exact="baseline">baseline</text>
+<rect x="330" y="246" width="330" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="342" y="276" class="small" text-anchor="start">none</text>
+<rect x="660" y="246" width="430" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="672" y="276" class="small" text-anchor="start">source·gain·mic·channel</text>
+<rect x="1090" y="246" width="376" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="1102" y="276" class="small" text-anchor="start">baseline_take1/2</text>
+<rect x="70" y="293" width="260" height="47" rx="2" fill="#17324d" stroke="#475569" stroke-width="1"/>
+<text x="82" y="323" class="small" text-anchor="start" data-exact="listener only">listener only</text>
+<rect x="330" y="293" width="330" height="47" rx="2" fill="#17324d" stroke="#475569" stroke-width="1"/>
+<text x="342" y="323" class="small" text-anchor="start">listener position</text>
+<rect x="660" y="293" width="430" height="47" rx="2" fill="#17324d" stroke="#475569" stroke-width="1"/>
+<text x="672" y="323" class="small" text-anchor="start">speaker·port·desk</text>
+<rect x="1090" y="293" width="376" height="47" rx="2" fill="#17324d" stroke="#475569" stroke-width="1"/>
+<text x="1102" y="323" class="small" text-anchor="start">같은 조건으로 다시 비교</text>
+<rect x="70" y="340" width="260" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="82" y="370" class="small" text-anchor="start" data-exact="speaker-wall only">speaker-wall only</text>
+<rect x="330" y="340" width="330" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="342" y="370" class="small" text-anchor="start">L/R wall distance, symmetric</text>
+<rect x="660" y="340" width="430" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="672" y="370" class="small" text-anchor="start">listener·port·desk</text>
+<rect x="1090" y="340" width="376" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="1102" y="370" class="small" text-anchor="start">notch direction</text>
+<rect x="70" y="387" width="260" height="47" rx="2" fill="#17324d" stroke="#475569" stroke-width="1"/>
+<text x="82" y="417" class="small" text-anchor="start" data-exact="port/manual only">port/manual only</text>
+<rect x="330" y="387" width="330" height="47" rx="2" fill="#17324d" stroke="#475569" stroke-width="1"/>
+<text x="342" y="417" class="small" text-anchor="start">manual-permitted setting</text>
+<rect x="660" y="387" width="430" height="47" rx="2" fill="#17324d" stroke="#475569" stroke-width="1"/>
+<text x="672" y="417" class="small" text-anchor="start">all geometry</text>
+<rect x="1090" y="387" width="376" height="47" rx="2" fill="#17324d" stroke="#475569" stroke-width="1"/>
+<text x="1102" y="417" class="small" text-anchor="start">model range</text>
+<rect x="70" y="434" width="260" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="82" y="464" class="small" text-anchor="start" data-exact="desk geometry only">desk geometry only</text>
+<rect x="330" y="434" width="330" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="342" y="464" class="small" text-anchor="start">desk/elevation</text>
+<rect x="660" y="434" width="430" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="672" y="464" class="small" text-anchor="start">wall·listener·port</text>
+<rect x="1090" y="434" width="376" height="47" rx="2" fill="#102a43" stroke="#475569" stroke-width="1"/>
+<text x="1102" y="464" class="small" text-anchor="start">comb direction</text>
+<rect x="64" y="495" width="1408" height="39" rx="13" fill="#3a1f24" stroke="#fb7185" stroke-width="2"/>
+<text x="768" y="520" class="danger" text-anchor="middle" data-exact="dBFS ≠ SPL">dBFS ≠ SPL  ·  lowest usable-SNR  ·  휴식/누적 A-weighted exposure  ·  증상/distortion/rattle/limiter 즉시 중단</text>
+<rect x="46" y="552" width="900" height="266" rx="20" fill="#0b2338" stroke="#38bdf8" stroke-width="2"/>
+<text x="72" y="587" class="panel-title" text-anchor="start">측정 조건 · 기록할 조건</text>
+<rect x="962" y="552" width="528" height="266" rx="20" fill="#3a1f24" stroke="#f87171" stroke-width="2"/>
+<text x="988" y="587" class="panel-title" text-anchor="start">오해 방지 · 금지 문구</text>
+<g data-exact="left/right symmetry preserved"><text x="72" y="622" class="small" text-anchor="start">• left/right symmetry preserved</text></g>
+<g data-exact="one variable changed"><text x="72" y="658" class="small" text-anchor="start">• one variable changed</text></g>
+<g data-exact="level and test file fixed"><text x="72" y="694" class="small" text-anchor="start">• level and test file fixed</text></g>
+<g data-exact="스피커와 의자를 동시에 이동"><text x="988" y="622" class="tiny" text-anchor="start">× 스피커와 의자를 동시에 이동</text></g>
+<g data-exact="포트를 임의 재료로 막기"><text x="1235" y="622" class="tiny" text-anchor="start">× 포트를 임의 재료로 막기</text></g>
+<g data-exact="EQ까지 같은 pass에서 변경"><text x="988" y="686" class="tiny" text-anchor="start">× EQ까지 같은 pass에서 변경</text></g>
+<g data-exact="한 번 측정으로 승인"><text x="1235" y="686" class="tiny" text-anchor="start">× 한 번 측정으로 승인</text></g>
+
+</svg>

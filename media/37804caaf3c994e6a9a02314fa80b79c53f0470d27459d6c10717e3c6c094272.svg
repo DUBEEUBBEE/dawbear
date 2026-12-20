@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">거리 차를 시간 후보로 바꾸는 계산판</title>
+<desc id="desc">경로 차 델타 d를 델타 t는 델타 d 나누기 c로 계산하고 48킬로헤르츠 sample 후보와 원본 극성 시간 시험판을 분리한 도식</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">거리 차를 시간 후보로 바꾸는 계산판</text>
+<text x="72.0" y="120.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">계산값은 시작 후보 · 원본·pair·mono로 재확인</text>
+<line x1="72.0" y1="165.0" x2="1464.0" y2="165.0" stroke="#37506f" stroke-width="2"/>
+<rect x="80.0" y="225.0" width="1376.0" height="250.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="4"/>
+<text x="768.0" y="320.0" fill="#22d3ee" font-size="62" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">Δt = Δd / c</text>
+<text x="768.0" y="390.0" fill="#f8fafc" font-size="32" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">10 cm / 343 m/s ≈ 0.292 ms</text>
+<text x="768.0" y="445.0" fill="#fbbf24" font-size="30" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">0.292 ms × 48 kHz ≈ 14 samples</text>
+<rect x="80.0" y="555.0" width="440.0" height="170.0" rx="22" fill="#172945" stroke="#4ade80" stroke-width="3"/>
+<text x="300.0" y="651.0" fill="#4ade80" font-size="27" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">RAW</text>
+<rect x="548.0" y="555.0" width="440.0" height="170.0" rx="22" fill="#172945" stroke="#fb7185" stroke-width="3"/>
+<text x="768.0" y="651.0" fill="#fb7185" font-size="27" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">POLARITY COPY</text>
+<rect x="1016.0" y="555.0" width="440.0" height="170.0" rx="22" fill="#172945" stroke="#a78bfa" stroke-width="3"/>
+<text x="1236.0" y="651.0" fill="#a78bfa" font-size="27" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">DELAY COPY</text>
+<line x1="72.0" y1="744.0" x2="1464.0" y2="744.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="772.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">Δt=Δd/c · 10 cm ≈ 0.292 ms · 48 kHz ≈ 14 samples · RAW · POLARITY COPY · DELAY COPY · NEVER MOVE RAW</text>
+
+</svg>

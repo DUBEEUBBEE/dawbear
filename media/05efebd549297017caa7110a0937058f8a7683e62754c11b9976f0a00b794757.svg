@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">최종 파일을 납품본으로 승인하는 검증 사슬</title>
+<desc id="desc">승인된 mix에서 render range와 tail, sample rate와 bit depth, normalize 상태, full mix와 stems, re-import 재생, checksum manifest로 이어지는 최종 export 점검도</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b9c8dc"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="68.0" y="68.0" fill="#f8fafc" font-size="48" font-weight="850" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">최종 파일을 납품본으로 승인하는 검증 사슬</text>
+<text x="768.0" y="126.0" fill="#b9c8dc" font-size="24" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">파일 생성 → 재가져오기 → checksum까지가 한 번의 납품</text>
+<line x1="68.0" y1="164.0" x2="1468.0" y2="164.0" stroke="#3b5577" stroke-width="2"/>
+<rect x="62.0" y="258.0" width="188.0" height="220.0" rx="20" fill="#102039" stroke="#22d3ee" stroke-width="3"/>
+<text x="80.0" y="285.0" fill="#22d3ee" font-size="16" font-weight="850" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">01</text>
+<text x="156.0" y="376.0" fill="#22d3ee" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">APPROVED MIX</text>
+<line x1="250.0" y1="368.0" x2="266.0" y2="368.0" stroke="#3b5577" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="266.0" y="258.0" width="188.0" height="220.0" rx="20" fill="#102039" stroke="#2dd4bf" stroke-width="3"/>
+<text x="284.0" y="285.0" fill="#2dd4bf" font-size="16" font-weight="850" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">02</text>
+<text x="360.0" y="376.0" fill="#2dd4bf" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">RANGE + TAIL</text>
+<line x1="454.0" y1="368.0" x2="470.0" y2="368.0" stroke="#3b5577" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="470.0" y="258.0" width="188.0" height="220.0" rx="20" fill="#102039" stroke="#fbbf24" stroke-width="3"/>
+<text x="488.0" y="285.0" fill="#fbbf24" font-size="16" font-weight="850" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">03</text>
+<text x="564.0" y="364.8" fill="#fbbf24" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">RATE / BIT</text>
+<text x="564.0" y="387.3" fill="#fbbf24" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">DEPTH</text>
+<line x1="658.0" y1="368.0" x2="674.0" y2="368.0" stroke="#3b5577" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="674.0" y="258.0" width="188.0" height="220.0" rx="20" fill="#102039" stroke="#a78bfa" stroke-width="3"/>
+<text x="692.0" y="285.0" fill="#a78bfa" font-size="16" font-weight="850" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">04</text>
+<text x="768.0" y="364.8" fill="#a78bfa" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">NORMALIZE</text>
+<text x="768.0" y="387.3" fill="#a78bfa" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">STATE</text>
+<line x1="862.0" y1="368.0" x2="878.0" y2="368.0" stroke="#3b5577" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="878.0" y="258.0" width="188.0" height="220.0" rx="20" fill="#102039" stroke="#4ade80" stroke-width="3"/>
+<text x="896.0" y="285.0" fill="#4ade80" font-size="16" font-weight="850" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">05</text>
+<text x="972.0" y="364.8" fill="#4ade80" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">FULL MIX +</text>
+<text x="972.0" y="387.3" fill="#4ade80" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">STEMS</text>
+<line x1="1066.0" y1="368.0" x2="1082.0" y2="368.0" stroke="#3b5577" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1082.0" y="258.0" width="188.0" height="220.0" rx="20" fill="#102039" stroke="#22d3ee" stroke-width="3"/>
+<text x="1100.0" y="285.0" fill="#22d3ee" font-size="16" font-weight="850" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">06</text>
+<text x="1176.0" y="364.8" fill="#22d3ee" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">RE-IMPORT</text>
+<text x="1176.0" y="387.3" fill="#22d3ee" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">PLAYBACK</text>
+<line x1="1270.0" y1="368.0" x2="1286.0" y2="368.0" stroke="#3b5577" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1286.0" y="258.0" width="188.0" height="220.0" rx="20" fill="#102039" stroke="#b9c8dc" stroke-width="3"/>
+<text x="1304.0" y="285.0" fill="#b9c8dc" font-size="16" font-weight="850" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">07</text>
+<text x="1380.0" y="364.8" fill="#b9c8dc" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">CHECKSUM +</text>
+<text x="1380.0" y="387.3" fill="#b9c8dc" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">MANIFEST</text>
+<rect x="80.0" y="548.0" width="1376.0" height="114.0" rx="20" fill="#172b49" stroke="#4ade80" stroke-width="3"/>
+<text x="768.0" y="608.0" fill="#4ade80" font-size="22" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">APPROVED SOURCE → RANGE / TAIL → FORMAT / PROCESSING → RE-IMPORT → CHECKSUM</text>
+<line x1="68.0" y1="766.0" x2="1468.0" y2="766.0" stroke="#3b5577" stroke-width="2"/>
+<text x="768.0" y="792.0" fill="#b9c8dc" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">조건: 같은 승인 source · 공통 start/tail · 빈 세션 re-import · SHA-256</text>
+
+</svg>

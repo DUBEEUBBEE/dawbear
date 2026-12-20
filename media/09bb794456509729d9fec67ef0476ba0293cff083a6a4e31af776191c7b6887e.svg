@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">근접 효과가 성립하는 설계 조건</title>
+<desc id="desc">압력 경사형 지향성 마이크와 순수 압력형 무지향 마이크의 근접 효과 조건을 구분한 기술 도식</desc>
+<rect width="1600" height="900" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="52" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">근접 효과가 성립하는 설계 조건</text>
+<text x="72.0" y="122.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">마이크 이름보다 음향 설계와 측정 조건이 우선</text>
+<line x1="72.0" y1="170.0" x2="1528.0" y2="170.0" stroke="#37506f" stroke-width="2"/>
+<rect x="85.0" y="235.0" width="697.0" height="440.0" rx="26" fill="#111f35" stroke="#22d3ee" stroke-width="4"/>
+<text x="117.0" y="297.0" fill="#22d3ee" font-size="30" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">압력 경도형</text>
+<circle cx="127.0" cy="365.0" r="7.0" fill="#22d3ee" stroke="#22d3ee" stroke-width="2"/>
+<text x="151.0" y="374.0" fill="#f8fafc" font-size="24" font-weight="600" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">front + rear acoustic path</text>
+<circle cx="127.0" cy="437.0" r="7.0" fill="#22d3ee" stroke="#22d3ee" stroke-width="2"/>
+<text x="151.0" y="446.0" fill="#f8fafc" font-size="24" font-weight="600" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">proximity possible</text>
+<circle cx="127.0" cy="509.0" r="7.0" fill="#22d3ee" stroke="#22d3ee" stroke-width="2"/>
+<text x="151.0" y="518.0" fill="#f8fafc" font-size="24" font-weight="600" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">on-axis usually stronger</text>
+<text x="117.0" y="633.0" fill="#b8c7db" font-size="18" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">모델 · 거리 · 각도</text>
+<rect x="818.0" y="235.0" width="697.0" height="440.0" rx="26" fill="#111f35" stroke="#fbbf24" stroke-width="4"/>
+<text x="850.0" y="297.0" fill="#fbbf24" font-size="30" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">순수 압력형 무지향</text>
+<circle cx="860.0" cy="365.0" r="7.0" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+<text x="884.0" y="374.0" fill="#f8fafc" font-size="24" font-weight="600" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">single pressure port</text>
+<circle cx="860.0" cy="437.0" r="7.0" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+<text x="884.0" y="446.0" fill="#f8fafc" font-size="24" font-weight="600" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">same gradient mechanism absent</text>
+<circle cx="860.0" cy="509.0" r="7.0" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+<text x="884.0" y="518.0" fill="#f8fafc" font-size="24" font-weight="600" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">verify actual design</text>
+<text x="850.0" y="633.0" fill="#b8c7db" font-size="18" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">모델 · 거리 · 각도</text>
+<line x1="72.0" y1="780.0" x2="1528.0" y2="780.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="810.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">압력 경도형 · 순수 압력형 무지향 · ON-AXIS STRONGER · MODEL DEPENDENT · DISTANCE DEPENDENT · NOT ALL MICS</text>
+
+</svg>

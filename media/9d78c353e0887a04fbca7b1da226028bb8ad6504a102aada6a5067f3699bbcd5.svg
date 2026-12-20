@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">Static balance는 상대 관계의 지도</title>
+<desc id="desc">리드 보컬 킥 베이스 코드 심벌의 상대 페이더를 작은 단위로 바꾸며 기준 요소와 마스킹 구간을 기록하는 밸런스 지도</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">Static balance는 상대 관계의 지도</text>
+<text x="72.0" y="126.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">절대 숫자가 아니라 곡 안 상대 역할을 기록</text>
+<line x1="72.0" y1="168.0" x2="1464.0" y2="168.0" stroke="#37506f" stroke-width="2"/>
+<rect x="70.0" y="215.0" width="332.5" height="205.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="3"/>
+<text x="90.0" y="250.0" fill="#22d3ee" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">01</text>
+<text x="236.2" y="322.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">ANCHOR</text>
+<rect x="424.5" y="215.0" width="332.5" height="205.0" rx="22" fill="#111f35" stroke="#2dd4bf" stroke-width="3"/>
+<text x="444.5" y="250.0" fill="#2dd4bf" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">02</text>
+<text x="590.8" y="322.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">LEAD</text>
+<rect x="779.0" y="215.0" width="332.5" height="205.0" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="3"/>
+<text x="799.0" y="250.0" fill="#fbbf24" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">03</text>
+<text x="945.2" y="322.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">KICK</text>
+<rect x="1133.5" y="215.0" width="332.5" height="205.0" rx="22" fill="#111f35" stroke="#a78bfa" stroke-width="3"/>
+<text x="1153.5" y="250.0" fill="#a78bfa" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">04</text>
+<text x="1299.8" y="322.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">BASS</text>
+<rect x="70.0" y="442.0" width="332.5" height="205.0" rx="22" fill="#111f35" stroke="#fb7185" stroke-width="3"/>
+<text x="90.0" y="477.0" fill="#fb7185" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">05</text>
+<text x="236.2" y="549.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">HARMONY</text>
+<rect x="424.5" y="442.0" width="332.5" height="205.0" rx="22" fill="#111f35" stroke="#4ade80" stroke-width="3"/>
+<text x="444.5" y="477.0" fill="#4ade80" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">06</text>
+<text x="590.8" y="549.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">DETAIL</text>
+<rect x="779.0" y="442.0" width="332.5" height="205.0" rx="22" fill="#111f35" stroke="#b8c7db" stroke-width="3"/>
+<text x="799.0" y="477.0" fill="#b8c7db" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">07</text>
+<text x="945.2" y="549.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">ONE FADER</text>
+<rect x="1133.5" y="442.0" width="332.5" height="205.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="3"/>
+<text x="1153.5" y="477.0" fill="#22d3ee" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">08</text>
+<text x="1299.8" y="549.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">LOG DELTA</text>
+<line x1="70.0" y1="714.0" x2="1466.0" y2="714.0" stroke="#4ade80" stroke-width="5"/>
+<text x="768.0" y="696.0" fill="#4ade80" font-size="25" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">RELATIVE ROLE · NOT EQUAL METER HEIGHT</text>
+<line x1="72.0" y1="738.0" x2="1464.0" y2="738.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="766.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">ANCHOR · LEAD · KICK · BASS · HARMONY · DETAIL · ONE FADER · LOG DELTA</text>
+
+</svg>

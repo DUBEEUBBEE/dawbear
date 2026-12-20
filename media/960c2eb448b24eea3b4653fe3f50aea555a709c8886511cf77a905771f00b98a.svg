@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc" data-alt-exact="WAV·AIFF·MP3의 container chunk와 실제 payload·codec을 나눈 구조도" data-caption-exact="확장자는 container를 가리킬 뿐 실제 payload를 모두 보장하지 않습니다. format tag와 codec을 함께 확인합니다." data-post-id="5536573586952295952" data-figure-index="1">
+<style>
+      text{font-family:'Apple SD Gothic Neo','Noto Sans KR','Arial',sans-serif;fill:#f8fafc}
+      .title{font-size:44px;font-weight:800;letter-spacing:-.4px}.subtitle{font-size:24px;fill:#b8c7d9}
+      .heading{font-size:28px;font-weight:760}.body{font-size:22px}.small{font-size:19px;fill:#b8c7d9}
+      .formula{font-size:30px;font-weight:760}.strong{font-weight:800}.section{font-size:20px;font-weight:800;letter-spacing:.8px}
+      .m-title{font-size:56px;font-weight:800;letter-spacing:-.6px}.m-subtitle{font-size:48px;fill:#b8c7d9}
+      .m-heading{font-size:48px;font-weight:780}.m-body{font-size:48px}.m-section{font-size:48px;font-weight:800}
+    </style>
+<defs>
+<marker id="cyanArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#38d6e7"/></marker>
+<marker id="redArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fb7185"/></marker>
+<marker id="amberArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fbbf24"/></marker>
+</defs>
+
+<rect width="1536" height="864" fill="#06111f"/>
+<path d="M0 0 H1536 V12 H0 Z" fill="#38d6e7"/>
+<title id="title">Container와 payload를 분리</title>
+<desc id="desc">WAV·AIFF·MP3의 container chunk와 실제 payload·codec을 나눈 구조도</desc>
+<text x="48" y="58" class="title" text-anchor="start">Container와 payload를 분리</text>
+<text x="48" y="100" class="subtitle" text-anchor="start">확장자와 내부 codec/payload를 같은 것으로 취급하지 않습니다.</text>
+
+<rect x="48" y="170" width="448" height="290" rx="18" fill="#0d1d30" stroke="#60a5fa" stroke-width="3"/>
+<g data-exact="WAV RIFF/fmt/data"><text x="272" y="210" class="heading" text-anchor="middle">WAV RIFF/fmt/data</text></g>
+<g data-exact="RIFF → fmt → data → optional metadata"><text x="272" y="248" class="body" text-anchor="middle">RIFF → fmt → data → optional metadata</text></g>
+<g data-exact="common PCM little-endian"><text x="272" y="275" class="body" text-anchor="middle">common PCM little-endian</text></g>
+<rect x="544" y="170" width="448" height="290" rx="18" fill="#0d1d30" stroke="#38d6e7" stroke-width="3"/>
+<g data-exact="AIFF FORM/COMM/SSND"><text x="768" y="210" class="heading" text-anchor="middle">AIFF FORM/COMM/SSND</text></g>
+<g data-exact="FORM → COMM → SSND → optional chunks"><text x="768" y="248" class="body" text-anchor="middle">FORM → COMM → SSND → optional chunks</text></g>
+<g data-exact="common PCM big-endian"><text x="768" y="275" class="body" text-anchor="middle">common PCM big-endian</text></g>
+<rect x="1040" y="170" width="448" height="290" rx="18" fill="#0d1d30" stroke="#c084fc" stroke-width="3"/>
+<g data-exact="MP3 frames/ID3"><text x="1264" y="210" class="heading" text-anchor="middle">MP3 frames/ID3</text></g>
+<g data-exact="MPEG audio frames + optional ID3"><text x="1264" y="248" class="body" text-anchor="middle">MPEG audio frames + optional ID3</text></g>
+<g data-exact="lossy perceptual bitstream"><text x="1264" y="275" class="body" text-anchor="middle">lossy perceptual bitstream</text></g>
+<rect x="220" y="500" width="500" height="76" rx="16" fill="#112740" stroke="#fbbf24" stroke-width="3"/>
+<g data-exact="common endian"><text x="470" y="546" class="body strong" text-anchor="middle">common endian</text></g>
+<rect x="816" y="500" width="500" height="76" rx="16" fill="#112740" stroke="#4ade80" stroke-width="3"/>
+<g data-exact="inspect codec tag"><text x="1066" y="546" class="body strong" text-anchor="middle">inspect codec tag</text></g>
+<text x="48" y="623" class="section" text-anchor="start">측정 조건</text>
+<rect x="40" y="640" width="1456" height="76" rx="16" fill="#0d1d30" stroke="#40566f" stroke-width="2"/>
+<g data-exact="container and payload separated"><text x="60" y="674" class="body" text-anchor="start">container and payload separated</text></g>
+<g data-exact="common PCM qualified, not universal"><text x="788" y="674" class="body" text-anchor="start">common PCM qualified, not universal</text></g>
+<text x="48" y="750" class="section" text-anchor="start">이렇게 단정하지 않기</text>
+<rect x="40" y="767" width="1456" height="66" rx="16" fill="#26151e" stroke="#fb7185" stroke-width="3"/>
+<g data-exact="WAV always PCM"><text x="60" y="802" class="body" text-anchor="start">WAV always PCM</text></g>
+<g data-exact="AIFF always PCM"><text x="424" y="802" class="body" text-anchor="start">AIFF always PCM</text></g>
+<g data-exact="MP3 lossless"><text x="788" y="802" class="body" text-anchor="start">MP3 lossless</text></g>
+<g data-exact="extension proves payload"><text x="1152" y="802" class="body" text-anchor="start">extension proves payload</text></g>
+
+</svg>

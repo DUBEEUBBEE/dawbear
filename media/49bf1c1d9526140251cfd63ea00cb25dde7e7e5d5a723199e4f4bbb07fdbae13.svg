@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">Pan law와 center energy</title>
+<desc id="desc">mono 신호가 중앙에서는 좌우 출력에 분배되고 한쪽 끝에서는 한 채널로 가며 중앙 감쇠는 현재 프로젝트 Pan Law 옵션에 따라 달라짐을 명시한 도식</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">Pan law와 center energy</text>
+<text x="72.0" y="126.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">프로젝트 law와 출력 에너지를 실제로 확인</text>
+<line x1="72.0" y1="168.0" x2="1464.0" y2="168.0" stroke="#37506f" stroke-width="2"/>
+<rect x="268.0" y="200.0" width="1000.0" height="125.0" rx="22" fill="#172945" stroke="#4ade80" stroke-width="3"/>
+<text x="768.0" y="245.0" fill="#4ade80" font-size="27" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">MONO SOURCE · CENTER → L + R</text>
+<text x="768.0" y="289.0" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">CENTER ATTENUATION = CURRENT PROJECT PAN LAW</text>
+<text x="768.0" y="316.0" fill="#b8c7db" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">0 / -3 / -4.5 / -6 dB · COMPENSATED OPTIONS</text>
+<line x1="169.0" y1="495.0" x2="1367.0" y2="495.0" stroke="#37506f" stroke-width="6"/>
+<circle cx="169.0" cy="495.0" r="52.0" fill="#111f35" stroke="#22d3ee" stroke-width="5"/>
+<text x="169.0" y="590.0" fill="#22d3ee" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">HARD LEFT</text>
+<circle cx="768.0" cy="495.0" r="52.0" fill="#111f35" stroke="#fbbf24" stroke-width="5"/>
+<text x="768.0" y="590.0" fill="#fbbf24" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">CENTER → L + R</text>
+<circle cx="1367.0" cy="495.0" r="52.0" fill="#111f35" stroke="#a78bfa" stroke-width="5"/>
+<text x="1367.0" y="590.0" fill="#a78bfa" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">HARD RIGHT</text>
+<rect x="60.0" y="610.0" width="1416.0" height="105.0" rx="22" fill="#111f35" stroke="#fb7185" stroke-width="3"/>
+<text x="768.0" y="672.0" fill="#fb7185" font-size="25" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">MEASURE OUTPUT · DO NOT ASSUME EQUAL ENERGY</text>
+<line x1="72.0" y1="738.0" x2="1464.0" y2="738.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="766.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">MONO SOURCE · CENTER → L + R · HARD LEFT · HARD RIGHT · PROJECT PAN LAW · 0 / -3 / -4.5 / -6 dB · COMPENSATED OPTIONS · MEASURE</text>
+<text x="72.0" y="787.2" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">OUTPUT</text>
+
+</svg>

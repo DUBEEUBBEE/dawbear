@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">Ground loop 경로와 안전한 해결 경계</title>
+<desc id="desc">두 보호접지 장비가 오디오 shield signal ground와 mains protective earth 두 경로로 연결되어 loop를 만들고 balanced interconnect 또는 audio isolation을 시험하되 safety earth는 유지하는 도표</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b9c8dc"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="68.0" y="68.0" fill="#f8fafc" font-size="48" font-weight="850" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">Ground loop 경로와 안전한 해결 경계</text>
+<text x="768.0" y="126.0" fill="#b9c8dc" font-size="24" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">signal shield 경로를 고치되 protective earth는 유지</text>
+<line x1="68.0" y1="164.0" x2="1468.0" y2="164.0" stroke="#3b5577" stroke-width="2"/>
+<rect x="120.0" y="250.0" width="390.0" height="150.0" rx="20" fill="#102039" stroke="#22d3ee" stroke-width="3"/>
+<text x="315.0" y="328.0" fill="#22d3ee" font-size="24" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">DEVICE A CHASSIS</text>
+<rect x="1026.0" y="250.0" width="390.0" height="150.0" rx="20" fill="#102039" stroke="#fbbf24" stroke-width="3"/>
+<text x="1221.0" y="328.0" fill="#fbbf24" font-size="24" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">DEVICE B CHASSIS</text>
+<line x1="510.0" y1="325.0" x2="1026.0" y2="325.0" stroke="#2dd4bf" stroke-width="5" marker-end="url(#arrow)"/>
+<text x="768.0" y="296.0" fill="#2dd4bf" font-size="21" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">AUDIO SHIELD PATH</text>
+<line x1="315.0" y1="400.0" x2="315.0" y2="545.0" stroke="#a78bfa" stroke-width="4"/>
+<line x1="1221.0" y1="400.0" x2="1221.0" y2="545.0" stroke="#a78bfa" stroke-width="4"/>
+<line x1="315.0" y1="545.0" x2="1221.0" y2="545.0" stroke="#a78bfa" stroke-width="5" marker-end="url(#arrow)"/>
+<text x="768.0" y="520.0" fill="#a78bfa" font-size="21" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">PROTECTIVE EARTH PATH</text>
+<line x1="1180.0" y1="487.0" x2="355.0" y2="487.0" stroke="#fb7185" stroke-width="3" marker-end="url(#arrow)" stroke-dasharray="12 8"/>
+<text x="768.0" y="462.0" fill="#fb7185" font-size="21" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">LOOP CURRENT</text>
+<rect x="225.0" y="590.0" width="500.0" height="90.0" rx="20" fill="#172b49" stroke="#4ade80" stroke-width="3"/>
+<text x="475.0" y="642.0" fill="#4ade80" font-size="22" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">BALANCED / ISOLATION</text>
+<rect x="811.0" y="590.0" width="500.0" height="90.0" rx="20" fill="#172b49" stroke="#fb7185" stroke-width="4"/>
+<text x="1061.0" y="642.0" fill="#fb7185" font-size="22" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">보호접지 제거 금지</text>
+<line x1="68.0" y1="766.0" x2="1468.0" y2="766.0" stroke="#3b5577" stroke-width="2"/>
+<text x="768.0" y="792.0" fill="#b9c8dc" font-size="18" font-weight="780" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">조건: factory grounding intact · safety earth lift 금지 · signal-side isolation만</text>
+
+</svg>

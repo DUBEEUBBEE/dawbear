@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc" data-alt-exact="analog gain과 ADC clipping, 24-bit capture, 32-bit float 내부 처리를 나눈 신호 흐름" data-caption-exact="bit depth는 analog gain을 대신하지 않습니다. ADC 전에 생긴 clipping은 file word length나 float bus로 복원되지 않습니다." data-post-id="4122963983919104148" data-figure-index="2">
+<style>
+      text{font-family:'Apple SD Gothic Neo','Noto Sans KR','Arial',sans-serif;fill:#f8fafc}
+      .title{font-size:44px;font-weight:800;letter-spacing:-.4px}.subtitle{font-size:24px;fill:#b8c7d9}
+      .heading{font-size:28px;font-weight:760}.body{font-size:22px}.small{font-size:19px;fill:#b8c7d9}
+      .formula{font-size:30px;font-weight:760}.strong{font-weight:800}.section{font-size:20px;font-weight:800;letter-spacing:.8px}
+      .m-title{font-size:56px;font-weight:800;letter-spacing:-.6px}.m-subtitle{font-size:48px;fill:#b8c7d9}
+      .m-heading{font-size:48px;font-weight:780}.m-body{font-size:48px}.m-section{font-size:48px;font-weight:800}
+    </style>
+<defs>
+<marker id="cyanArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#38d6e7"/></marker>
+<marker id="redArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fb7185"/></marker>
+<marker id="amberArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fbbf24"/></marker>
+</defs>
+
+<rect width="1536" height="864" fill="#06111f"/>
+<path d="M0 0 H1536 V12 H0 Z" fill="#38d6e7"/>
+<title id="title">Analog gain · ADC · file depth</title>
+<desc id="desc">analog gain과 ADC clipping, 24-bit capture, 32-bit float 내부 처리를 나눈 신호 흐름</desc>
+<text x="48" y="58" class="title" text-anchor="start">Analog gain · ADC · file depth</text>
+<text x="48" y="100" class="subtitle" text-anchor="start">ADC 앞 overload와 fixed file, float 내부 연산의 복구 가능 경계가 다릅니다.</text>
+
+<rect x="48" y="234" width="318" height="168" rx="18" fill="#0d1d30" stroke="#fbbf24" stroke-width="3"/>
+<g data-exact="analog preamp"><text x="207" y="274" class="heading" text-anchor="middle">analog preamp</text></g>
+<line x1="366" y1="318" x2="414" y2="318" stroke="#38d6e7" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<rect x="420" y="234" width="318" height="168" rx="18" fill="#0d1d30" stroke="#fb7185" stroke-width="3"/>
+<g data-exact="ADC full scale"><text x="579" y="274" class="heading" text-anchor="middle">ADC full scale</text></g>
+<line x1="738" y1="318" x2="786" y2="318" stroke="#38d6e7" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<rect x="792" y="234" width="318" height="168" rx="18" fill="#0d1d30" stroke="#60a5fa" stroke-width="3"/>
+<g data-exact="24-bit fixed capture"><text x="951" y="274" class="heading" text-anchor="middle">24-bit fixed capture</text></g>
+<line x1="1110" y1="318" x2="1158" y2="318" stroke="#38d6e7" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<rect x="1164" y="234" width="318" height="168" rx="18" fill="#0d1d30" stroke="#c084fc" stroke-width="3"/>
+<g data-exact="32-bit float internal"><text x="1323" y="274" class="heading" text-anchor="middle">32-bit float internal</text></g>
+<rect x="300" y="466" width="936" height="86" rx="16" fill="#112740" stroke="#fb7185" stroke-width="3"/>
+<g data-exact="file depth does not repair analog clip"><text x="768" y="517" class="body strong" text-anchor="middle">file depth does not repair analog clip</text></g>
+<line x1="366" y1="212" x2="366" y2="426" stroke="#fb7185" stroke-width="8" stroke-linecap="round" stroke-dasharray="12 8"/>
+<line x1="738" y1="212" x2="738" y2="426" stroke="#fb7185" stroke-width="8" stroke-linecap="round" stroke-dasharray="12 8"/>
+<text x="552" y="448" class="small" text-anchor="middle">irreversible before capture</text>
+<text x="48" y="623" class="section" text-anchor="start">측정 조건</text>
+<rect x="40" y="640" width="1456" height="76" rx="16" fill="#0d1d30" stroke="#40566f" stroke-width="2"/>
+<g data-exact="same source"><text x="60" y="674" class="body" text-anchor="start">same source</text></g>
+<g data-exact="document interface mode"><text x="545.333" y="674" class="body" text-anchor="start">document interface mode</text></g>
+<g data-exact="녹음과 후단 처리 구분"><text x="1030.67" y="674" class="body" text-anchor="start">녹음과 후단 처리 구분</text></g>
+<text x="48" y="750" class="section" text-anchor="start">이렇게 단정하지 않기</text>
+<rect x="40" y="767" width="1456" height="66" rx="16" fill="#26151e" stroke="#fb7185" stroke-width="3"/>
+<g data-exact="24-bit prevents clipping"><text x="60" y="802" class="body" text-anchor="start">24-bit prevents clipping</text></g>
+<g data-exact="float repairs analog clip"><text x="545.333" y="802" class="body" text-anchor="start">float repairs analog clip</text></g>
+<g data-exact="recording gain equals monitoring level"><text x="1030.67" y="802" class="body" text-anchor="start">recording gain equals monitoring level</text></g>
+
+</svg>

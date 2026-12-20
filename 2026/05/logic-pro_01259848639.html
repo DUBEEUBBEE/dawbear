@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Logic Pro 페이드 사용법: 페이드 인/아웃과 크로스페이드 | DAWBEAR</title><meta name="description" content="잘라 낸 오디오 끝에서 짧은 클릭이 나면 파형이 갑자기 끊겼는지 살펴보세요. 아주 짧은 페이드와 긴 음악적 페이드는 용도가 다릅니다."><link rel="icon" href="/dawbear/bear.svg">
+
+<link rel="canonical" href="https://dubeeubbee.github.io/dawbear/2026/05/logic-pro_01259848639.html">
+<meta property="og:title" content="Logic Pro 페이드 사용법: 페이드 인/아웃과 크로스페이드 | DAWBEAR"><meta property="og:description" content="잘라 낸 오디오 끝에서 짧은 클릭이 나면 파형이 갑자기 끊겼는지 살펴보세요. 아주 짧은 페이드와 긴 음악적 페이드는 용도가 다릅니다."><meta property="og:type" content="article"><meta property="og:url" content="https://dubeeubbee.github.io/dawbear/2026/05/logic-pro_01259848639.html"><meta property="og:site_name" content="DAWBEAR">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Logic Pro 페이드 사용법: 페이드 인/아웃과 크로스페이드","url":"https://dubeeubbee.github.io/dawbear/2026/05/logic-pro_01259848639.html","description":"잘라 낸 오디오 끝에서 짧은 클릭이 나면 파형이 갑자기 끊겼는지 살펴보세요. 아주 짧은 페이드와 긴 음악적 페이드는 용도가 다릅니다.","inLanguage":"ko-KR","headline":"Logic Pro 페이드 사용법: 페이드 인/아웃과 크로스페이드","author":{"@type":"Person","name":"xaeu","url":"https://dubeeubbee.github.io/dawbear/p/blog-page.html#author-xaeu"},"datePublished":"2026-05-07T05:38:20-07:00","dateModified":"2026-12-13T03:38:06-08:00","mainEntityOfPage":"https://dubeeubbee.github.io/dawbear/2026/05/logic-pro_01259848639.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dubeeubbee.github.io/dawbear/"},{"@type":"ListItem","position":2,"name":"Logic Pro","item":"https://dubeeubbee.github.io/dawbear/p/logic-pro.html"},{"@type":"ListItem","position":3,"name":"Logic Pro 페이드 사용법: 페이드 인/아웃과 크로스페이드","item":"https://dubeeubbee.github.io/dawbear/2026/05/logic-pro_01259848639.html"}]}]}</script>
+<link rel="stylesheet" href="/dawbear/_astro/Shell.ChC6Tknf.css">
+<link rel="stylesheet" href="/dawbear/_astro/_..DKMLfDm2.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<header class="mast"><div class="wrap topbar"><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
+<nav aria-label="주 메뉴"><a href="/dawbear/">홈</a><a href="/dawbear/p/curriculum.html">전체 강의</a><a href="/dawbear/#lab">실습실</a><a href="/dawbear/p/blog-page.html">소개</a></nav>
+<div class="actions"><form action="/dawbear/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/dawbear/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
+</div></header>
+<main id="main" class="wrap">
+<div class="reader">
+<article>
+<div class="head">
+<nav aria-label="현재 위치"><a href="/dawbear/">홈</a><span>›</span><a href="/dawbear/p/logic-pro.html">Logic Pro</a><span>›</span><b>45강</b></nav>
+<h1>Logic Pro 페이드 사용법: 페이드 인/아웃과 크로스페이드</h1>
+<div class="by"><a href="/dawbear/p/blog-page.html#author-xaeu"><img src="/dawbear/bear.svg" alt="" width="26" height="25"> xaeu</a><span><time datetime="2026-05-07T05:38:20-07:00">2026. 5. 7.</time> 발행</span><span><time datetime="2026-12-13T03:38:06-08:00">2026. 12. 13.</time> 수정</span><button id="save" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg><span>저장</span></button></div>
+
+
+</div>
+<details class="smalltoc"><summary>이 페이지의 목차</summary><a href="#dawbear-section-1">Fade Crossfade 클릭 노이즈 점검표</a><a href="#dawbear-section-2">오디오 리전 경계를 문제 이름으로 나눕니다</a><a href="#dawbear-section-3">파형이 보일 만큼 확대합니다</a><a href="#dawbear-section-4">Tool menu에서 Fade Tool을 고릅니다</a><a href="#dawbear-section-5">Fade In은 attack을 해치지 않는 길이로 시작합니다</a><a href="#dawbear-section-6">시작점 앞뒤를 반복해서 듣습니다</a><a href="#dawbear-section-7">Region inspector에서 숫자를 확인합니다</a><a href="#dawbear-section-8">Crossfade는 overlap 길이부터 봅니다</a><a href="#dawbear-section-9">소스별로 fade length를 다르게 잡습니다</a><a href="#dawbear-section-10">Pointer Tool로 돌아와 편집을 마감합니다</a><a href="#db-midi-fade-comparison">같은 편집점에서 길이 하나만 비교하기</a><a href="#dawbear-section-11">10분 Fade/Crossfade 점검 루틴</a><a href="#dawbear-section-12">Fade와 Crossfade가 어색할 때</a><a href="#dawbear-section-13">Split 경계를 Snap과 Marquee로 정확히 다듬기</a><a href="#dawbear-section-14">페이드가 자연스럽게 들리는 기준</a><a href="#dawbear-section-15">Fade와 Crossfade를 마지막으로 들어보는 순서</a><a href="#db-head-17">클릭을 없앴더니 킥이 무뎌졌을 때</a></details>
+<div class="copy"><p>잘라 낸 오디오 끝에서 짧은 클릭이 나면 파형이 갑자기 끊겼는지 살펴보세요. 아주 짧은 페이드와 긴 음악적 페이드는 용도가 다릅니다.</p>
+<p>Audio Region 경계에서 클릭음이 나면 믹싱 문제가 아니라 편집 경계 문제일 때가 많습니다. Logic Pro의 Fade Tool, Fade In parameter, Fade Out parameter, Crossfade, X-Fade는 Audio Region의 어택과 잔향을 자연스럽게 이어 주는 기본 안전장치입니다. 페이드는 소리를 예쁘게 감추는 장식이 아니라, 파형이 갑자기 시작하거나 끝날 때 생기는 클릭 노이즈를 줄이고 다음 Region으로 자연스럽게 이어 주는 편집 도구입니다.</p>
+<p>Apple Logic Pro User Guide에 따르면 Audio Region에는 Fade Tool을 사용하거나 Region inspector의 Fade In, Fade Out 값을 입력해 페이드를 만들 수 있습니다. 페이드는 파형이 충분히 보일 만큼 확대된 상태에서 확인해야 하며, 페이드 길이와 Curve 값으로 소리가 들어오고 나가는 모양을 조절합니다. 겹친 두 Audio Region에는 Drag pop-up menu의 X-Fade로 Crossfade를 만들 수 있으며, 이런 페이드 매개변수는 원본 오디오 파일을 직접 바꾸지 않는 비파괴 방식으로 작동합니다.</p>
+<p>끝에 짧은 Fade Out을 걸고 리전 바로 앞에서 재생합니다. 클릭은 사라졌지만 마지막 자음도 약해졌다면 끝 경계를 조금 뒤로 옮겨 보세요.</p>
+
+<h2 id="dawbear-section-1">Fade Crossfade 클릭 노이즈 점검표</h2>
+<p>아래 표는 Fade In, Fade Out, Crossfade를 버튼 이름으로 외우는 대신, 어떤 소리 문제를 어떤 화면 위치에서 확인할지 정리한 작업표입니다. 같은 20 ms 페이드라도 보컬 숨소리, 드럼 트랜지언트, 신스 패드 잔향, 기타 잡음에서는 다르게 들립니다.</p>
+<div class="dawbear-table-wrap" style="overflow-x:auto;">
+<table class="dawbear-readable-table">
+<thead>
+<tr><th>편집 상황</th><th>Logic Pro에서 보는 위치</th><th>좋은 상태</th><th>실패 신호</th><th>바로 할 조치</th></tr>
+</thead>
+<tbody>
+<tr><td>audio region 시작이 갑자기 튀어나옴</td><td>Fade Tool, Region inspector의 Fade In parameter</td><td>attack은 살아 있고 시작 click noise는 사라집니다.</td><td>딱 소리가 남거나 첫 consonant와 transient가 함께 깎입니다.</td><td>Fade In 길이를 짧게 시작하고 fade curve를 완만하게 조정합니다.</td></tr>
+<tr><td>오디오 끝에서 tail이 잘림</td><td>Fade Out parameter, 파형 끝, reverb tail</td><td>소리 끝이 자연스럽게 사라지고 다음 phrase를 가리지 않습니다.</td><td>tail이 툭 끊기거나 silence가 너무 길어 groove가 꺼집니다.</td><td>Fade Out을 조금 늘리고 edit point를 tail 뒤로 옮깁니다.</td></tr>
+<tr><td>두 audio region이 만남</td><td>Drag pop-up menu의 X-Fade, region overlap, Crossfade</td><td>level dip이나 bump 없이 두 조각이 하나처럼 이어집니다.</td><td>겹친 부분이 커져 소리가 두꺼워지거나 반대로 순간적으로 꺼집니다.</td><td>overlap 길이를 줄이고 Crossfade curve와 양쪽 gain을 다시 듣습니다.</td></tr>
+<tr><td>breath와 잡음만 줄이고 싶음</td><td>Marquee Tool selection, Snap, zero crossings</td><td>breath는 작아지고 단어 앞뒤 rhythm은 유지됩니다.</td><td>자음이 잘리거나 경계에서 click noise가 생깁니다.</td><td>selection border를 silence나 zero crossings 근처로 옮기고 짧은 Fade In/Out을 더합니다.</td></tr>
+<tr><td>fade가 너무 티남</td><td>Region inspector의 Curve, Speed Up, Slow Down, 재생</td><td>편집 지점이 들리지 않고 원래 연주처럼 이어집니다.</td><td>갑자기 빨려 들어가거나 부풀어 오르는 느낌이 납니다.</td><td>길이를 먼저 줄이고 Curve를 조정합니다. Speed Up과 Slow Down은 효과 목적일 때만 씁니다.</td></tr>
+</tbody>
+</table>
+</div>
+<figure><img alt="Logic Pro Tracks Area에서 Fade를 넣을 Audio Region을 선택한 상태" decoding="async" height="1100" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEiZdrSUbos-6Gww_ZiRKE0-MdTInZ2uJqoVsEZ3Xbrnz0Xe8kemFzy07K9fHfCbt-NH7wCkbnDhuRzVFO45_Wom2UUtwDVRliPqeHfHoRwJahT9tdM7ndIRXidwSnwAI4_5gID3EQze_vADmv-HbLPX2dN9rDbt2fK-2o0I530abOfsEpIxeDGV_Ymt5NxN=s16000-rw" width="3200"/><figcaption>Fade 판단은 먼저 어떤 audio region의 어느 경계가 문제인지 고르는 일에서 시작합니다.</figcaption></figure>
+<h2 id="dawbear-section-2">오디오 리전 경계를 문제 이름으로 나눕니다</h2>
+<p>페이드를 넣기 전에 문제를 하나로 좁힙니다. 시작점에서 클릭음이 나는지, 끝부분의 잔향이 잘리는지, 두 Region 사이가 튀는지, 숨소리나 픽업 노이즈가 남는지에 따라 확인할 위치가 달라집니다. 막연히 ‘소리가 어색하다’고 판단하면 Fade In, Fade Out, Crossfade를 계속 바꾸게 되지만, ‘시작 어택 앞에 클릭 노이즈가 있다’고 구체적으로 이름 붙이면 조치가 빨라집니다.</p>
+<p>Audio Region의 시작은 어택과 연결됩니다. 보컬에서는 자음과 숨소리, 기타에서는 피킹 트랜지언트, 킥에서는 첫 저역의 펀치감이 여기에 있습니다. Fade In을 너무 길게 만들면 클릭 노이즈는 사라져도 음악적인 어택이 함께 약해집니다. 반대로 너무 짧으면 파형이 갑자기 시작해 여전히 클릭음이 날 수 있습니다.</p>
+<p>끝부분은 잔향과 연결됩니다. 리버브, 룸 소리, 심벌 잔향, 신스 릴리스가 자연스럽게 빠져야 다음 프레이즈가 답답하지 않습니다. Fade Out은 잔향을 지우는 도구가 아니라, 남길 잔향과 줄일 잔향의 경계를 정리하는 도구입니다. 이 구분이 되어야 Crossfade도 덜 과해집니다.</p>
+<figure><img alt="Logic Pro Tracks Area에서 Audio Region 위쪽 경계를 크게 보며 Fade를 넣을 위치를 확인하는 상태" decoding="async" height="900" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEgmLq9vcx_nB9-b46nW0Yqgfd6Cfla9yj3ng2aQPWVk1KQzm9_RzTu66FRwlKHQdYMYhySMNVy6hKMWqjiYQ8Dp-mW5C9ypSMtG0xlnd_i7dpn3eXrtOcLpI23rl4SZJhCloV0nIajC4q7VFf5dLMcgKnsbSIxun8ZNjfvwwz2aXDpDDyGn8yfs51ddma7b=s16000-rw" width="2480"/><figcaption>파형과 region 위쪽 경계가 보일 만큼 확대해야 fade handle과 결과를 눈으로 확인할 수 있습니다.</figcaption></figure>
+<h2 id="dawbear-section-3">파형이 보일 만큼 확대합니다</h2>
+<p>Apple 문서에 따르면 Audio Region의 페이드는 파형이 충분히 보일 만큼 확대해야 화면에서 제대로 확인할 수 있습니다. 지나치게 축소해 보면 페이드가 적용됐는지, 길이가 몇 ms인지, 어택을 건드리는지 거의 알 수 없습니다. 먼저 문제 지점이 보이는 한두 마디 정도로 확대하고, 필요하면 파형의 세로 높이도 키웁니다.</p>
+<p>확대는 단순히 보기 편하게 만드는 일이 아닙니다. 페이드 길이가 5 ms인지 80 ms인지, Region 경계가 제로 크로싱 근처인지, 숨소리 앞에 무음 구간이 있는지 판단하는 기준입니다. 특히 보컬 정리나 어쿠스틱 기타 편집에서는 눈금보다 파형의 모양을 먼저 봐야 합니다. 마디와 박에 맞아도 파형이 중간 진폭에서 잘리면 클릭 노이즈가 날 수 있습니다.</p>
+<p>Snap은 위치를 잡는 데 유용하지만 모든 click을 해결하지 않습니다. Apple의 zero crossings 기능은 trimming이나 splitting에서 원치 않는 소리를 줄이는 데 도움을 줍니다. 다만 zero crossings 근처로 옮겨도 앞뒤 음악이 자연스럽게 이어지는지는 결국 짧게 재생해서 확인해야 합니다.</p>
+<figure><img alt="Logic Pro Tool 메뉴에서 Fade Tool을 선택한 상태" decoding="async" height="1300" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEiN0JPWvyM_ocCfKZFT_3XkT-dhCr5MRcJCGhx3D5edG7q3y_hF1kTmsp-yLp8fE4lMRdK_uUw5rz5MrB8FSQ_ztNk376LjiizKzYKff5t4-3OH_fcY_9I3Fm09SPeo9T_XrEpN8_XWbXfq_ftUyUJK5JLemGK-ko8CHkRjtn6rAvCb9xa3Wba_h1hfiAF6=s16000-rw" width="1720"/><figcaption>Tool menu에서 Fade Tool을 고르면 region 시작과 끝을 직접 드래그해 Fade In과 Fade Out을 만들 수 있습니다.</figcaption></figure>
+<h2 id="dawbear-section-4">Tool menu에서 Fade Tool을 고릅니다</h2>
+<p>Logic Pro에서 가장 직접적인 방법은 Tool menu의 Fade Tool을 사용하는 것입니다. Apple 문서 기준으로 Fade Tool을 선택한 뒤 Audio Region의 시작 또는 끝 위쪽을 드래그하면 Fade In이나 Fade Out이 만들어집니다. 같은 동작이라도 드래그하는 방향과 범위가 다르면 어택 보존 정도가 달라집니다.</p>
+<p>초보 단계에서는 Fade Tool을 고르고 한 region에서만 실험하는 편이 좋습니다. 여러 region을 동시에 선택한 상태에서 큰 폭으로 드래그하면 의도하지 않은 fade가 여러 곳에 들어갈 수 있습니다. 한 조각의 시작, 한 조각의 끝, 두 조각 사이 overlap처럼 범위를 나누면 Undo에 기대는 일이 줄어듭니다.</p>
+<p>작업 속도를 올리고 싶다면 Pointer Tool과 Fade Tool의 역할을 분명히 나눕니다. Pointer Tool은 region 선택, 이동, 길이 조절에 쓰고, Fade Tool은 fade boundary를 다룰 때만 씁니다. 편집 뒤에는 Pointer Tool로 돌아와 리전 시작점, length, overlap, 재생을 다시 봅니다.</p>
+<figure><img alt="Logic Pro Audio Region 왼쪽 위 경계에 Fade In을 만든 상태" decoding="async" height="960" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEil9HgWmsGQ9-3tSj4nO_YrOwUTATgGT_OpF4NTvbAhkxwuz4XucZy_boC59BaK7K2DwKFLWBBKk86Ya84GvctWp6_lcjHFamF2bTwWuSJiTOWtEJzOonmcLXjsmDu4MHXOX2wGFpi2i_gOGkNRVEFAydKHLfbx0F8TbJvHDPNlS53Y-8hFN38DJoxbOau7=s16000-rw" width="2400"/><figcaption>Fade In은 시작 click을 줄이되 attack을 보존해야 합니다. 길게 넣는 것이 항상 답은 아닙니다.</figcaption></figure>
+<h2 id="dawbear-section-5">Fade In은 attack을 해치지 않는 길이로 시작합니다</h2>
+<p>Fade In은 Audio Region 시작점의 클릭 노이즈를 줄일 때 가장 먼저 보는 값입니다. 하지만 Fade In이 너무 길면 소리가 부드러워지는 대신 처음 들어와야 할 어택이 사라집니다. 보컬의 첫 자음, 킥의 펀치감, 기타 피킹 트랜지언트처럼 음악의 시작감을 만드는 부분은 특히 조심해야 합니다.</p>
+<p>처음에는 아주 짧은 Fade In으로 시작합니다. 클릭 노이즈가 사라지는 최소 길이를 찾고, 소리가 여전히 날카롭다면 길이보다 Curve를 먼저 살펴봅니다. 페이드 곡선이 너무 급하면 짧은 페이드도 부자연스럽고, 너무 완만하면 어택이 늦게 들어오는 느낌이 납니다.</p>
+<p>숨 앞의 여유를 완전히 자르면 단어가 갑자기 튀어나올 수 있습니다. 필요한 호흡을 먼저 남기고, 남은 경계 클릭에만 Fade를 비교합니다. 숨소리를 줄이는 목표와 첫 자음을 보존하는 목표를 각각 확인합니다.</p>
+<figure><img alt="Logic Pro Audio Region 시작 부분을 재생해 Fade In 후 클릭 노이즈를 확인하는 상태" decoding="async" height="900" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEh7vno_-qalwy7R_yfTQhe4DZ1YxluvqLBvuP-u_mE6ooqfUWuqr4rLvAQqDa1hnuPuJYARoRVofzNYsVoCEo-eGER1ENoUUot35gQZKBbeeqzbjFYaGTHwQp5p82x21m-wJcsHR7DLqZX5pgno77ExurzRzc57q7isZL4SH_-JSPP93W2mO0-zWa3aMEC3=s16000-rw" width="2120"/><figcaption>Fade In 뒤에는 시작점 앞뒤를 반복 재생해 click noise와 attack 손실을 함께 들어야 합니다.</figcaption></figure>
+<h2 id="dawbear-section-6">시작점 앞뒤를 반복해서 듣습니다</h2>
+<p>페이드가 화면에 보인다고 해결된 것은 아닙니다. 시작점 앞 한 박자, 시작 직후 한 박자, 전체 믹스에서 같은 위치를 각각 들어 봅니다. 솔로에서는 클릭 노이즈가 사라진 것처럼 들려도 전체 믹스에서는 어택이 늦어져 그루브가 밀린 느낌을 줄 수 있습니다.</p>
+<p>반대로 전체 믹스에서는 괜찮은데 솔로에서 작은 클릭음이 들릴 때도 있습니다. 마지막 결정은 음악 안에서 정합니다. 리듬 악기와 보컬처럼 앞쪽 정보가 중요한 소스는 어택 손실이 더 큰 문제일 수 있고, 패드나 앰비언스처럼 천천히 들어오는 소스는 조금 긴 Fade In이 자연스러울 수 있습니다.</p>
+<p>재생 확인은 짧게 반복하는 편이 좋습니다. 10초씩 계속 듣다 보면 귀가 적응해 문제를 놓칩니다. 문제 지점만 1초 단위로 반복해 듣고, 수정 뒤에는 구간 전체로 넓혀 들어 봅니다. 클릭 노이즈, 어택, 그루브, 숨소리의 네 가지를 번갈아 확인하면 과한 페이드를 피할 수 있습니다.</p>
+<figure><img alt="Logic Pro Inspector에서 Audio Region의 Fade Out 값을 확인하는 상태" decoding="async" height="860" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEgCYYn_B0FPoww1nnEbkxotKhjSPXb8VX_Ux0C-gZVanGmWgH9cNfFgQWEQHq4lTQF_il9iAYJ5Ly5PuGyq6FxOVW8ucyxpVdcIzHgdePIWLtufZ0tc7H0riOCJ8tKgd16z7zWvZfMwFrLcgKs_BghfpoRDLLwUo_KSCG4oibBdnpl5cQEioaBtA-qU3mmy=s16000-rw" width="3600"/><figcaption>Region inspector에서는 Fade In parameter, Fade Out parameter, Curve, Speed Up, Slow Down 값을 숫자로 확인할 수 있습니다.</figcaption></figure>
+<h2 id="dawbear-section-7">Region inspector에서 숫자를 확인합니다</h2>
+<p>Fade Tool로 손으로 만든 fade도 Region inspector에서 숫자로 확인할 수 있습니다. Apple 문서 기준으로 Fade In parameter와 Fade Out parameter를 사용해 fade length를 입력하거나 바꿀 수 있고, Curve로 fade curve를 조절할 수 있습니다. 시각적으로 비슷해 보여도 숫자가 다르면 반복 편집에서 결과가 달라집니다.</p>
+<p>Fade Out은 잔향을 다룹니다. 보컬 프레이즈 끝, 심벌 잔향, 룸 앰비언스, 신스 릴리스가 자연스럽게 사라져야 합니다. 너무 짧은 Fade Out은 잔향을 자르고, 너무 긴 Fade Out은 소리를 너무 일찍 줄여 다음 프레이즈 앞을 비게 만들 수 있습니다. 특히 리버브가 걸린 소스는 원본 Region 밖 이펙트 잔향도 함께 듣는 것이 좋습니다.</p>
+<p>Region inspector에는 Speed Up과 Slow Down 같은 페이드 유형도 표시될 수 있습니다. 이 값들은 일반적인 클릭음 방지보다 특수 효과에 가까운 결과를 만듭니다. 자연스러운 연결이 목적이라면 먼저 기본 Fade In/Fade Out과 Curve만으로 해결하고, Speed Up이나 Slow Down은 의도한 사운드 디자인에만 사용합니다.</p>
+<figure><img alt="Logic Pro Tracks Area에서 두 Audio Region 경계의 Crossfade를 확인하는 상태" decoding="async" height="860" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEh5VowNLILQLkYkLFMVVGQidvTGlXCizbUuV5p2ONwfqeKe_ZZEyepa67TB8Imri_-u2qliJhOwaJUER46ccuj2R0aLbwTGSI-swIyYbuWm6wbNV1iqOVxEoEyHks37-k4QvAZKI_hhd2ZRf5_8do-gTiOFbsTu98z9iPY9OgOiyiihcVAgiPOma9WDvjPI=s16000-rw" width="3040"/><figcaption>Crossfade는 두 audio region의 overlap을 어떻게 이어 들리게 할지 정하는 편집입니다.</figcaption></figure>
+<h2 id="dawbear-section-8">Crossfade는 overlap 길이부터 봅니다</h2>
+<p>두 Audio Region이 만나는 지점에서는 Fade In과 Fade Out을 따로 생각하기보다 Crossfade로 듣는 편이 빠릅니다. Apple 문서 기준으로 Drag pop-up menu에서 X-Fade를 선택하면 겹치는 Audio Region에 자동 Crossfade를 만들 수 있습니다. 이때 중요한 것은 겹침 길이입니다.</p>
+<p>겹침이 너무 짧으면 두 Region이 여전히 끊겨 들리고, 너무 길면 같은 소리가 겹쳐 레벨이 높아질 수 있습니다. 보컬 컴핑에서는 음절이 두 번 들리는지 확인해야 하고, 기타나 패드에서는 위상이 섞여 순간적으로 얇아지는지 들어야 합니다. Crossfade가 있다고 해서 모든 연결이 자동으로 자연스러워지는 것은 아닙니다.</p>
+<p>Crossfade는 소스를 바꾸는 것이 아니라 편집점을 가리는 방법입니다. 같은 take 안의 작은 edit은 짧은 Crossfade로 충분할 수 있지만, 다른 take나 다른 tone의 region을 붙이면 길이와 curve를 더 세밀하게 다뤄야 합니다. 먼저 overlap을 맞추고, 그 다음 fade curve와 level을 봅니다.</p>
+<figure><img alt="Logic Pro Audio Region 위쪽 Fade 경계를 보며 Fade 길이를 조절하는 상태" decoding="async" height="900" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEg11Ml4eDg1V0GFFMKaxw7I-OUTAaphk2GH48oOZPtL_5Bs8mVUj-5HHbFMdhMBGRjRKDkepqd1TejCjecQBkGfdEfsBnwYge3YOUEjLPkeyHPbua-Qql6FvBUuYpgO_zMqhfensG8ZdxKo3Z9g8HF14Mc8-btPcIRHu5uh1IsaqHv8vIHUGfbM4-nQ4H7L=s16000-rw" width="1800"/><figcaption>fade length는 소스별로 달라집니다. transient가 강한 소스와 tail이 긴 소스의 기준은 다릅니다.</figcaption></figure>
+<h2 id="dawbear-section-9">소스별로 fade length를 다르게 잡습니다</h2>
+<p>drum transient와 pad tail에 같은 fade length를 쓰면 한쪽은 어색해집니다. kick, snare, pluck처럼 attack이 중요한 소스는 아주 짧은 Fade In으로 click만 줄이는 경우가 많습니다. 반대로 synth pad, ambience, cymbal, reverb tail은 Fade Out을 조금 길게 가져가야 자연스럽습니다.</p>
+<p>vocal은 breath와 consonant를 나눠 봅니다. breath를 줄이는 구간은 Marquee Tool로 분리한 뒤 gain이나 짧은 fade로 다루고, 단어가 시작되는 consonant에는 과한 Fade In을 피합니다. “깨끗하게 지우기”보다 “문장 rhythm이 유지되게 줄이기”가 더 중요합니다.</p>
+<p>guitar와 bass는 zero crossings와 phase 느낌을 함께 봅니다. bass region을 파형 중간에서 자르면 작은 click도 저역에서 크게 느껴질 수 있습니다. Snap으로 beat를 맞춘 뒤에도 boundary를 조금 움직여 zero crossings 근처를 찾고, 짧은 Crossfade로 이어 주면 더 안정적입니다.</p>
+<figure><img alt="Logic Pro Tracks Area에서 Fade가 들어간 Audio Region을 Pointer Tool로 최종 재생하는 상태" decoding="async" height="1100" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEgq-GEXC2radmBfhSWMTTnkQSsED-cvQNp-8Wt0vH6N89qaq7zRYk2SKE628YIBNQOQt4iK35OtCU4aOTd0EWUe0-_2H8FP1ES1ppOY5BiNT0ngGftjm5uIERr3pTKsXG4SRU7ajZPNHeh0lRpJ8b_2x1gtLoHmY5LWZ1rtrROOMD_P0K6P1pmRfPCLItlf=s16000-rw" width="2680"/><figcaption>마지막에는 Pointer Tool로 돌아와 region 경계, fade, overlap, 재생을 전체 흐름에서 확인합니다.</figcaption></figure>
+<h2 id="dawbear-section-10">Pointer Tool로 돌아와 편집을 마감합니다</h2>
+<p>Fade Tool로 고친 뒤에는 Pointer Tool로 돌아와 전체 편집 상태를 봅니다. 리전 시작점이 원하는 bar나 beat에 있는지, overlap이 너무 길지 않은지, fade handle이 엉뚱한 region에 들어가지 않았는지 확인합니다. 빠르게 고칠수록 마지막 확인은 더 중요합니다.</p>
+<p>마감 확인은 세 단계가 좋습니다. 먼저 문제 지점만 짧게 반복해 클릭 노이즈를 듣습니다. 다음에는 앞뒤 프레이즈를 포함해 어택과 잔향이 자연스러운지 듣습니다. 마지막에는 전체 믹스에서 해당 편집이 귀에 걸리지 않는지 확인합니다. 솔로에서 완벽한 페이드가 믹스 안에서는 너무 늦게 들어올 수 있습니다.</p>
+<p>삭제가 필요하면 Apple 문서 기준으로 shortcut menu에서 Remove Fade를 선택하거나 Fade Tool로 Option-click하거나 Region inspector 값을 0으로 만들 수 있습니다. 수정 가능하다는 점을 알고 있으면 과감하게 비교할 수 있습니다. 다만 공개할 bounce 전에는 모든 edit point를 한 번씩 재생해 확인합니다.</p>
+<h2 id="db-midi-fade-comparison">같은 편집점에서 길이 하나만 비교하기</h2><p>직접 녹음한 짧은 문장의 사본을 준비하고 첫 자음 앞 편집 위치를 고정합니다. A에는 Fade In 5 ms, B에는 20 ms를 시험합니다. 두 값은 비교 예시이며 모든 소스의 권장 범위가 아닙니다. 트랙 음량·편집 위치·Curve는 그대로 두고 한 사본씩만 재생합니다.</p><ol><li>편집점만 짧게 들어 클릭이 남는지 확인합니다.</li><li>앞 문장부터 이어 들어 첫 자음과 호흡이 무뎌지지 않았는지 확인합니다.</li><li>클릭은 줄었지만 발음이 사라졌다면 더 짧은 길이나 다른 경계 위치를 별도로 시험합니다. 경계와 길이를 한꺼번에 바꾸지 않습니다.</li></ol><p>Take Folder의 Quick Swipe 경계는 이 일반 Audio Region 실습과 구분합니다. Comp를 보존하고 필요한 일반 리전 사본에서 처리합니다.</p><h2 id="dawbear-section-11">10분 Fade/Crossfade 점검 루틴</h2>
+<ol>
+<li><strong>1분: 문제 이름 붙이기 —</strong> 시작 클릭음, 끝 잔향, 두 Region 연결, 숨소리 정리, 이펙트 페이드 중 하나를 고릅니다.</li>
+<li><strong>1분: 확대하기 —</strong> Tracks area에서 파형과 Region 경계가 보일 만큼 확대합니다.</li>
+<li><strong>2분: Fade In 처리 —</strong> Fade Tool이나 Fade In parameter로 시작 클릭음을 줄이고 어택이 손실되지 않는지 듣습니다.</li>
+<li><strong>2분: Fade Out 처리</strong> tail이 자연스럽게 사라지는지 듣고 Fade Out parameter와 Curve를 조정합니다.</li>
+<li><strong>2분: Crossfade 확인 —</strong> 두 Audio Region의 겹침, X-Fade, 레벨 하락, 레벨 상승을 비교합니다.</li>
+<li><strong>1분: zero crossings 확인</strong> Snap과 boundary가 click을 만들지 않는지 짧게 반복 재생합니다.</li>
+<li><strong>1분: Pointer Tool 마감</strong> 전체 phrase와 full mix에서 fade가 들리지 않는지 확인합니다.</li>
+</ol>
+<h2 id="dawbear-section-12">Fade와 Crossfade가 어색할 때</h2>
+<ul>
+<li><strong>시작점에서 딱 소리가 납니다.</strong> Fade In을 아주 짧게 넣고 zero crossings 근처인지 확인합니다.</li>
+<li><strong>첫 attack이 약해졌습니다.</strong> Fade In length를 줄이고 Curve를 더 직접적으로 만듭니다.</li>
+<li><strong>끝이 잘려 들립니다.</strong> Fade Out을 늘리기 전에 region end가 tail을 충분히 포함하는지 봅니다.</li>
+<li><strong>두 조각 사이의 소리가 꺼집니다.</strong> Crossfade 겹침을 조금 늘리고 중앙에서 레벨이 과하게 떨어지는 Curve를 피합니다.</li>
+<li><strong>두 조각 사이가 부풀어 오릅니다.</strong> 겹침을 줄이고 X-Fade 뒤 양쪽 Region의 게인 차이를 확인합니다.</li>
+<li><strong>숨소리를 지웠더니 단어가 튑니다.</strong> Marquee Tool 선택 영역을 줄이고, 완전히 삭제하는 대신 짧은 페이드와 게인 낮추기를 비교합니다.</li>
+<li><strong>fade가 화면에 안 보입니다.</strong> 파형이 보일 만큼 zoom하고 Region inspector의 Fade In/Out 값을 확인합니다.</li>
+</ul>
+<h2 id="dawbear-section-13">Split 경계를 Snap과 Marquee로 정확히 다듬기</h2>
+<ul>
+<li><a href="/dawbear/p/logic-pro.html">Logic Pro 전체 강의 목차 보기</a>: Logic Pro 편집, 녹음, 믹싱 글을 함께 찾을 때 사용합니다.</li>
+<li><a href="/dawbear/2026/05/logic-pro_02060521877.html">Logic Pro 오디오 편집: 자르기, 붙이기, 이동하기</a>: region split, copy, paste 뒤 fade를 붙이는 흐름과 연결합니다.</li>
+<li><a href="/dawbear/2026/05/logic-pro-marquee-tool.html">Logic Pro Marquee Tool 사용법</a>: 숨소리, 노이즈, 짧은 프레이즈를 나눠 페이드 처리할 때 함께 봅니다.</li>
+<li><a href="/dawbear/2026/05/logic-pro-snap-grid.html">Logic Pro Snap과 Grid 설정</a>: edit boundary가 bar와 beat에서 어긋날 때 먼저 확인합니다.</li>
+</ul>
+<h2 id="dawbear-section-14">페이드가 자연스럽게 들리는 기준</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/logicpro/create-fades-on-audio-regions-lgcpf7c0ee6c/mac">Apple Logic Pro User Guide - Create fades on audio regions</a>: Fade Tool, Fade In, Fade Out, Region inspector 기준.</li>
+<li><a href="https://support.apple.com/guide/logicpro/edit-fades-lgcpf7c0cd53/mac">Apple Logic Pro User Guide - Edit fades</a>: 페이드 길이, Curve, 페이드 유형, Speed Up, Slow Down 기준.</li>
+<li><a href="https://support.apple.com/guide/logicpro/create-automatic-crossfades-lgcp9260fa9c/mac">Apple Logic Pro User Guide - Create automatic crossfades</a>: 겹치는 Audio Region과 자동 Crossfade를 다루는 기준.</li>
+<li><a href="https://support.apple.com/guide/logicpro/delete-fades-lgcpf7c0d973/mac">Apple Logic Pro User Guide - Delete fades</a>: Remove Fade, Option-click, Fade In/Out 0 입력 기준.</li>
+<li><a href="https://support.apple.com/guide/logicpro/control-positioning-with-drag-modes-lgcpf7c0a2ec/mac">Apple Logic Pro User Guide - Use drag modes</a>: Drag pop-up menu, Overlap, No Overlap, X-Fade 기준.</li>
+<li><a href="https://support.apple.com/guide/logicpro/snap-edits-to-zero-crossings-lgcp76a73399/mac">Apple Logic Pro User Guide - Snap edits to zero crossings</a>: trimming과 splitting의 unwanted sound 감소 기준.</li>
+</ul>
+<h2 id="dawbear-section-15">Fade와 Crossfade를 마지막으로 들어보는 순서</h2>
+<ul>
+<li>Fade In은 시작 클릭 노이즈를 줄이되 어택, 트랜지언트, 자음을 해치지 않는 길이로 맞췄습니다.</li>
+<li>Fade Out은 tail을 지우는 용도가 아니라 자연스럽게 빠지게 만드는 용도로 사용했습니다.</li>
+<li>Crossfade는 X-Fade와 겹침 길이를 먼저 확인하고, 레벨이 내려가거나 올라가지 않는지 전체 믹스에서 점검했습니다.</li>
+<li>Region inspector의 Fade In parameter, Fade Out parameter, Curve, Speed Up, Slow Down을 숫자로 확인했습니다.</li>
+<li>Snap, Marquee Tool, 제로 크로싱, Pointer Tool 확인까지 거쳐 편집 경계의 클릭 노이즈를 마지막에 다시 들었습니다.</li>
+</ul>
+<section id="dbx-lab-fade-moved-attack"><h2 id="db-head-17">클릭을 없앴더니 킥이 무뎌졌을 때</h2><p>킥의 첫 타격 위로 Fade In을 길게 걸면 클릭과 함께 필요한 어택도 줄어듭니다. 목표는 더 긴 페이드가 아니라 클릭이 생긴 경계와 킥이 시작되는 지점을 분리하는 것입니다.</p><ol><li>원본 리전을 보존하고 사본에서 경계 전후를 파형이 보일 만큼 확대합니다. 클릭 위치와 킥이 본격적으로 시작하는 위치를 구분해서 표시합니다.</li><li>킥 어택 앞에 실제 오디오 여유가 있다면 리전의 왼쪽 경계를 조금 앞당기고, 짧은 Fade In이 킥 시작 전에 끝나도록 만듭니다. 이때 리전 전체를 밀어 킥이 그리드에서 벗어나지 않게 하고, 앞 리전과 원치 않는 겹침이 생기지 않았는지도 확인합니다.</li><li>앞으로 펼칠 원본이 없으면 가장 짧은 페이드부터 비교합니다. 클릭만 사라지고 킥의 첫 타격이 남는지 드럼 전체에서 들으세요. 두 조건을 동시에 만족하기 어렵다면 어택을 살릴 수 있는 다른 원본 컷이나 테이크를 고르는 편이 낫습니다.</li></ol></section></div>
+<div class="pager"><a href="/dawbear/2026/05/logic-pro_02060521877.html"><small>← 이전 강의</small>Logic Pro 오디오 편집: 자르기, 붙이기, 이동하기</a><a href="/dawbear/2026/05/logic-pro-snap-grid.html"><small>다음 강의 →</small>Logic Pro Snap과 Grid 설정: 박자에 맞게 편집하는 법</a></div>
+</article>
+<aside class="toc"><b>이 강의의 목차</b><nav><a href="#dawbear-section-1">Fade Crossfade 클릭 노이즈 점검표</a><a href="#dawbear-section-2">오디오 리전 경계를 문제 이름으로 나눕니다</a><a href="#dawbear-section-3">파형이 보일 만큼 확대합니다</a><a href="#dawbear-section-4">Tool menu에서 Fade Tool을 고릅니다</a><a href="#dawbear-section-5">Fade In은 attack을 해치지 않는 길이로 시작합니다</a><a href="#dawbear-section-6">시작점 앞뒤를 반복해서 듣습니다</a><a href="#dawbear-section-7">Region inspector에서 숫자를 확인합니다</a><a href="#dawbear-section-8">Crossfade는 overlap 길이부터 봅니다</a><a href="#dawbear-section-9">소스별로 fade length를 다르게 잡습니다</a><a href="#dawbear-section-10">Pointer Tool로 돌아와 편집을 마감합니다</a><a href="#db-midi-fade-comparison">같은 편집점에서 길이 하나만 비교하기</a><a href="#dawbear-section-11">10분 Fade/Crossfade 점검 루틴</a><a href="#dawbear-section-12">Fade와 Crossfade가 어색할 때</a><a href="#dawbear-section-13">Split 경계를 Snap과 Marquee로 정확히 다듬기</a><a href="#dawbear-section-14">페이드가 자연스럽게 들리는 기준</a><a href="#dawbear-section-15">Fade와 Crossfade를 마지막으로 들어보는 순서</a><a href="#db-head-17">클릭을 없앴더니 킥이 무뎌졌을 때</a></nav>
+<a href="#top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"></path></svg>맨 위로</a></aside></div>
+</main>
+<footer class="foot"><div class="wrap"><div><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/dawbear/p/blog-page.html">소개</a><a href="/dawbear/p/blog-page_31.html">문의</a><a href="/dawbear/p/blog-page_563.html">개인정보처리방침</a><a href="/dawbear/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
+<script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
+<script type="module" src="/dawbear/_astro/_...slug_.astro_astro_type_script_index_0_lang.DlVH31xc.js"></script>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ableton Live Gain Staging 이해하기: 클리핑 없이 믹싱 시작하기 | DAWBEAR</title><meta name="description" content="트랙 미터에는 여유가 있는데 Main만 유난히 크게 움직이면 같은 소리가 두 경로로 들어가는지 확인할 차례입니다."><link rel="icon" href="/dawbear/bear.svg">
+
+<link rel="canonical" href="https://dubeeubbee.github.io/dawbear/2026/06/ableton-live-gain-staging.html">
+<meta property="og:title" content="Ableton Live Gain Staging 이해하기: 클리핑 없이 믹싱 시작하기 | DAWBEAR"><meta property="og:description" content="트랙 미터에는 여유가 있는데 Main만 유난히 크게 움직이면 같은 소리가 두 경로로 들어가는지 확인할 차례입니다."><meta property="og:type" content="article"><meta property="og:url" content="https://dubeeubbee.github.io/dawbear/2026/06/ableton-live-gain-staging.html"><meta property="og:site_name" content="DAWBEAR">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Ableton Live Gain Staging 이해하기: 클리핑 없이 믹싱 시작하기","url":"https://dubeeubbee.github.io/dawbear/2026/06/ableton-live-gain-staging.html","description":"트랙 미터에는 여유가 있는데 Main만 유난히 크게 움직이면 같은 소리가 두 경로로 들어가는지 확인할 차례입니다.","inLanguage":"ko-KR","headline":"Ableton Live Gain Staging 이해하기: 클리핑 없이 믹싱 시작하기","author":{"@type":"Person","name":"xaeu","url":"https://dubeeubbee.github.io/dawbear/p/blog-page.html#author-xaeu"},"datePublished":"2026-06-05T14:09:52-07:00","dateModified":"2026-12-13T03:29:55-08:00","mainEntityOfPage":"https://dubeeubbee.github.io/dawbear/2026/06/ableton-live-gain-staging.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dubeeubbee.github.io/dawbear/"},{"@type":"ListItem","position":2,"name":"Ableton Live","item":"https://dubeeubbee.github.io/dawbear/p/ableton-live.html"},{"@type":"ListItem","position":3,"name":"Ableton Live Gain Staging 이해하기: 클리핑 없이 믹싱 시작하기","item":"https://dubeeubbee.github.io/dawbear/2026/06/ableton-live-gain-staging.html"}]}]}</script>
+<link rel="stylesheet" href="/dawbear/_astro/Shell.ChC6Tknf.css">
+<link rel="stylesheet" href="/dawbear/_astro/_..DKMLfDm2.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<header class="mast"><div class="wrap topbar"><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
+<nav aria-label="주 메뉴"><a href="/dawbear/">홈</a><a href="/dawbear/p/curriculum.html">전체 강의</a><a href="/dawbear/#lab">실습실</a><a href="/dawbear/p/blog-page.html">소개</a></nav>
+<div class="actions"><form action="/dawbear/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/dawbear/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
+</div></header>
+<main id="main" class="wrap">
+<div class="reader">
+<article>
+<div class="head">
+<nav aria-label="현재 위치"><a href="/dawbear/">홈</a><span>›</span><a href="/dawbear/p/ableton-live.html">Ableton Live</a><span>›</span><b>54강</b></nav>
+<h1>Ableton Live Gain Staging 이해하기: 클리핑 없이 믹싱 시작하기</h1>
+<div class="by"><a href="/dawbear/p/blog-page.html#author-xaeu"><img src="/dawbear/bear.svg" alt="" width="26" height="25"> xaeu</a><span><time datetime="2026-06-05T14:09:52-07:00">2026. 6. 6.</time> 발행</span><span><time datetime="2026-12-13T03:29:55-08:00">2026. 12. 13.</time> 수정</span><button id="save" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg><span>저장</span></button></div>
+
+
+</div>
+<details class="smalltoc"><summary>이 페이지의 목차</summary><a href="#dawbear-section-1">Gain Staging Headroom 점검표</a><a href="#dawbear-section-2">level 흐름은 clip에서 Main Output까지 이어집니다</a><a href="#dawbear-section-3">Track Volume은 balance용으로 남깁니다</a><a href="#dawbear-section-4">Utility와 device output으로 착시를 줄입니다</a><a href="#dawbear-section-5">routing과 In/Out은 Main meter 전에 확인합니다</a><a href="#dawbear-section-6">Main track은 마지막 증상 표시기입니다</a><a href="#dawbear-section-7">다음 processing 전에 기준을 남깁니다</a><a href="#dawbear-section-8">게인을 앞에서 줄일 때와 뒤에서 줄일 때 비교하기</a><a href="#dawbear-section-9">Level 관리가 꼬일 때</a><a href="#dawbear-section-10">Utility에서 EQ Eight까지 레벨 흐름 잇기</a><a href="#dawbear-applied-send-pre-post">페이더를 내려도 리턴이 남으면 Pre/Post를 확인합니다</a><a href="#dawbear-section-11">레벨이 지나가는 경로를 확인한 문서</a><a href="#dawbear-section-12">앞단에서 여유를 남겨 믹싱 기준 세우기</a><a href="#dbx-live-sum-title">각 트랙은 괜찮은데 Main만 커질 때: 중복 경로 찾기</a></details>
+<div class="copy"><p>트랙 미터에는 여유가 있는데 Main만 유난히 크게 움직이면 같은 소리가 두 경로로 들어가는지 확인할 차례입니다.</p>
+<p>러프 믹스와 팬 밸런스가 어느 정도 잡힌 뒤에는 Arrangement View에서 가장 큰 코러스 4-8 마디를 반복합니다. 그 상태에서 클립 게인, Utility Gain control, EQ Eight나 Compressor 같은 장치 출력, 트랙 볼륨, Group Track, Return Track, Main 트랙 순서로 레벨을 봅니다. Live 믹서의 미터는 피크와 RMS를 함께 보여 주므로 순간 피크와 체감 음량을 나눠 확인할 수 있습니다.</p>
+<p>한 리턴을 잠시 껐을 때 드라이 신호까지 줄어드는지 듣습니다. 효과음만 돌려받을 생각이었다면 장치의 Dry/Wet과 출력 경로를 확인하세요.</p>
+
+<h2 id="dawbear-section-1">Gain Staging Headroom 점검표</h2>
+<p>아래 표는 Ableton Live Gain Staging 이해하기를 숫자 암기 대신 signal flow로 정리한 것입니다. 중요한 기준은 모든 track을 같은 값으로 맞추는 것이 아니라, 어느 단계에서 0 dB를 넘거나 red 표시가 생기는지 찾고, 수정한 뒤에도 musical balance가 유지되는지 확인하는 일입니다.</p>
+<div class="dawbear-table-wrap" style="overflow-x:auto;">
+<table class="dawbear-readable-table">
+<thead>
+<tr><th>확인 단계</th><th>먼저 볼 위치</th><th>Ableton에서 볼 값</th><th>좋은 상태</th><th>실패 신호</th><th>바로 할 조치</th></tr>
+</thead>
+<tbody>
+<tr><td>source가 너무 크게 들어옵니다.</td><td>audio clip, sample waveform, clip gain</td><td>clip gain, waveform height, sample peak</td><td>clip 자체가 과하지 않고 뒤 device에 안정적으로 들어갑니다.</td><td>clip gain이 이미 커서 EQ Eight와 Compressor 전부터 meter가 빨갛게 보입니다.</td><td>clip gain을 먼저 낮추고 Track Volume은 balance용으로 남깁니다.</td></tr>
+<tr><td>device를 켤 때마다 level이 올라갑니다.</td><td>Device View와 device output</td><td>Utility Gain control, EQ Eight Global Gain, Compressor Output</td><td>device on/off 후 loudness가 비슷하고 tone 변화만 남습니다.</td><td>After가 커져 좋아진 것처럼 들리고 다음 device input이 계속 커집니다.</td><td>Utility나 각 device output으로 level match한 뒤 다시 A/B 합니다.</td></tr>
+<tr><td>track balance를 fader로만 고칩니다.</td><td>mixer, Track Controls, Track Volume field</td><td>track volume, Track Volume 0 dB reference, peak/RMS Meter</td><td>fader는 mix balance를 만들고 source 문제는 앞단에서 해결됩니다.</td><td>Track Volume을 크게 올려 Main meter만 더 빨리 닿습니다.</td><td>source/device output을 낮춘 뒤 fader는 상대 balance 조절에 씁니다.</td></tr>
+<tr><td>여러 track이 합쳐질 때 갑자기 커집니다.</td><td>Group Track, Return Track, routing, In/Out</td><td>Audio/MIDI To, Send level, group meter, Main track</td><td>group과 return이 Main Output으로 가는 흐름이 명확합니다.</td><td>같은 signal이 Return Track이나 Group Track에서 중복되어 Main meter가 올라갑니다.</td><td>routing chooser와 Send를 확인하고 필요 없는 parallel path를 줄입니다.</td></tr>
+<tr><td>Main Output이 0 dB 근처에 붙습니다.</td><td>Main track, Main meter, Main Out chooser</td><td>Main Output peak, headroom, red indicator</td><td>가장 큰 구간에서도 Main meter가 0 dB에 닿지 않고 export 여유가 남습니다.</td><td>Main track에서 계속 red 표시가 생기고 limiter 없이는 불안합니다.</td><td>장치 앞에서 과해지는지 먼저 확인합니다. 이미 왜곡된 소리는 Main 페이더로 복구되지 않습니다. 앞단이 정상이고 합산 레벨만 높으면 최종 출력 게인을 낮춰 기존 상대 밸런스를 유지할 수도 있습니다.</td></tr>
+<tr><td>다음 EQ와 Compressor 판단이 헷갈립니다.</td><td>reference loudness, device bypass, export 전 check</td><td>level match, peak/RMS, 32-bit floating point headroom</td><td>같은 loudness에서 EQ Eight와 Compressor 효과만 비교할 수 있습니다.</td><td>Gain Staging 없이 processing을 시작해 모든 장치가 loudness 착시를 만듭니다.</td><td>processing 전후 level을 맞추고 reference와 Main Output 상태를 기록합니다.</td></tr>
+</tbody>
+</table>
+</div>
+<figure><img alt="Ableton Live 12 Arrangement View에서 track mixer overview와 Main routing 흐름이 보이는 화면" decoding="async" height="936" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEhotBcvj9cpKmKsbsI1Xf4e38xuw0VXdQZmHTMZnBVg8eiiiR2ajU8BvtCMdHQdTPnc83-C0Er2vJJSf9kRSlCSsF92_lpO7tZ5mbw5WwnBwGobYZCsAWS8eh9YxzEmET7bFixLzl6Du2jftMqUhzgJWEhIswShiPvTkvLEESfhMXpIyW6F1uXSZCjILiR5=s16000-rw" title="Ableton Live 12 Arrangement View에서 track mixer overview와 Main routing 흐름이 보이는 화면" width="1800"/><figcaption>Arrangement View에서 track mixer와 Main routing 흐름이 보입니다. 먼저 clip, device, track, Main Output 순서로 level이 어디에서 모이는지 확인합니다.</figcaption></figure>
+<h2 id="dawbear-section-2">level 흐름은 clip에서 Main Output까지 이어집니다</h2>
+<p>게인 스테이징을 시작할 때는 "어느 페이더를 몇 dB에 둔다"보다 신호 흐름을 먼저 봅니다. 오디오 클립의 클립 게인이 이미 크면 뒤에 있는 EQ Eight, Compressor, Saturator, Return Track 센드가 모두 더 큰 신호를 받습니다. 반대로 소스가 너무 작으면 장치 출력이나 페이더를 계속 올리게 되어 노이즈와 음량감 착시가 같이 커질 수 있습니다.</p>
+<p>Live 내부의 32-bit 부동소수점 경로는 0 dBFS 위의 신호를 담을 수 있어 빨간 트랙 표시만으로 파일이 잘렸다고 단정할 수 없습니다. 하지만 입력 컨버터에서 생긴 클리핑이나 장치 자체의 왜곡은 나중에 페이더를 낮춰도 복구되지 않습니다. 물리 출력과 16·24-bit 정수 PCM 전달 파일에서는 0 dBFS를 넘지 않도록 관리합니다. 32-bit float 파일은 0 dBFS 위 수치를 보존할 수 있지만, 그대로 물리 출력으로 재생해도 안전하다는 뜻은 아닙니다.</p>
+<h2 id="dawbear-section-3">Track Volume은 balance용으로 남깁니다</h2>
+<p>Live 믹서의 Volume 컨트롤은 트랙 출력 레벨을 조절합니다. Track Volume을 처음부터 크게 올려 소스 문제를 해결하려 하면 Main 미터만 빨리 올라가고, 다음 EQ나 Compressor 판단도 흐려집니다. 처음에는 Track Volume 0 dB 레퍼런스 주변에서 시작하고, 너무 큰 클립이나 장치 출력은 앞단에서 줄이는 편이 안전합니다.</p>
+<p>미터는 피크와 RMS 출력 레벨을 함께 보여 줍니다. 피크는 갑작스러운 트랜지언트를 보고, RMS는 체감 음량에 가까운 흐름을 봅니다. 킥과 스네어는 피크가 먼저 튀고 패드나 보컬 레이어는 RMS가 더 길게 남을 수 있습니다. 둘 중 하나만 보지 말고, 작은 모니터 볼륨에서 밸런스와 헤드룸이 동시에 유지되는지 확인합니다.</p>
+<figure><img alt="Ableton Live 12 track volume 0 dB reference와 pan, routing controls가 보이는 화면" decoding="async" height="1430" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEjz-ALCfQ6uHITM2re2q8stlT1P3tDFlsJWx8y4UbovcbpSW9tk6XCPFDWmL32-QcBtKpAUGmucMnfSjqpE0Vt5sVc6dRVAd3Ll8f29dIA230GrLIdPC0TNnuabTwVdTuXX-rC2mV6P8GXJ8utMH9hcXQpWQJxxOZRuwhZ-_h92putgL1SsxAPOrsf3BrXs=s16000-rw" title="Ableton Live 12 track volume 0 dB reference와 pan, routing controls가 보이는 화면" width="1400"/><figcaption>Track Volume 0 dB reference와 pan, routing controls가 보입니다. fader를 올리기 전 기준값을 확인하고, 필요한 track만 낮춰 balance를 만듭니다.</figcaption></figure>
+<h2 id="dawbear-section-4">Utility와 device output으로 착시를 줄입니다</h2>
+<p>Utility는 신호 체인 어디에나 넣을 수 있고, Gain control로 입력 신호 레벨을 조절할 수 있습니다. 이 기능은 볼륨 페이드 자동화나 장치 전후 레벨 매칭에 특히 유용합니다. 예를 들어 EQ Eight로 존재감을 올렸다면 Global Gain을 줄이고, Compressor Output이 커졌다면 Output을 낮춰 바이패스 전후 음량감을 맞춥니다.</p>
+<p>이 과정을 생략하면 "처리 후 좋아졌다"가 아니라 "처리 후 커졌다"가 됩니다. 게인 스테이징은 창의적인 사운드 설계를 막는 규칙이 아닙니다. Drive, 새추레이션, 컴프레션을 써도 됩니다. 다만 각 장치 뒤에서 음량감을 맞춘 뒤 톤, 펀치, 밸런스만 비교해야 다음 작업이 정확해집니다.</p>
+<h2 id="dawbear-section-5">routing과 In/Out은 Main meter 전에 확인합니다</h2>
+<p>Routing and I/O에서 중요한 것은 track의 source와 destination입니다. Live의 In/Out section은 각 track이 어디에서 signal을 받고 어디로 보내는지 정하는 patchbay 역할을 합니다. Audio/MIDI To가 Main인지, Group Track인지, 외부 output인지 확인하지 않으면 fader와 meter를 맞춰도 실제 합산 위치가 달라집니다.</p>
+<p>Return Track과 Group Track도 헤드룸을 바꿉니다. Send가 많은 보컬 리버브, 병렬 드럼 컴프레션, 복제된 베이스 레이어가 Main 트랙으로 더해지면 개별 트랙 미터는 평온해도 Main 미터가 빠르게 올라갈 수 있습니다. 그래서 Main Output이 붙을 때는 마스터 리미터부터 켜지 말고 라우팅, Send 레벨, 그룹 출력을 먼저 확인합니다.</p>
+<figure><img alt="Ableton Live 12 track routing controls에서 Main output, meter context, volume field가 보이는 화면" decoding="async" height="1260" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEiMT3Yq58r2Uvf0S6inpXSYAdMECeErWp-bVHcfZFfha1JI23SJA_jKpvhl8g2coTvGQaIZ1E4W5JJsh6G0WnVazP4vGJhUl1yRtSbDOviFvUfi7AhZEbFjMINkwuklC7rg_evoEoMbuZalM5cjxP2wr3r4AhXH8j3YvQzNf6IdlvFwY7tThqhn-qaHgs3d=s16000-rw" title="Ableton Live 12 track routing controls에서 Main output, meter context, volume field가 보이는 화면" width="1490"/><figcaption>Track routing controls에서 Main Output, meter context, volume field가 보입니다. level 판단 전에 output이 Main으로 이어지는지 먼저 확인합니다.</figcaption></figure>
+<h2 id="dawbear-section-6">Main track은 마지막 증상 표시기입니다</h2>
+<p>Main 트랙은 대부분의 신호가 마지막으로 모이는 곳입니다. Main 트랙 이펙트는 혼합된 신호 전체를 처리하기 때문에, 여기서 큰 EQ나 Compressor로 문제를 숨기면 원인이 더 흐려질 수 있습니다. Main 미터가 0 dB에 자주 닿는다면 먼저 킥, 베이스, 보컬 그룹, Return Track, 장치 출력 중 어디가 밀어 올리는지 찾습니다.</p>
+<p>헤드룸은 "소리가 작아야 한다"는 뜻이 아닙니다. 내보내기 전에 피크가 0 dB를 넘지 않고, 다음 EQ Eight와 Compressor 판단이 음량감 착시 없이 가능하도록 여유를 남기는 뜻입니다. 레퍼런스 트랙과 비교할 때도 볼륨을 맞춘 뒤 밸런스, 펀치, 보컬 위치만 듣습니다. 클리핑 없이 믹싱 시작하기는 결국 Main 미터를 안정시키고 귀가 판단할 여유를 만드는 일입니다.</p>
+<figure><img alt="Ableton Live 12 Main output level, Cue output, Sample Editor waveform, headroom context가 보이는 화면" decoding="async" height="980" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEgwGAwLJQur-X46lQpT-2dF3DwVt19kfT0Z1mEPEkTcxNNJlaEzeHJCNEh7cVxll2VhfRk2S_eYWfnHwrOwt2yr2cHewp_P6gSSH3vX-r-eJ_T23ntHMd1EZQx7mI6hZyxk9_5S_IyGfBp91BMbFVd-a73uFfnHWp8MGTRYv2Gy2Ne2DTBGZdcQKvelGEFS=s16000-rw" title="Ableton Live 12 Main output level, Cue output, Sample Editor waveform, headroom context가 보이는 화면" width="1670"/><figcaption>Main Output level과 headroom context가 보입니다. 전체 합산 level이 0 dBFS에 닿지 않도록 Main meter와 Main Out 상태를 읽습니다.</figcaption></figure>
+<h2 id="dawbear-section-7">다음 processing 전에 기준을 남깁니다</h2>
+<p>게인 스테이징이 정리되면 다음 EQ Eight와 Compressor 판단이 수월해집니다. EQ를 켠 뒤 좋아진 것인지 커진 것인지, Compressor가 안정시킨 것인지 Output이 올라간 것인지 구분할 수 있기 때문입니다. 장치마다 레벨 매칭을 해 두면 플러그인 체인이 길어져도 어느 단계에서 문제가 생겼는지 되돌아가기 쉽습니다.</p>
+<p>기록은 복잡할 필요가 없습니다. "VOCAL clip gain -3 dB, Utility -2 dB, Track Volume -6 dB, Main peak 여유 있음"처럼 소스, 장치, 페이더, Main 미터를 한 줄로 남기면 충분합니다. 내보내기 전에는 가장 큰 코러스를 다시 재생하고, Main Output, 그룹 미터, 리턴 레벨, 레퍼런스 음량감을 확인합니다.</p>
+<figure><img alt="Ableton Live 12 Control Bar, track meters, routing controls, mixer overview가 함께 보이는 화면" decoding="async" height="1231" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEjxyk0yZggTRz70bXnn0eEZme7W5vJFdrIOLDvRVpk85SkPkHHXnN-joBJZOzPwXCEm8T_ZGPuArRnNREVHFVz7QAFYyV9yILUGYTk0wEyzgiM3B4TciHvgXL-1Z5KwA73BcbUV0BN2w3a9NdoxtOaVXkrBX5-oawbnyd9ZK17o1U874Ud_WBn6rWESJYw-=s16000-rw" title="Ableton Live 12 Control Bar, track meters, routing controls, mixer overview가 함께 보이는 화면" width="1800"/><figcaption>Control Bar와 track meters, routing controls, mixer overview가 함께 보입니다. 마지막에는 다음 EQ Eight 작업 전 level 문제가 남았는지 확인합니다.</figcaption></figure>
+<h2 id="dawbear-section-8">게인을 앞에서 줄일 때와 뒤에서 줄일 때 비교하기</h2>
+<ol><li>사본 Set에서 한 오디오 트랙을 고르고 현재 Clip Gain·Track Volume·Send·장치 설정을 기록합니다. Main과 개별 출력 경로를 확인합니다.</li><li>Compressor나 Drive 앞 Utility를 -6 dB로 내린 후보와 장치 뒤 Utility를 -6 dB로 내린 후보를 하나씩 비교합니다. 두 Utility를 동시에 켜지 않습니다. 숫자가 같아도 비선형 장치의 입력 조건이 달라집니다.</li><li>앞단을 줄였을 때 GR이나 왜곡량이 변하는지, 뒤를 줄였을 때는 이미 처리된 신호의 크기만 변하는지 기록합니다. 선형 장치만 있는 경우에는 두 결과의 차이가 작을 수도 있습니다.</li><li>원래 밸런스를 복원한 뒤 Main이 높아지는 원인을 Track·Group·Return에서 분리합니다. Pre Send는 소스 페이더와 독립일 수 있으므로 리턴 미터도 봅니다.</li><li>최종 출력과 전달 파일을 확인합니다. 이 비교의 -6 dB는 위치별 차이를 보기 위한 값이며 모든 트랙에 강제할 목표가 아닙니다.</li></ol>
+<h2 id="dawbear-section-9">Level 관리가 꼬일 때</h2>
+<ul>
+<li><strong>트랙 미터가 빨간데 소리는 괜찮아 보입니다.</strong> 내부 트랙은 여유가 있어도 Main 트랙, 물리 출력, 내보내기에서는 문제가 될 수 있으니 Main Output을 함께 봅니다.</li>
+<li><strong>페이더를 낮추면 밸런스가 무너집니다.</strong> 먼저 어느 위치가 과한지 나눕니다. 클립 게인을 낮추면 Compressor나 Drive에 들어가는 신호도 바뀌므로, 페이더를 내린 것과 같은 결과가 아닙니다. 상대 밸런스는 이미 맞고 Main의 최종 레벨만 높다면, 앞단이 깨끗한지 확인한 뒤 Main 출력 게인을 낮추는 방법도 가능합니다. Pre Send와 병렬 경로는 별도로 확인합니다.</li>
+<li><strong>EQ Eight를 켜면 항상 좋아집니다.</strong> Global Gain이 올라간 착시일 수 있으니 레벨 매칭 후 톤만 비교해 봅니다.</li>
+<li><strong>Compressor가 계속 세게 반응합니다.</strong> 스레숄드보다 먼저 입력 레벨과 앞 장치 출력이 너무 큰지 확인해 봅니다.</li>
+<li><strong>Return Track을 켜면 Main 미터가 붙습니다.</strong> Send 레벨, 리턴 출력, 피드백 가능성을 줄이고 그룹 라우팅을 확인합니다.</li>
+<li><strong>내보내기에서만 클리핑이 보입니다.</strong> Main 트랙 이펙트, 리미터 입력, Main Out, 내보내기 전 가장 큰 구간을 다시 확인합니다.</li>
+</ul>
+<h2 id="dawbear-section-10">Utility에서 EQ Eight까지 레벨 흐름 잇기</h2>
+<ul>
+<li><a href="/dawbear/2026/06/ableton-live-pan-utility.html">이전 강의: Pan과 Utility</a>: Utility Gain control과 스테레오 밸런스를 레벨 관리에 연결할 때 사용합니다.</li>
+<li><a href="/dawbear/2026/06/ableton-live-eq-eight.html">다음 강의: EQ Eight 사용법</a>: 게인 스테이징 후 EQ 전후 레벨 매칭을 이어갈 때 연결됩니다.</li>
+<li><a href="/dawbear/p/ableton-live.html">Ableton Live 커리큘럼 목차</a>: 게인 스테이징으로 클리핑 없이 믹스를 시작하는 기준을 볼 때 사용합니다.</li>
+</ul>
+<section class="dawbear-practice-update" id="dawbear-practice-send-pre-post">
+<h2 id="dawbear-applied-send-pre-post">페이더를 내려도 리턴이 남으면 Pre/Post를 확인합니다</h2>
+<p>트랙 페이더를 내렸는데 Main 미터가 충분히 내려가지 않으면 리턴 경로가 남아 있을 수 있습니다. 사본 Set에서 오디오 한 트랙과 효과 없는 Return A 하나로 비교합니다. Return의 자기 자신으로 가는 Send는 비활성 상태로 유지합니다.</p>
+<ol><li>소스의 Send A를 낮은 값으로 올리고 Return A의 Pre/Post를 Post로 둡니다. 소스 페이더를 내리면서 Return 미터도 함께 줄어드는지 봅니다.</li><li>소스 페이더를 원래 값으로 복원한 뒤 Return A만 Pre로 바꿉니다. 다시 소스 페이더를 내리면서 리턴 신호가 남는지 확인합니다.</li><li>곡에 필요한 설정으로 복원하고, 원본 믹스에서 해당 Return의 출력 레벨과 Send를 별도로 점검합니다.</li></ol>
+<p><a href="https://www.ableton.com/en/live-manual/12/mixing/#return-tracks-and-the-main-track">Live 12 Return의 Pre/Post 설명</a>처럼 Pre는 믹서 앞에서 신호를 받습니다. 그래서 최종 레벨 관리에 소스 페이더만으로 충분하지 않을 수 있습니다. 효과 없는 이 비교는 리버브 꼬리의 길이와 라우팅의 차이를 혼동하지 않기 위한 실습입니다.</p>
+</section>
+<h2 id="dawbear-section-11">레벨이 지나가는 경로를 확인한 문서</h2>
+<ul>
+<li><a href="https://www.ableton.com/en/live-manual/12/mixing/">Ableton Live Manual: Mixing</a> - 믹서, 피크/RMS 미터, Volume 컨트롤, 32-bit 부동소수점 헤드룸, Main 트랙 기준을 확인했습니다.</li>
+<li><a href="https://www.ableton.com/en/live-manual/12/routing-and-i-o/">Ableton Live Manual: Routing and I/O</a> - In/Out 구간, Audio/MIDI To, 트랙 소스와 대상 흐름을 확인했습니다.</li>
+<li><a href="https://www.ableton.com/en/live-manual/12/arrangement-view/">Ableton Live Manual: Arrangement View</a> - Track Controls, mixer, I/O controls를 Arrangement에서 확인하는 기준을 참고했습니다.</li>
+<li><a href="https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/#utility">Ableton Live Manual: Utility</a> - Gain control, Balance, Mono, Bass Mono, DC 필터 기준을 확인했습니다.</li>
+<li><a href="https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/">Ableton Live Manual: Audio Clips, Tempo, and Warping</a> - clip과 sample level을 source 단계로 확인하는 흐름을 참고했습니다.</li>
+</ul>
+<h2 id="dawbear-section-12">앞단에서 여유를 남겨 믹싱 기준 세우기</h2>
+<ul>
+<li>게인 스테이징은 클립 게인, 장치 출력, Track Volume, 라우팅, Main 미터를 순서대로 보며 헤드룸을 남기는 작업입니다.</li>
+<li>Track Volume은 밸런스용으로 남기고, 과한 소스나 장치 출력은 앞단에서 줄여야 EQ Eight와 Compressor 판단이 수월해집니다.</li>
+<li>Main Output과 export 전 0 dB headroom을 확인하면 클리핑 없이 믹싱 시작하기가 훨씬 안정됩니다.</li>
+</ul>
+<section aria-labelledby="dbx-live-sum-title" id="dbx-lab-duplicate-path"><h2 id="dbx-live-sum-title">각 트랙은 괜찮은데 Main만 커질 때: 중복 경로 찾기</h2><p>프로젝트에서 잡음이나 왜곡이 의심되면, 먼저 Main에 똑같은 신호가 두 길로 들어가는지 확인하세요. 빈 세트에서 중복 신호의 특징을 만든 다음 원래 믹스로 돌아가는 실습입니다.</p><ol><li>빈 Arrangement에 모노 킥 하나를 놓고 페이더와 팬을 그대로 둡니다. 피크가 −12 dBFS 부근이 되도록 Clip Gain을 정하고 Main 이펙트와 Send는 모두 끕니다. 정확히 한 번 재생하고 Main의 피크를 기록합니다.</li><li>트랙을 복제해 이름을 ‘중복 확인’으로 바꾸고 두 클립이 같은 샘플 위치에서 시작하는지 확인합니다. Warp·장치·페이더·팬이 같고 두 트랙 모두 Main으로 갈 때, 같은 모양의 신호는 그대로 더해져 Main 피크가 약 6 dB 높아집니다. 두 트랙 가운데 하나를 끄면 원래 값 근처로 돌아와야 합니다.</li><li>복제 트랙에 Utility를 추가해 좌우 극성을 모두 반전합니다. 두 파일이 정말 동일하고 샘플 위치가 정확하면 소리가 거의 사라집니다. 사라지지 않는다면 레벨·패닝·위치부터 비교하세요. 실제 믹스에선 이 반전 상태로 두지 않습니다.</li></ol><p><strong>내 프로젝트에 적용:</strong> Main만 유난히 높다면 최근 만든 복제 트랙이나 병렬 리턴을 하나씩 끄면서 피크와 소리를 기록하세요. 의도한 리턴까지 싹 끄지 말고, 원치 않게 같은 신호가 두 번 출력되는 경로를 찾아 정리합니다. 약 6 dB는 완전히 같은 신호에만 해당하며 서로 다른 트랙의 일반 공식이 아닙니다.</p><p><strong>기록:</strong> 한 트랙 Main 피크 ___ / 두 트랙 ___ / 극성 반전 뒤 ___ / 실제 세트에서 조정할 경로 ___.</p></section></div>
+<div class="pager"><a href="/dawbear/2026/06/ableton-live-pan-utility.html"><small>← 이전 강의</small>Ableton Live Pan과 Utility 사용법: 좌우 공간과 스테레오 폭 정리하기</a><a href="/dawbear/2026/06/ableton-live-eq-eight.html"><small>다음 강의 →</small>Ableton Live EQ Eight 사용법: 보컬과 악기 소리 정리하기</a></div>
+</article>
+<aside class="toc"><b>이 강의의 목차</b><nav><a href="#dawbear-section-1">Gain Staging Headroom 점검표</a><a href="#dawbear-section-2">level 흐름은 clip에서 Main Output까지 이어집니다</a><a href="#dawbear-section-3">Track Volume은 balance용으로 남깁니다</a><a href="#dawbear-section-4">Utility와 device output으로 착시를 줄입니다</a><a href="#dawbear-section-5">routing과 In/Out은 Main meter 전에 확인합니다</a><a href="#dawbear-section-6">Main track은 마지막 증상 표시기입니다</a><a href="#dawbear-section-7">다음 processing 전에 기준을 남깁니다</a><a href="#dawbear-section-8">게인을 앞에서 줄일 때와 뒤에서 줄일 때 비교하기</a><a href="#dawbear-section-9">Level 관리가 꼬일 때</a><a href="#dawbear-section-10">Utility에서 EQ Eight까지 레벨 흐름 잇기</a><a href="#dawbear-applied-send-pre-post">페이더를 내려도 리턴이 남으면 Pre/Post를 확인합니다</a><a href="#dawbear-section-11">레벨이 지나가는 경로를 확인한 문서</a><a href="#dawbear-section-12">앞단에서 여유를 남겨 믹싱 기준 세우기</a><a href="#dbx-live-sum-title">각 트랙은 괜찮은데 Main만 커질 때: 중복 경로 찾기</a></nav>
+<a href="#top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"></path></svg>맨 위로</a></aside></div>
+</main>
+<footer class="foot"><div class="wrap"><div><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/dawbear/p/blog-page.html">소개</a><a href="/dawbear/p/blog-page_31.html">문의</a><a href="/dawbear/p/blog-page_563.html">개인정보처리방침</a><a href="/dawbear/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
+<script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
+<script type="module" src="/dawbear/_astro/_...slug_.astro_astro_type_script_index_0_lang.DlVH31xc.js"></script>

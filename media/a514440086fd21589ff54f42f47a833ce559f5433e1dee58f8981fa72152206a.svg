@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">4:1 정적 계산과 Makeup의 경계</title>
+<desc id="desc">threshold보다 8 dB 높은 입력이 4 대 1에서 출력 2 dB 초과와 gain reduction 6 dB가 되고 makeup plus 6 dB 뒤 envelope는 복원되지 않음을 보이는 계산판</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">4:1 정적 계산과 Makeup의 경계</text>
+<text x="72.0" y="126.0" fill="#b8c7db" font-size="24" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">hard-knee settled-envelope 설명용 좌표</text>
+<line x1="72.0" y1="168.0" x2="1464.0" y2="168.0" stroke="#37506f" stroke-width="2"/>
+<rect x="75.0" y="225.0" width="327.8" height="300.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="4"/>
+<text x="238.9" y="345.0" fill="#b8c7db" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">INPUT</text>
+<text x="238.9" y="435.0" fill="#22d3ee" font-size="30" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">+8 dB OVER</text>
+<rect x="427.8" y="225.0" width="327.8" height="300.0" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="4"/>
+<text x="591.6" y="345.0" fill="#b8c7db" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">RATIO</text>
+<text x="591.6" y="435.0" fill="#fbbf24" font-size="30" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">4:1</text>
+<rect x="780.5" y="225.0" width="327.8" height="300.0" rx="22" fill="#111f35" stroke="#2dd4bf" stroke-width="4"/>
+<text x="944.4" y="345.0" fill="#b8c7db" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">OUTPUT</text>
+<text x="944.4" y="435.0" fill="#2dd4bf" font-size="30" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">+2 dB OVER</text>
+<rect x="1133.2" y="225.0" width="327.8" height="300.0" rx="22" fill="#111f35" stroke="#fb7185" stroke-width="4"/>
+<text x="1297.1" y="345.0" fill="#b8c7db" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">GAIN REDUCTION</text>
+<text x="1297.1" y="435.0" fill="#fb7185" font-size="30" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">6 dB</text>
+<rect x="75.0" y="624.0" width="1386.0" height="115.0" rx="22" fill="#172945" stroke="#4ade80" stroke-width="3"/>
+<text x="768.0" y="674.0" fill="#4ade80" font-size="25" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">MAKEUP +6 dB → LEVEL RETURNS · ENVELOPE DOES NOT</text>
+<line x1="72.0" y1="738.0" x2="1464.0" y2="738.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="766.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">INPUT +8 dB OVER · RATIO 4:1 · OUTPUT +2 dB OVER · GAIN REDUCTION 6 dB · MAKEUP +6 dB · LEVEL RETURNS · ENVELOPE DOES NOT</text>
+
+</svg>

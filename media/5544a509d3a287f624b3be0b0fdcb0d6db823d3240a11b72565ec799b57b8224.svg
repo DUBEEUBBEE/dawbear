@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img">
+<title>위상 캔슬이 의심될 때 모노 합산, 극성 반전, 파형 정렬, 상관도 미터를 확인하는 이미지</title>
+<desc>미터는 증거 하나일 뿐. 위상 캔슬이 의심될 때 모노 합산, 극성 반전, 파형 정렬, 상관도 미터를 확인하는 이미지</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06111f"/><stop offset="1" stop-color="#172554"/></linearGradient>
+<marker id="cyanArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#67e8f9"/></marker>
+<marker id="amberArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fbbf24"/></marker>
+<marker id="redArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fb7185"/></marker>
+<style>
+text{font-family:"Apple SD Gothic Neo","Noto Sans KR",sans-serif}.title{font-size:42px;font-weight:850;fill:#f8fafc}.label{font-size:23px;font-weight:800;fill:#f8fafc}.small{font-size:20px;font-weight:700;fill:#dbeafe}.micro{font-size:18px;font-weight:680;fill:#cbd5e1}.formula{font-size:30px;font-weight:850;fill:#a5f3fc}.mobile-title{font-size:36px;font-weight:850;fill:#f8fafc}.mobile-label{font-size:24px;font-weight:800;fill:#f8fafc}.mobile-small{font-size:21px;font-weight:700;fill:#dbeafe}.mobile-micro{font-size:18px;font-weight:680;fill:#cbd5e1}.mobile-formula{font-size:28px;font-weight:850;fill:#a5f3fc}
+</style></defs>
+<rect width="1536" height="864" fill="url(#bg)"/>
+<rect x="28" y="28" width="1480" height="808" rx="28" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="58" y="88" class="title" text-anchor="start"><tspan x="58" dy="0">미터는 증거 하나일 뿐</tspan></text>
+<rect x="60" y="160" width="340.5" height="260" rx="16" fill="#102a43" stroke="#60a5fa" stroke-width="2"/>
+<text x="230.25" y="297" class="label" text-anchor="middle"><tspan x="230.25" dy="0">청취: solo와 sum</tspan></text>
+<rect x="418.5" y="160" width="340.5" height="260" rx="16" fill="#32275c" stroke="#a78bfa" stroke-width="2"/>
+<text x="588.75" y="297" class="label" text-anchor="middle"><tspan x="588.75" dy="0">재생: stereo와 mono</tspan></text>
+<rect x="777" y="160" width="340.5" height="260" rx="16" fill="#143a33" stroke="#34d399" stroke-width="2"/>
+<text x="947.25" y="297" class="label" text-anchor="middle"><tspan x="947.25" dy="0">시험: polarity on/off</tspan></text>
+<rect x="1135.5" y="160" width="340.5" height="260" rx="16" fill="#3b2e12" stroke="#fbbf24" stroke-width="2"/>
+<text x="1305.75" y="297" class="label" text-anchor="middle"><tspan x="1305.75" dy="0">시험: ±1 sample</tspan></text>
+<rect x="60" y="470" width="1416" height="88" rx="16" fill="#3a1f24" stroke="#fb7185" stroke-width="2"/>
+<text x="768" y="521" class="label" text-anchor="middle"><tspan x="768" dy="0">상관계수 +1은 보편적 목표가 아님</tspan></text>
+<rect x="60" y="576" width="1416" height="88" rx="16" fill="#3a1f24" stroke="#fb7185" stroke-width="2"/>
+<text x="768" y="627" class="label" text-anchor="middle"><tspan x="768" dy="0">저역 최대가 보편적 목표가 아님</tspan></text>
+<rect x="60" y="682" width="1416" height="88" rx="16" fill="#143a33" stroke="#34d399" stroke-width="2"/>
+<text x="768" y="733" class="label" text-anchor="middle"><tspan x="768" dy="0">원인과 의도를 확인한 뒤 승인</tspan></text>
+</svg>

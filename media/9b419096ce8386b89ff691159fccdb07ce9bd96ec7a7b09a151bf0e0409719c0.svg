@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img">
+<title>3:1 규칙에서 소스와 두 마이크 사이의 1배, 3배 거리 관계를 보여 주는 이미지</title>
+<desc>두 소스·두 마이크에서 읽는 3:1 규칙. 3:1 규칙에서 소스와 두 마이크 사이의 1배, 3배 거리 관계를 보여 주는 이미지</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06111f"/><stop offset="1" stop-color="#172554"/></linearGradient>
+<marker id="cyanArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#67e8f9"/></marker>
+<marker id="amberArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fbbf24"/></marker>
+<marker id="redArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fb7185"/></marker>
+<style>
+text{font-family:"Apple SD Gothic Neo","Noto Sans KR",sans-serif}.title{font-size:42px;font-weight:850;fill:#f8fafc}.label{font-size:23px;font-weight:800;fill:#f8fafc}.small{font-size:20px;font-weight:700;fill:#dbeafe}.micro{font-size:18px;font-weight:680;fill:#cbd5e1}.formula{font-size:30px;font-weight:850;fill:#a5f3fc}.mobile-title{font-size:36px;font-weight:850;fill:#f8fafc}.mobile-label{font-size:24px;font-weight:800;fill:#f8fafc}.mobile-small{font-size:21px;font-weight:700;fill:#dbeafe}.mobile-micro{font-size:18px;font-weight:680;fill:#cbd5e1}.mobile-formula{font-size:28px;font-weight:850;fill:#a5f3fc}
+</style></defs>
+<rect width="1536" height="864" fill="url(#bg)"/>
+<rect x="28" y="28" width="1480" height="808" rx="28" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="58" y="88" class="title" text-anchor="start"><tspan x="58" dy="0">두 소스·두 마이크에서 읽는 3:1 규칙</tspan></text>
+<rect x="60" y="140" width="1416" height="500" rx="16" fill="#071d30" stroke="#38bdf8" stroke-width="2"/>
+<rect x="90" y="172" width="250" height="96" rx="16" fill="#32275c" stroke="#a78bfa" stroke-width="2"/>
+<text x="215" y="227" class="label" text-anchor="middle"><tspan x="215" dy="0">소스 A</tspan></text>
+<rect x="520" y="172" width="280" height="96" rx="16" fill="#143a33" stroke="#34d399" stroke-width="2"/>
+<text x="660" y="227" class="label" text-anchor="middle"><tspan x="660" dy="0">지정 마이크 A</tspan></text>
+<line x1="340" y1="220" x2="520" y2="220" stroke="#67e8f9" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<rect x="352" y="132" width="160" height="50" rx="16" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="432" y="164" class="label" text-anchor="middle"><tspan x="432" dy="0">A 직접 경로 dA</tspan></text>
+<rect x="1110" y="172" width="300" height="96" rx="16" fill="#3b2e12" stroke="#fbbf24" stroke-width="2"/>
+<text x="1260" y="227" class="label" text-anchor="middle"><tspan x="1260" dy="0">A→마이크 B 블리드 경로 ≥ 3dA</tspan></text>
+<polyline points="340,250 900,250 900,220 1110,220" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" marker-end="url(#amberArrow)"/>
+<rect x="825" y="268" width="200" height="50" rx="16" fill="#172033" stroke="#64748b" stroke-width="2"/>
+<text x="925" y="300" class="label" text-anchor="middle"><tspan x="925" dy="0">bA/dA ≥ 3</tspan></text>
+<rect x="90" y="382" width="250" height="96" rx="16" fill="#32275c" stroke="#a78bfa" stroke-width="2"/>
+<text x="215" y="437" class="label" text-anchor="middle"><tspan x="215" dy="0">소스 B</tspan></text>
+<rect x="520" y="382" width="280" height="96" rx="16" fill="#143a33" stroke="#34d399" stroke-width="2"/>
+<text x="660" y="437" class="label" text-anchor="middle"><tspan x="660" dy="0">지정 마이크 B</tspan></text>
+<line x1="340" y1="430" x2="520" y2="430" stroke="#67e8f9" stroke-width="4" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<rect x="352" y="342" width="160" height="50" rx="16" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="432" y="374" class="label" text-anchor="middle"><tspan x="432" dy="0">B 직접 경로 dB</tspan></text>
+<rect x="1110" y="382" width="300" height="96" rx="16" fill="#3b2e12" stroke="#fbbf24" stroke-width="2"/>
+<text x="1260" y="437" class="label" text-anchor="middle"><tspan x="1260" dy="0">B→마이크 A 블리드 경로 ≥ 3dB</tspan></text>
+<polyline points="340,460 900,460 900,430 1110,430" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" marker-end="url(#amberArrow)"/>
+<rect x="825" y="478" width="200" height="50" rx="16" fill="#172033" stroke="#64748b" stroke-width="2"/>
+<text x="925" y="510" class="label" text-anchor="middle"><tspan x="925" dy="0">bB/dB ≥ 3</tspan></text>
+<rect x="90" y="680" width="650" height="100" rx="16" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="415" y="737" class="label" text-anchor="middle"><tspan x="415" dy="0">목표: 다른 소스의 블리드 레벨 낮추기</tspan></text>
+<rect x="796" y="680" width="650" height="100" rx="16" fill="#3a1f24" stroke="#fb7185" stroke-width="2"/>
+<text x="1121" y="737" class="label" text-anchor="middle"><tspan x="1121" dy="0">같은 소스의 위상 정렬 보장 아님</tspan></text>
+</svg>

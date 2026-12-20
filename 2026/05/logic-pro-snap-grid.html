@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Logic Pro Snap과 Grid 설정: 박자에 맞게 편집하는 법 | DAWBEAR</title><meta name="description" content="첫 박보다 조금 늦은 기타 리전을 한 마디 뒤로 옮길 때 그 미세한 차이를 남길 수도, 눈금에 붙일 수도 있습니다. Snap 방식에 따라 결과가 갈립니다."><link rel="icon" href="/dawbear/bear.svg">
+
+<link rel="canonical" href="https://dubeeubbee.github.io/dawbear/2026/05/logic-pro-snap-grid.html">
+<meta property="og:title" content="Logic Pro Snap과 Grid 설정: 박자에 맞게 편집하는 법 | DAWBEAR"><meta property="og:description" content="첫 박보다 조금 늦은 기타 리전을 한 마디 뒤로 옮길 때 그 미세한 차이를 남길 수도, 눈금에 붙일 수도 있습니다. Snap 방식에 따라 결과가 갈립니다."><meta property="og:type" content="article"><meta property="og:url" content="https://dubeeubbee.github.io/dawbear/2026/05/logic-pro-snap-grid.html"><meta property="og:site_name" content="DAWBEAR">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Logic Pro Snap과 Grid 설정: 박자에 맞게 편집하는 법","url":"https://dubeeubbee.github.io/dawbear/2026/05/logic-pro-snap-grid.html","description":"첫 박보다 조금 늦은 기타 리전을 한 마디 뒤로 옮길 때 그 미세한 차이를 남길 수도, 눈금에 붙일 수도 있습니다. Snap 방식에 따라 결과가 갈립니다.","inLanguage":"ko-KR","headline":"Logic Pro Snap과 Grid 설정: 박자에 맞게 편집하는 법","author":{"@type":"Person","name":"xaeu","url":"https://dubeeubbee.github.io/dawbear/p/blog-page.html#author-xaeu"},"datePublished":"2026-05-07T05:38:37-07:00","dateModified":"2026-12-13T03:38:01-08:00","mainEntityOfPage":"https://dubeeubbee.github.io/dawbear/2026/05/logic-pro-snap-grid.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dubeeubbee.github.io/dawbear/"},{"@type":"ListItem","position":2,"name":"Logic Pro","item":"https://dubeeubbee.github.io/dawbear/p/logic-pro.html"},{"@type":"ListItem","position":3,"name":"Logic Pro Snap과 Grid 설정: 박자에 맞게 편집하는 법","item":"https://dubeeubbee.github.io/dawbear/2026/05/logic-pro-snap-grid.html"}]}]}</script>
+<link rel="stylesheet" href="/dawbear/_astro/Shell.ChC6Tknf.css">
+<link rel="stylesheet" href="/dawbear/_astro/_..DKMLfDm2.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<header class="mast"><div class="wrap topbar"><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
+<nav aria-label="주 메뉴"><a href="/dawbear/">홈</a><a href="/dawbear/p/curriculum.html">전체 강의</a><a href="/dawbear/#lab">실습실</a><a href="/dawbear/p/blog-page.html">소개</a></nav>
+<div class="actions"><form action="/dawbear/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/dawbear/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
+</div></header>
+<main id="main" class="wrap">
+<div class="reader">
+<article>
+<div class="head">
+<nav aria-label="현재 위치"><a href="/dawbear/">홈</a><span>›</span><a href="/dawbear/p/logic-pro.html">Logic Pro</a><span>›</span><b>46강</b></nav>
+<h1>Logic Pro Snap과 Grid 설정: 박자에 맞게 편집하는 법</h1>
+<div class="by"><a href="/dawbear/p/blog-page.html#author-xaeu"><img src="/dawbear/bear.svg" alt="" width="26" height="25"> xaeu</a><span><time datetime="2026-05-07T05:38:37-07:00">2026. 5. 7.</time> 발행</span><span><time datetime="2026-12-13T03:38:01-08:00">2026. 12. 13.</time> 수정</span><button id="save" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg><span>저장</span></button></div>
+
+
+</div>
+<details class="smalltoc"><summary>이 페이지의 목차</summary><a href="#dawbear-section-1">Snap Grid 편집 기준표</a><a href="#dawbear-section-2">먼저 ruler와 리전 시작점을 봅니다</a><a href="#dawbear-section-3">Smart, Bar, Beat, Division을 목적별로 고릅니다</a><a href="#dawbear-section-4">Smart를 쓴 뒤에는 실제 시작 위치를 확인합니다</a><a href="#dawbear-section-5">Bar는 section, Beat는 groove, Division은 세부 편집입니다</a><a href="#dawbear-section-6">작은 grid는 zoom과 함께 씁니다</a><a href="#dawbear-section-7">Relative Value와 Absolute Value를 구분합니다</a><a href="#dawbear-section-8">Option-드래그 복사는 Snap 기준을 테스트하기 좋습니다</a><a href="#dawbear-section-9">Piano Roll Editor에서는 Snap과 Quantize를 나눕니다</a><a href="#dawbear-section-10">Drag mode도 함께 확인합니다</a><a href="#db-basics-snap-position-test">한 마디 리전으로 복사 위치를 확인하기</a><a href="#dawbear-section-11">10분 Snap/Grid 점검 루틴</a><a href="#dawbear-section-12">Snap과 Grid가 어긋날 때 볼 설정</a><a href="#dawbear-section-13">Marquee·리전 편집·Quantize에서 격자를 활용하기</a><a href="#dawbear-section-14">박자 편집에서 먼저 맞출 기준</a><a href="#dawbear-section-15">Grid 편집이 박자에 정확히 붙었는지</a><a href="#db-head-17">첫 박 전에 들어오는 음의 위치를 유지하며 옮기기</a></details>
+<div class="copy"><p>첫 박보다 조금 늦은 기타 리전을 한 마디 뒤로 옮길 때 그 미세한 차이를 남길 수도, 눈금에 붙일 수도 있습니다. Snap 방식에 따라 결과가 갈립니다.</p>
+<p>Tracks Area의 Ruler는 마디와 박을 읽는 눈금이고, <strong>Snap</strong>은 편집할 위치가 붙는 단위입니다. <strong>Smart</strong>는 확대율과 현재 분할값에 따라 단위가 달라집니다. 같은 리전을 옮겨도 시작점이 격자에서 얼마나 벗어나 있었는지, Absolute와 Relative 중 무엇을 골랐는지에 따라 결과가 달라질 수 있습니다.</p>
+<p>원래 시작점을 확대해 눈금과의 거리를 기억합니다. 상대 위치와 절대 위치로 각각 옮겨 어느 쪽이 연주자의 늦은 박을 보존하는지 봅니다.</p>
+
+<h2 id="dawbear-section-1">Snap Grid 편집 기준표</h2>
+<p>아래 표는 Snap 값을 외우기 위한 표가 아니라, 편집 상황마다 어떤 기준을 먼저 확인할지 정리한 작업표입니다. 같은 1/16 분할 단위라도 Region을 복사할 때, MIDI 노트를 고칠 때, Audio Region을 겹치게 할 때의 판단은 서로 다릅니다.</p>
+<div class="dawbear-table-wrap" style="overflow-x:auto;">
+<table class="dawbear-readable-table">
+<thead>
+<tr><th>편집 상황</th><th>Logic Pro에서 보는 위치</th><th>좋은 상태</th><th>실패 신호</th><th>바로 할 조치</th></tr>
+</thead>
+<tbody>
+<tr><td>곡 구간을 마디 단위로 옮김</td><td>Tracks area ruler, Snap Bar, 격자선</td><td>리전 시작점이 정확한 bar line에 붙습니다.</td><td>마디 앞뒤로 살짝 밀려 loop 시작이 흐려집니다.</td><td>Snap을 Bar로 두고 Absolute Value를 확인합니다.</td></tr>
+<tr><td>drum fill이나 bass note를 beat에 맞춤</td><td>Snap Beat, division, playhead 위치</td><td>groove는 유지되고 beat 기준이 분명합니다.</td><td>Smart Snap이 zoom에 따라 다르게 붙습니다.</td><td>Beat 또는 Division으로 고정하고 zoom을 맞춥니다.</td></tr>
+<tr><td>느슨한 연주를 한 칸만 이동</td><td>Snap Regions to Relative Value</td><td>원래 타이밍 offset을 유지한 채 한 beat 이동합니다.</td><td>Absolute Value가 켜져 연주 느낌이 grid에 딱 붙어 버립니다.</td><td>Relative Value를 켜고 이동 전후 groove를 비교합니다.</td></tr>
+<tr><td>MIDI region 타이밍을 정리</td><td>Region inspector, Quantize, Piano Roll Editor</td><td>note 재생 타이밍만 정리되고 원래 위치는 보존됩니다.</td><td>Snap으로 움직였는데 연주 타이밍은 그대로 어긋납니다.</td><td>Snap과 Quantize의 역할을 나눠 적용합니다.</td></tr>
+<tr><td>audio region을 겹쳐 붙임</td><td>Drag pop-up menu, Overlap, No Overlap, X-Fade</td><td>겹침, 자름, crossfade 결과를 의도대로 고릅니다.</td><td>붙였더니 앞 region이 잘리거나 overlap 소리가 사라집니다.</td><td>Drag mode를 Overlap/No Overlap/X-Fade 중 다시 고릅니다.</td></tr>
+</tbody>
+</table>
+</div>
+<figure><img alt="Logic Pro Tracks Area에서 짧은 MIDI Region과 Snap Smart 표시를 확인하는 상태" decoding="async" height="1100" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEjD25IUklKdSc6yjPtC1LE9luHbEjMNduTjcERwG2k4pUFFS3xsAs2BZbb-8SpRWclR-3-jdN3nseV8XxglIrS9KjpL8eVihIRojQlsgkFdH7tHBJACR3QRROyJMiNTEbcm57RJscM6QNZoLu1sl6DHqGy5EPaOtLHsmium5DF-K3TKSKaVBSgBCWApbXWW=s16000-rw" width="3200"/><figcaption>Snap 설정은 Tracks area의 ruler, playhead, 리전 시작점을 함께 봐야 의미가 있습니다.</figcaption></figure>
+<h2 id="dawbear-section-2">먼저 ruler와 리전 시작점을 봅니다</h2>
+<p>Snap과 Grid를 이해하려면 눈금부터 봐야 합니다. Apple 문서에 따르면 Ruler는 Tracks area 위쪽을 가로지르며, 음악 그리드 프로젝트에서는 마디와 박을 보여 줍니다. 프로젝트가 시간 기준이면 분과 초가 표시될 수 있고, 보조 Ruler를 켜 다른 시간 형식을 함께 볼 수도 있습니다.</p>
+<p>편집할 때는 리전 시작점이 어디에 있는지, playhead가 어느 bar/beat에 있는지, 격자선이 얼마나 촘촘히 보이는지 먼저 확인합니다. Snap 값만 바꿔도 zoom이 너무 멀거나 가까우면 체감이 다르게 느껴집니다. Smart Snap은 현재 ruler division과 확대율에 따라 nearest bar, beat, sub-beat로 붙기 때문입니다.</p>
+<p>초보 단계에서는 “내가 어떤 단위로 움직이려는가”를 먼저 말로 정합니다. chorus 전체를 옮기면 bar, kick 하나를 맞추면 beat, hi-hat나 MIDI note 세부 위치를 만지면 division이 출발점입니다. 목적이 없으면 Smart Snap이 편해 보여도 결과를 설명하기 어렵습니다.</p>
+<figure><img alt="Logic Pro Snap 메뉴에서 Smart Bar Beat Division 항목을 확인하는 상태" decoding="async" height="1240" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEip4fSk-v_GobeBrvKAXrLugWsU4eMHheL6LR53YYMwKUkhhOPjX6FX0Rnc9ct5PUaWbCsoT3fSrS-ev9SNg3DRwpCXERL5Z_6gE_aZzBt_ZusNO4R7Cge1rCBrDQ3NQKqc9RTIpnj86-HNCrHM06ejMiKxeL9SescFAYjQ5ZIrpXk5sW4EvDvsLQpCbEO_=s16000-rw" width="1800"/><figcaption>Snap menu의 Smart, Bar, Beat, Division은 같은 편집이라도 결과 위치를 다르게 만듭니다.</figcaption></figure>
+<h2 id="dawbear-section-3">Smart, Bar, Beat, Division을 목적별로 고릅니다</h2>
+<p>Apple 문서 기준으로 Smart는 현재 Ruler 분할값과 확대율에 따라 가까운 bar, beat, sub-beat 등에 붙습니다. 빠른 초안 편집에는 편하지만, 정확히 한 마디 시작점에 붙여야 하는 상황에서는 Bar처럼 단위를 고정하는 편이 안전합니다.</p>
+<p>Bar는 편곡 구간을 옮기거나 loop 시작점을 맞출 때 좋습니다. Beat는 kick, snare, bass note처럼 박자 단위로 움직이는 요소에 적합합니다. Division은 1/8, 1/16처럼 더 작은 grid를 다룰 때 필요하고, MIDI pattern이나 짧은 fill에서 유용합니다.</p>
+<p>중요한 점은 Snap이 실력을 자동으로 보정하는 장치가 아니라 위치를 정하는 기준이라는 것입니다. 느슨한 보컬 애드리브나 뒤로 살짝 밀린 드럼 느낌을 무조건 그리드에 붙이면 연주가 딱딱해질 수 있습니다. 반대로 EDM 드롭, 루프, 오토메이션 빌드업처럼 정확한 반복이 중요한 부분에는 Snap을 더 엄격하게 적용해야 합니다.</p>
+<figure><img alt="Logic Pro Tracks Area에서 Smart Snap 상태로 MIDI Region을 Grid 근처에 드래그한 상태" decoding="async" height="780" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEgPimVXlGedy6JATCKEfyMHlsiQ4f5qMpZp89QELLN65Ch3tw1h7_LyaAE2jKLauCRsg1XaJzfoPje0VWUnPn2zT6ChJDHly1OLEV6iliAIGL3-jlbNLvQBbj-PCYE3Lx9GJU-uX_ylbf_py1Ytq9NrCjk6P5yHUiqyGXPqinGkJQdfn6Im3RLRY_jSQcFw=s16000-rw" width="2660"/><figcaption>Smart Snap은 빠르지만 zoom과 ruler division에 영향을 받습니다. 정확한 반복 편집에서는 기준을 고정합니다.</figcaption></figure>
+<h2 id="dawbear-section-4">Smart를 쓴 뒤에는 실제 시작 위치를 확인합니다</h2>
+<p>Smart는 화면에 맞는 단위를 자동으로 골라 줍니다. 정확한 작업에도 사용할 수 있지만, 확대율이 바뀌면 붙는 단위도 바뀔 수 있습니다. 화면에서 박자선에 붙어 보이는지만 보지 말고 이동 후 시작 위치를 읽습니다.</p>
+<p>후렴 전체를 네 마디 뒤로 옮기는 작업은 Bar, 한 박씩 옮기는 작업은 Beat처럼 단위를 고정하면 의도를 확인하기 쉽습니다. 원본이 박자선보다 조금 늦게 시작했다면 Absolute와 Relative의 차이도 함께 확인합니다.</p>
+<p>Smart를 쓸 때도 이동 후 Ruler와 리전 시작점을 확인합니다. 마우스를 조금 움직였는데 너무 큰 단위로 이동한다면 먼저 확대율과 Snap을 확인하고, 필요할 때만 아래의 Control 보조 조작을 사용합니다.</p>
+<figure><img alt="Logic Pro Tracks Area에서 Snap 값을 Bar로 바꾸고 MIDI Region 시작점을 마디선에 맞춘 상태" decoding="async" height="892" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEj7u5XSIqEzpWh_3wB4yBV6JOVQpfPTbv9NQV_pXjnDajctOs5EEM6RLZPb8nms9zyUjTL0d93525q0LRnKU5HYW3WsQFwIw5NWcDN_Xp0-OqCU1Y7pAs7wXyiLrkxu3nsXV6ApyyWkfRhIXs4RK7UftT_NdymaMbwyBKPTLLWD89-aRRcFI17Va2n-ICsX=s16000-rw" width="3600"/><figcaption>Bar 기준은 section 이동과 loop 복사에 강합니다. 마디 시작이 맞아야 전체 구조가 흔들리지 않습니다.</figcaption></figure>
+<h2 id="dawbear-section-5">Bar는 section, Beat는 groove, Division은 세부 편집입니다</h2>
+<p>Bar 기준은 verse, chorus, bridge처럼 곡 구간을 옮길 때 가장 안전합니다. region 여러 개를 함께 선택해 8 bar 뒤로 옮기거나, loop를 다음 section에 복사할 때 bar line에 맞으면 구조가 안정됩니다. 이때 Snap Regions to Absolute Value가 켜져 있으면 리전 시작점이 정확한 격자선에 붙습니다.</p>
+<p>Beat 기준은 그루브를 다룰 때 쓰기 좋습니다. 드럼 히트, 베이스 노트, 보컬 촙처럼 마디보다 작은 단위로 움직이는 요소는 박에 맞춰야 음악적인 위치를 읽기 쉽습니다. 다만 원래 연주가 살짝 앞서거나 뒤로 밀린 느낌이라면 Absolute Value가 너무 딱딱할 수 있습니다.</p>
+<p>Division은 더 작은 세부 편집에 필요합니다. hi-hat, arpeggio, short FX, MIDI ornament는 1/16이나 1/32 느낌으로 조정해야 할 때가 많습니다. 이때 grid가 너무 촘촘하면 실수도 빨라지므로, 필요한 순간에만 division을 사용하고 다시 Beat나 Bar로 돌아오는 습관이 좋습니다.</p>
+<figure><img alt="Logic Pro Step Sequencer에서 16분음표 Grid 단위가 보이는 상태" decoding="async" height="1018" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEjwfS-lWfRxxS0znEjLjSwWb0DBcDfAUsaERbatzb6Pk_4Pd9P8K8VAkp9Zl4AO9eJgalkBEJC4maonbAbg3AQ8icghK29EoKGXuZpA5ztCgaUdpwC0dh4mIKuzZqDH2E8DRqokMm_k82XO3qCqKR6dEbanie93DtW_8xGk-LkK4J-pUJoULI4I4D3mObUf=s16000-rw" width="3600"/><figcaption>작은 Grid는 세밀하지만 실수도 빨라집니다. division은 필요한 구간에서만 켜는 편이 안전합니다.</figcaption></figure>
+<h2 id="dawbear-section-6">작은 grid는 zoom과 함께 씁니다</h2>
+<p>Division처럼 작은 grid를 쓸 때는 zoom 상태가 중요합니다. 너무 멀리 보면 1/16 경계가 눈으로 읽히지 않고, 너무 가까이 보면 전체 bar 흐름을 잃기 쉽습니다. 먼저 한두 bar가 보이게 확대하고, 편집 뒤에는 전체 section으로 zoom out해 groove를 확인합니다.</p>
+<p>Apple 문서에 따르면 Tracks area를 너무 멀리 축소해 현재 Snap 값이 지나치게 큰 이동을 만들 수 있는 경우 Snap pop-up menu가 일시적으로 흐리게 표시되고 Smart Snap이 사용될 수 있습니다. 반대로 크게 확대한 상태에서 작은 Snap 값을 사용하면 짧은 마우스 움직임도 큰 그리드 단위의 이동처럼 느껴질 수 있습니다.</p>
+<p><strong>Control을 누른 채 드래그</strong>하면 LCD의 Division과 확대율을 기준으로 편집 격자가 바뀝니다. <strong>Control-Shift</strong>는 넓게 축소한 화면에서는 ticks, 크게 확대한 화면에서는 samples 단위로 바뀝니다. 단순히 모든 Snap을 끄는 키로 외우지 말고 도움말 태그의 위치 숫자로 결과를 확인합니다.</p>
+<figure><img alt="Logic Pro Snap 메뉴에서 Snap Regions to Relative Value 체크 상태를 확인하는 화면" decoding="async" height="900" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEhv-e6AVkwHl1r9gyJKYDPg0V32emtXEzhi_zUxwwiDdVuZlCpJH9ZrwxFfNUg6Z22_aCTv7Sc9z-d9iI1scmTLdYv9eFJgaMW9qJky9Yacv8Fn2XGX5aU31occYDc53Bbmdd_3qyWiG52E1_690RnB8ebbr4pO6KomMqTC9yxsK-gOqLcVTjNIssyjdCur=s16000-rw" width="1800"/><figcaption>Relative Value는 원래 grid에서 살짝 벗어난 연주 느낌을 유지한 채 이동할 때 유용합니다.</figcaption></figure>
+<h2 id="dawbear-section-7">Relative Value와 Absolute Value를 구분합니다</h2>
+<p>Snap Regions to Relative Value는 이미 그리드에서 살짝 벗어난 Region을 이동할 때 원래 오프셋을 유지합니다. Apple 문서 예시처럼 2.1.1.16에 있는 Region을 한 박 앞으로 움직이면 2.2.1.16처럼 상대 위치가 유지됩니다. 이것은 사람이 연주한 느낌이 있는 MIDI Region이나 실시간 녹음 Audio Region을 한 칸 옮길 때 유용합니다.</p><p><strong>숫자로 비교:</strong> 위 시작점에서 Beat 단위로 한 박 뒤로 옮길 때 Relative는 <code>2.2.1.16</code>, Absolute는 <code>2.2.1.1</code>로 붙습니다. 마지막 숫자의 차이는 원래 격자에서 벗어난 미세한 시간 차이가 보존됐는지를 뜻합니다.</p>
+<p>Absolute Value는 리전 시작점을 격자선에 붙이는 느낌입니다. loop, chopped sample, electronic drum, section copy처럼 정확한 반복이 중요한 상황에서는 Absolute가 안전합니다. 반대로 drummer가 일부러 앞서 친 snare를 모두 absolute grid에 붙이면 groove가 사라질 수 있습니다.</p>
+<p>판단 기준은 간단합니다. “원래 연주 느낌을 유지한 채 위치만 옮길 것인가”라면 Relative, “정확한 격자선에 붙일 것인가”라면 Absolute입니다. 둘 중 하나가 항상 좋은 것이 아니라, 편집 목적이 먼저입니다.</p>
+<figure><img alt="Logic Pro Tracks Area에서 Option-drag로 복사한 MIDI Region 두 개를 Grid에 맞춘 상태" decoding="async" height="702" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEg1ULrf-BED9TBIX44CbqCkpFcEs1GRelXe0JkYNpj1WIr5lkv8RYfOmPttpJGSbcp92wI-sxpiD2qko4_BZa5B2dXu4nUYeXtpPcghLr7I593Qv-Vwgk2WupV9ZJr3xb-kE9km_wWE5iQM-alMkv03cI8tZAAO9F_Hyb2uz293UepVkYuiN9ChBSEzZxQk=s16000-rw" width="3600"/><figcaption>Option-드래그 복사는 Snap 기준을 바로 드러냅니다. Paste 결과가 맞는지 리전 시작점과 ruler를 봅니다.</figcaption></figure>
+<h2 id="dawbear-section-8">Option-드래그 복사는 Snap 기준을 테스트하기 좋습니다</h2>
+<p>Apple 문서 기준으로 region은 Option-드래그로 복사할 수 있습니다. 같은 MIDI region을 다음 bar에 복사하거나, drum fill을 다음 section으로 옮길 때 Option-드래그는 가장 빠른 방법 중 하나입니다. 이때 Snap 설정이 잘못되어 있으면 복사본이 미묘하게 밀립니다.</p>
+<p>복사 전에는 Snap 값을 정하고, 복사 후에는 리전 시작점과 length를 봅니다. 한 bar loop는 다음 bar line에서 시작해야 하고, pickup phrase는 의도한 beat 앞에 있어야 합니다. 복사본을 재생했을 때 첫 note가 늦게 들어오면 Snap보다 원본 region 내부 note offset 문제일 수 있습니다.</p>
+<p>Tracks Area에서 리전을 옮기는 Snap은 그 리전의 시작 위치를 정합니다. 리전 안에서 노트가 늦게 연주되는 문제까지 자동으로 고치는 것은 아닙니다. 그 차이는 다음 절의 MIDI Region Quantize로 따로 확인합니다.</p>
+<figure><img alt="Logic Pro Piano Roll Editor에서 노트와 1/16 Note Quantize Grid를 확인하는 상태" decoding="async" height="1300" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEjKmDR80Gum4ZRFMbhKZTOMesOF9U62BxDutKQhmF_WpDMEsztN6hONxAoCPN03HTVR0kYDQ0Zj3XulZqKJC4XBXN4Xrwy3Esca1UawM0tOZdPrwSCaG2tHmsFTYiv7vhw0oLWMn52QfHoQu4p30xIPpMdl-MBCQJ7IQqJgcuNqXfThgru_t2I6HL-jpt8G=s16000-rw" width="3000"/><figcaption>Piano Roll Editor와 Region inspector의 Quantize는 Snap과 역할이 다릅니다. 놓는 위치와 연주 타이밍을 나눠 봅니다.</figcaption></figure>
+<h2 id="dawbear-section-9">Piano Roll Editor에서는 Snap과 Quantize를 나눕니다</h2>
+<p>Piano Roll Editor에서 노트를 움직일 때도 그리드가 중요합니다. 그러나 Tracks area에서 MIDI Region을 옮기는 것과 노트 자체의 타이밍을 고치는 것은 다른 일입니다. Region 위치가 맞아도 노트가 안에서 늦게 시작하면 그루브는 여전히 밀립니다.</p>
+<p>MIDI 리전 안의 노트 타이밍은 <strong>Region Inspector의 Quantize</strong>로 비교할 수 있습니다. 이 재생 파라미터는 원래 MIDI 노트 위치를 보존합니다. Piano Roll에서 노트를 직접 이동한 편집과 구분합니다. 오디오는 Flex Time 설정과 분석이 필요한 별도 절차이므로 MIDI와 같은 조건으로 바로 적용된다고 생각하지 않습니다.</p>
+<p>리전은 정확한 마디에 놓고, 안의 노트는 원래 연주와 1/16 Quantize를 번갈아 비교해 봅니다. 퀀타이즈한 쪽이 더 자연스럽다는 보장은 없습니다. 박자가 의도대로 정리됐는지와 그루브가 유지됐는지를 각각 판단합니다.</p>
+<h2 id="dawbear-section-10">Drag mode도 함께 확인합니다</h2>
+<p>Snap과 Grid가 위치를 정한다면 Drag pop-up menu는 Region이 겹칠 때의 결과를 정합니다. Apple 문서에 따르면 Drag mode는 Tracks area와 시간 기반 편집기에서 이동, 크기 조절, 삭제 결과를 제어합니다. Overlap은 Region 경계를 유지하고, No Overlap은 앞 Region의 겹친 부분을 줄이며, X-Fade는 겹치는 Audio Region에 Crossfade를 만듭니다.</p>
+<p>Shuffle L과 Shuffle R은 이동, 크기 조절, 삭제 뒤 남은 Region이 빈 공간 없이 정렬되도록 하는 방식입니다. 팟캐스트 편집이나 긴 오디오 편곡에는 유용하지만, 음악 편곡에서 실수로 켜 두면 뒤의 모든 Region이 움직여 큰 혼란이 생길 수 있습니다.</p>
+<p>따라서 region이 갑자기 잘리거나 overlap sound가 사라지면 Snap만 보지 말고 Drag mode도 확인합니다. 박자는 맞는데 소리가 이상하면 위치 문제가 아니라 overlap 처리 문제일 수 있습니다.</p>
+<h2 id="db-basics-snap-position-test">한 마디 리전으로 복사 위치를 확인하기</h2><ol><li>연습용 MIDI 리전 하나를 1마디 첫 박에 놓고 길이를 한 마디로 맞춥니다. 노트가 있다면 첫 노트 위치도 확인합니다.</li><li>Snap을 <strong>Bar</strong>, <strong>Snap Regions to Absolute Value</strong>로 두고 Option-드래그해 복사본의 왼쪽 끝을 3마디 선에 놓습니다.</li><li>Ruler와 드래그 도움말 태그의 시작 위치를 확인합니다. 복사본은 <strong>3.1.1.1</strong>에서 시작해야 합니다. 어긋나면 Snap 설정과 확대율부터 다시 봅니다.</li><li>위치는 맞는데 첫 소리만 늦으면 리전 안의 첫 노트나 오디오 앞부분의 무음을 확인합니다. 리전 시작과 실제 소리 시작은 서로 다를 수 있습니다.</li></ol><h2 id="dawbear-section-11">10분 Snap/Grid 점검 루틴</h2>
+<ol>
+<li><strong>1분: 목적 정하기</strong> — 구간 이동, 그루브 보정, 미세 편집, MIDI 타이밍, 오디오 겹침 중 하나를 고릅니다.</li>
+<li><strong>1분: Ruler 확인 —</strong> Tracks area의 마디, 박, 재생 헤드, Region 시작점을 확인합니다.</li>
+<li><strong>2분: Snap 선택</strong> Smart Snap, Bar, Beat, Division 중 목적에 맞는 값을 고릅니다.</li>
+<li><strong>1분: Relative/Absolute 확인</strong> 연주 느낌을 유지할지 격자선에 붙일지 결정합니다.</li>
+<li><strong>2분: region 이동 또는 Option-드래그</strong> 복사본의 start, length, grid 위치를 확인합니다.</li>
+<li><strong>2분: 타이밍 문제 구분 —</strong> Piano Roll Editor나 Region inspector에서 Quantize로 다룰 내부 타이밍 문제인지 확인합니다.</li>
+<li><strong>1분: Drag mode 확인</strong> Overlap, No Overlap, X-Fade, Shuffle L, Shuffle R 상태를 점검합니다.</li>
+</ol>
+<h2 id="dawbear-section-12">Snap과 Grid가 어긋날 때 볼 설정</h2>
+<ul>
+<li><strong>Smart Snap이 이상하게 붙습니다.</strong> zoom 상태를 바꾸거나 Bar/Beat/Division으로 값을 고정합니다.</li>
+<li><strong>복사한 region이 조금씩 밀립니다.</strong> Snap Regions to Relative Value와 Absolute Value 상태를 확인합니다.</li>
+<li><strong>MIDI note가 region 안에서 늦습니다.</strong> Snap이 아니라 Region inspector의 Quantize와 Piano Roll Editor note 위치를 봅니다.</li>
+<li><strong>audio region이 겹칠 때 앞부분이 잘립니다.</strong> Drag pop-up menu의 No Overlap, Overlap, X-Fade를 비교합니다.</li>
+<li><strong>삭제 뒤 뒤쪽 region이 딸려옵니다.</strong> Shuffle L 또는 Shuffle R이 켜졌는지 확인합니다.</li>
+<li><strong>Marquee Tool 선택 영역이 그리드에 맞지 않습니다.</strong> 선택 영역을 만들기 전에 Tracks area의 Snap 값과 Ruler 분할 단위를 먼저 정합니다.</li>
+</ul>
+<h2 id="dawbear-section-13">Marquee·리전 편집·Quantize에서 격자를 활용하기</h2>
+<ul>
+<li><a href="/dawbear/p/logic-pro.html">Logic Pro 전체 강의 목차 보기</a>: Logic Pro 편집 흐름과 관련 글을 찾을 때 사용합니다.</li>
+<li><a href="/dawbear/2026/05/logic-pro-marquee-tool.html">Logic Pro Marquee Tool 사용법</a>: Snap value가 Marquee selection 경계에 어떻게 영향을 주는지 확인합니다.</li>
+<li><a href="/dawbear/2026/05/logic-pro_02060521877.html">Logic Pro 오디오 편집: 자르기, 붙이기, 이동하기</a>: region 이동, 복사, 삭제, split 작업과 연결합니다.</li>
+<li><a href="/dawbear/2026/05/logic-pro-quantize-midi.html">Logic Pro Quantize 사용법</a>: Snap과 Quantize를 구분해 MIDI 타이밍을 정리할 때 봅니다.</li>
+</ul>
+<h2 id="dawbear-section-14">박자 편집에서 먼저 맞출 기준</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/logicpro/snap-items-to-the-grid-lgcpf7c0f66a/mac">Apple Logic Pro User Guide - Snap items to the grid</a>: Smart, Bar, Beat, Relative/Absolute, Control override 기준.</li>
+<li><a href="https://support.apple.com/guide/logicpro/position-items-using-the-ruler-lgcpf7c0ec53/mac">Apple Logic Pro User Guide - Position items using the ruler</a>: ruler, musical grid, bars and beats, alignment guides 기준.</li>
+<li><a href="https://support.apple.com/guide/logicpro/quantize-parameter-values-lgcp47452db8/mac">Apple Logic Pro User Guide - Quantize parameter values</a>: Region inspector와 quantization grid division 기준.</li>
+<li><a href="https://support.apple.com/guide/logicpro/control-positioning-with-drag-modes-lgcpf7c0a2ec/mac">Apple Logic Pro User Guide - Use drag modes</a>: Drag pop-up menu, Overlap, No Overlap, X-Fade, Shuffle L, Shuffle R 기준.</li>
+<li><a href="https://support.apple.com/guide/logicpro/cut-copy-and-paste-regions-lgcpf7c0d424/mac">Apple Logic Pro User Guide - Cut, copy, and paste regions</a>: Option-드래그와 region Copy/Paste 기준.</li>
+<li><a href="https://support.apple.com/guide/logicpro/select-parts-of-regions-lgcpf7c0ae21/mac">Apple Logic Pro User Guide - Select parts of regions</a>: Marquee Tool 선택 영역이 Tracks area의 Snap 값을 따르는 기준.</li>
+</ul>
+<h2 id="dawbear-section-15">Grid 편집이 박자에 정확히 붙었는지</h2>
+<ul>
+<li>region을 옮기기 전에 ruler, bar, beat, 격자선, playhead, zoom 상태를 먼저 확인했습니다.</li>
+<li>Smart Snap, Bar, Beat, Division과 Relative/Absolute를 편집 목적에 맞게 고르고 Option-드래그 결과를 확인했습니다.</li>
+<li>Snap, Quantize, Drag pop-up menu를 분리해 위치 문제, 타이밍 문제, 겹침 문제를 따로 점검했습니다.</li>
+</ul>
+<section id="dbx-lab-snap-pickup-two-anchors"><h2 id="db-head-17">첫 박 전에 들어오는 음의 위치를 유지하며 옮기기</h2><p>리전을 그리드에 놓을 때 파일 시작점만 보면 다음 구간의 첫 박 전에 들어오는 픽업이 제 역할을 잃을 수 있습니다. 리전 시작과 음악 기준점을 따로 확인합니다.</p><ol><li>후렴 바로 앞 4박에 시작해 다음 마디 첫 박까지 이어지는 사본을 고릅니다. 리전의 시작 박과 첫 박에서 들려야 하는 음 위치를 모두 적습니다.</li><li>같은 길이의 앞 박을 확보한 다른 후렴에 복사합니다. 리전 시작이 첫 박이 아니라 직전 마디의 같은 박에 있는지 룰러에서 확인합니다.</li><li>메트로놈이나 킥과 함께 앞뒤를 듣습니다. 첫 박의 음이 늦어졌다면 리전 전체를 첫 박에 다시 맞추지 말고 내부 음의 위치와 리전 시작을 따로 살펴봅니다.</li></ol></section></div>
+<div class="pager"><a href="/dawbear/2026/05/logic-pro_01259848639.html"><small>← 이전 강의</small>Logic Pro 페이드 사용법: 페이드 인/아웃과 크로스페이드</a><a href="/dawbear/2026/05/logic-pro-marquee-tool.html"><small>다음 강의 →</small>Logic Pro Marquee Tool 사용법: 원하는 구간만 빠르게 자르기</a></div>
+</article>
+<aside class="toc"><b>이 강의의 목차</b><nav><a href="#dawbear-section-1">Snap Grid 편집 기준표</a><a href="#dawbear-section-2">먼저 ruler와 리전 시작점을 봅니다</a><a href="#dawbear-section-3">Smart, Bar, Beat, Division을 목적별로 고릅니다</a><a href="#dawbear-section-4">Smart를 쓴 뒤에는 실제 시작 위치를 확인합니다</a><a href="#dawbear-section-5">Bar는 section, Beat는 groove, Division은 세부 편집입니다</a><a href="#dawbear-section-6">작은 grid는 zoom과 함께 씁니다</a><a href="#dawbear-section-7">Relative Value와 Absolute Value를 구분합니다</a><a href="#dawbear-section-8">Option-드래그 복사는 Snap 기준을 테스트하기 좋습니다</a><a href="#dawbear-section-9">Piano Roll Editor에서는 Snap과 Quantize를 나눕니다</a><a href="#dawbear-section-10">Drag mode도 함께 확인합니다</a><a href="#db-basics-snap-position-test">한 마디 리전으로 복사 위치를 확인하기</a><a href="#dawbear-section-11">10분 Snap/Grid 점검 루틴</a><a href="#dawbear-section-12">Snap과 Grid가 어긋날 때 볼 설정</a><a href="#dawbear-section-13">Marquee·리전 편집·Quantize에서 격자를 활용하기</a><a href="#dawbear-section-14">박자 편집에서 먼저 맞출 기준</a><a href="#dawbear-section-15">Grid 편집이 박자에 정확히 붙었는지</a><a href="#db-head-17">첫 박 전에 들어오는 음의 위치를 유지하며 옮기기</a></nav>
+<a href="#top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"></path></svg>맨 위로</a></aside></div>
+</main>
+<footer class="foot"><div class="wrap"><div><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/dawbear/p/blog-page.html">소개</a><a href="/dawbear/p/blog-page_31.html">문의</a><a href="/dawbear/p/blog-page_563.html">개인정보처리방침</a><a href="/dawbear/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
+<script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
+<script type="module" src="/dawbear/_astro/_...slug_.astro_astro_type_script_index_0_lang.DlVH31xc.js"></script>

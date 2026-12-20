@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864">
+<rect width="1536" height="864" fill="#081426"/>
+<text x="72" y="96.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="58" font-weight="700">최종 바운스 번역 루프</text>
+<text x="72" y="140.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="400">실시간 project가 아니라 실제 rendered file이 전체 검사를 통과</text>
+<rect x="55" y="175" width="693" height="278" rx="24" fill="#10233b" stroke="#38d6d0" stroke-width="3"/>
+<circle cx="100" cy="219" r="25" fill="#38d6d0"/>
+<text x="96.0" y="227.625" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">1</text>
+<text x="139" y="222.0" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="27" font-weight="700">FULL-SONG PASS</text>
+<text x="83" y="282.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">중단·수정 없이 전체 청취</text>
+<text x="83" y="310.56" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">처음·구조·전환·끝</text>
+<text x="83" y="339.12" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">시간 + 오류 종류만 기록</text>
+<rect x="788" y="175" width="693" height="278" rx="24" fill="#10233b" stroke="#6fa8ff" stroke-width="3"/>
+<circle cx="833" cy="219" r="25" fill="#6fa8ff"/>
+<text x="827.0" y="227.625" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">2</text>
+<text x="872" y="222.0" fill="#6fa8ff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="27" font-weight="700">BOUNCE + REIMPORT</text>
+<text x="816" y="282.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">lossless stereo print</text>
+<text x="816" y="310.56" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">Main/master 중복 금지</text>
+<text x="816" y="339.12" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">range·audio tail·normalization 확인</text>
+<rect x="55" y="497" width="693" height="278" rx="24" fill="#10233b" stroke="#ffad42" stroke-width="3"/>
+<circle cx="100" cy="541" r="25" fill="#ffad42"/>
+<text x="94.0" y="549.625" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">3</text>
+<text x="139" y="544.0" fill="#ffad42" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="27" font-weight="700">TRANSLATION</text>
+<text x="83" y="604.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">mono = center/cancellation</text>
+<text x="83" y="632.56" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">headphones = edit/noise/tail</text>
+<text x="83" y="661.12" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">speakers + small playback = role</text>
+<rect x="788" y="497" width="693" height="278" rx="24" fill="#10233b" stroke="#73df9b" stroke-width="3"/>
+<circle cx="833" cy="541" r="25" fill="#73df9b"/>
+<text x="826.5" y="549.625" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">4</text>
+<text x="872" y="544.0" fill="#73df9b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="27" font-weight="700">ONE-FIX LOOP</text>
+<text x="816" y="604.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">가장 큰 오류 하나만 수정</text>
+<text x="816" y="632.56" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">해당 구간 → full song → re-bounce</text>
+<text x="816" y="661.12" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">버전·규격·로그 보존</text>
+<polyline points="748,314 788,314" fill="none" stroke="#b8c8dc" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="788,314 774.3596076470479,322.36299566289057 774.3596076470479,305.63700433710943" fill="#b8c8dc"/>
+<polyline points="1134,453 402,497" fill="none" stroke="#b8c8dc" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="402,497 415.1140286624054,487.8336347311702 416.11760473012356,504.52949113048106" fill="#b8c8dc"/>
+<polyline points="748,636 788,636" fill="none" stroke="#b8c8dc" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="788,636 774.3596076470479,644.3629956628905 774.3596076470479,627.6370043371095" fill="#b8c8dc"/>
+<text x="55" y="823.0" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">앞 단계의 결과를 확인한 뒤 다음 처리를 선택합니다.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">룸 마이크에 도착하는 직접음과 반사음</title>
+<desc id="desc">소스에서 룸 마이크로 오는 직접 경로와 벽과 천장의 초기 반사 경로, 약 343미터 매초 기준 도달 시간 차를 구분한 도식</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">룸 마이크에 도착하는 직접음과 반사음</text>
+<text x="72.0" y="120.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">direct path·initial reflection·tail·noise를 분리</text>
+<line x1="72.0" y1="165.0" x2="1464.0" y2="165.0" stroke="#37506f" stroke-width="2"/>
+<rect x="75.0" y="215.0" width="1386.0" height="535.0" rx="22" fill="#111f35" stroke="#37506f" stroke-width="2"/>
+<circle cx="295.0" cy="525.3" r="60.0" fill="#172945" stroke="#fb7185" stroke-width="4"/>
+<text x="295.0" y="533.3" fill="#fb7185" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SOURCE</text>
+<circle cx="1241.0" cy="509.2" r="44.0" fill="#172945" stroke="#22d3ee" stroke-width="4"/>
+<text x="1241.0" y="516.2" fill="#22d3ee" font-size="17" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">ROOM MIC</text>
+<line x1="357.0" y1="525.3" x2="1193.0" y2="509.2" stroke="#4ade80" stroke-width="5" marker-end="url(#arrow)"/>
+<text x="768.0" y="495.3" fill="#4ade80" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">DIRECT PATH</text>
+<line x1="110.0" y1="325.0" x2="1426.0" y2="325.0" stroke="#37506f" stroke-width="5"/>
+<line x1="295.0" y1="470.3" x2="798.7" y2="325.0" stroke="#fbbf24" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="798.7" y1="325.0" x2="1241.0" y2="461.2" stroke="#fbbf24" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="798.7" y="303.0" fill="#fbbf24" font-size="21" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">INITIAL REFLECTION PATH</text>
+<text x="768.0" y="678.0" fill="#f8fafc" font-size="24" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">Δt = PATH DIFFERENCE / c · c ≈ 343 m/s (START VALUE)</text>
+<line x1="72.0" y1="744.0" x2="1464.0" y2="744.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="772.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">DIRECT PATH · INITIAL REFLECTION · DIFFUSE TAIL · NOISE FLOOR · c ≈ 343 m/s · ARRIVAL DELAY</text>
+
+</svg>

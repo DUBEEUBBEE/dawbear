@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864">
+<rect width="1536" height="864" fill="#081426"/>
+<text x="72" y="96.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="58" font-weight="700">탁함은 저중역의 시간·리턴·합계</text>
+<text x="72" y="140.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="400">onset/tail을 표시하고 source decay, FX return, group/bus buildup을 계층별로 분리</text>
+<rect x="55" y="175" width="693" height="278" rx="24" fill="#10233b" stroke="#38d6d0" stroke-width="3"/>
+<circle cx="100" cy="219" r="25" fill="#38d6d0"/>
+<text x="96.0" y="227.625" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">1</text>
+<text x="139" y="222.0" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="27" font-weight="700">TIME MAP</text>
+<text x="83" y="282.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">onset / note-off / next phrase</text>
+<text x="83" y="310.56" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">언제 탁해지고 끝나는가?</text>
+<text x="83" y="339.12" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">낮은 level full mix</text>
+<rect x="788" y="175" width="693" height="278" rx="24" fill="#10233b" stroke="#6fa8ff" stroke-width="3"/>
+<circle cx="833" cy="219" r="25" fill="#6fa8ff"/>
+<text x="827.0" y="227.625" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">2</text>
+<text x="872" y="222.0" fill="#6fa8ff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="27" font-weight="700">SOURCE SUSTAIN + DECAY</text>
+<text x="816" y="282.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">note length·damping·release</text>
+<text x="816" y="310.56" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">low voicing 수 줄이기</text>
+<text x="816" y="339.12" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">solo 풍부함 ≠ mix 역할</text>
+<rect x="55" y="497" width="693" height="278" rx="24" fill="#10233b" stroke="#c597ff" stroke-width="3"/>
+<circle cx="100" cy="541" r="25" fill="#c597ff"/>
+<text x="94.0" y="549.625" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">3</text>
+<text x="139" y="544.0" fill="#c597ff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="27" font-weight="700">RETURN TAIL</text>
+<text x="83" y="604.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">reverb decay·delay feedback</text>
+<text x="83" y="632.56" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">dry와 return 따로 mute</text>
+<text x="83" y="661.12" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">filter는 긴 시간을 못 줄임</text>
+<rect x="788" y="497" width="693" height="278" rx="24" fill="#10233b" stroke="#73df9b" stroke-width="3"/>
+<circle cx="833" cy="541" r="25" fill="#73df9b"/>
+<text x="826.5" y="549.625" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">4</text>
+<text x="872" y="544.0" fill="#73df9b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="27" font-weight="700">GROUP + BUS BUILDUP</text>
+<text x="816" y="604.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">group mute·1–2 dB test</text>
+<text x="816" y="632.56" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">compression·saturation bypass</text>
+<text x="816" y="661.12" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="21" font-weight="400">남은 tonal sum만 EQ</text>
+<polyline points="748,314 788,314" fill="none" stroke="#b8c8dc" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="788,314 774.3596076470479,322.36299566289057 774.3596076470479,305.63700433710943" fill="#b8c8dc"/>
+<polyline points="1134,453 402,497" fill="none" stroke="#b8c8dc" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="402,497 415.1140286624054,487.8336347311702 416.11760473012356,504.52949113048106" fill="#b8c8dc"/>
+<polyline points="748,636 788,636" fill="none" stroke="#b8c8dc" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="788,636 774.3596076470479,644.3629956628905 774.3596076470479,627.6370043371095" fill="#b8c8dc"/>
+<text x="55" y="823.0" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">앞 원인의 근거를 확인한 뒤 다음 처리를 선택합니다.</text>
+</svg>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>음향 입문: 버퍼 사이즈와 레이턴시 | DAWBEAR</title><meta name="description" content="48kHz에서 128샘플을 모으는 시간은 약 2.67ms입니다. 그런데 건반이나 기타를 연주할 때 느끼는 지연은 이보다 길 수 있습니다."><link rel="icon" href="/dawbear/bear.svg">
+
+<link rel="canonical" href="https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-buffer-size-latency.html">
+<meta property="og:title" content="음향 입문: 버퍼 사이즈와 레이턴시 | DAWBEAR"><meta property="og:description" content="48kHz에서 128샘플을 모으는 시간은 약 2.67ms입니다. 그런데 건반이나 기타를 연주할 때 느끼는 지연은 이보다 길 수 있습니다."><meta property="og:type" content="article"><meta property="og:url" content="https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-buffer-size-latency.html"><meta property="og:site_name" content="DAWBEAR">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"음향 입문: 버퍼 사이즈와 레이턴시","url":"https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-buffer-size-latency.html","description":"48kHz에서 128샘플을 모으는 시간은 약 2.67ms입니다. 그런데 건반이나 기타를 연주할 때 느끼는 지연은 이보다 길 수 있습니다.","inLanguage":"ko-KR","headline":"음향 입문: 버퍼 사이즈와 레이턴시","author":{"@type":"Person","name":"xaeu","url":"https://dubeeubbee.github.io/dawbear/p/blog-page.html#author-xaeu"},"datePublished":"2026-06-17T06:17:46-07:00","dateModified":"2026-12-15T11:41:43-08:00","mainEntityOfPage":"https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-buffer-size-latency.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dubeeubbee.github.io/dawbear/"},{"@type":"ListItem","position":2,"name":"음향 입문","item":"https://dubeeubbee.github.io/dawbear/p/sound-basics.html"},{"@type":"ListItem","position":3,"name":"음향 입문: 버퍼 사이즈와 레이턴시","item":"https://dubeeubbee.github.io/dawbear/2026/06/sound-basics-buffer-size-latency.html"}]}]}</script>
+<link rel="stylesheet" href="/dawbear/_astro/Shell.ChC6Tknf.css">
+<link rel="stylesheet" href="/dawbear/_astro/_..DKMLfDm2.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<header class="mast"><div class="wrap topbar"><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
+<nav aria-label="주 메뉴"><a href="/dawbear/">홈</a><a href="/dawbear/p/curriculum.html">전체 강의</a><a href="/dawbear/#lab">실습실</a><a href="/dawbear/p/blog-page.html">소개</a></nav>
+<div class="actions"><form action="/dawbear/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/dawbear/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
+</div></header>
+<main id="main" class="wrap">
+<div class="reader">
+<article>
+<div class="head">
+<nav aria-label="현재 위치"><a href="/dawbear/">홈</a><span>›</span><a href="/dawbear/p/sound-basics.html">음향 입문</a><span>›</span><b>65강</b></nav>
+<h1>음향 입문: 버퍼 사이즈와 레이턴시</h1>
+<div class="by"><a href="/dawbear/p/blog-page.html#author-xaeu"><img src="/dawbear/bear.svg" alt="" width="26" height="25"> xaeu</a><span><time datetime="2026-06-17T06:17:46-07:00">2026. 6. 17.</time> 발행</span><span><time datetime="2026-12-15T11:41:43-08:00">2026. 12. 16.</time> 수정</span><button id="save" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg><span>저장</span></button></div>
+
+
+</div>
+<details class="smalltoc"><summary>이 페이지의 목차</summary><a href="#db-block-time-title">버퍼 크기를 바꾸면 몇 ms 차이 날까?</a><a href="#dbx-beginner-1">버퍼는 전체 지연의 한 구간이다</a><a href="#dbx-practice">건반을 누른 순간과 소리가 나는 순간</a><a href="#dbx-beginner-2">직접 듣기와 프로그램을 거쳐 듣기</a><a href="#dbx-beginner-3">녹음과 믹싱은 필요한 설정이 다르다</a><a href="#dbx-misconception">버퍼를 가장 작게 두면 언제나 좋을까</a><a href="#dawbear-applied-buffer-matrix">버퍼와 플러그인 지연을 2×2 조건으로 나누기</a><a href="#dbx-references">참고한 자료</a><a href="#db-head-15">건반은 늦게 들리는데 녹음된 박자도 밀렸을까?</a></details>
+<div class="copy"><p class="dbx-beginner-opening">48kHz에서 128샘플을 모으는 시간은 약 2.67ms입니다. 그런데 건반이나 기타를 연주할 때 느끼는 지연은 이보다 길 수 있습니다.</p>
+<p class="dbx-beginner-opening">하지만 버퍼 숫자 하나가 마이크 입력부터 헤드폰 출력까지의 전체 지연은 아니며, 너무 낮추면 딸깍거림이나 끊김이 생길 수 있습니다.</p>
+<p class="dbx-beginner-opening">가장 작은 숫자보다 지금 프로젝트에서 연주가 편하고 끊김 없이 유지되는 설정을 찾는 것이 중요합니다.</p>
+<section aria-labelledby="db-block-time-title" class="db-ear" id="db-block-time" lang="ko">
+<style>#db-block-time{color:#31241f;background:#fff9f3;border:1px solid #e6cbb7;box-sizing:border-box;max-width:100%;margin:1.6rem 0;padding:clamp(14px,3vw,24px);border-radius:16px;line-height:1.75;overflow-wrap:anywhere;word-break:keep-all;scroll-margin-top:94px;text-align:left}
+#db-block-time h2{color:#552a1d;font-size:1.23rem;line-height:1.48;margin:0 0 .65em;padding:0;border:0;background:none}
+#db-block-time p,#db-block-time li,#db-block-time summary,#db-block-time label{font-size:1rem;color:#31241f;line-height:1.72}#db-block-time p{margin:.65rem 0}
+#db-block-time ol{padding-inline-start:1.3rem;margin:.8rem 0}#db-block-time li+li{margin-top:.55rem}
+#db-block-time .db-line{display:flex;flex-wrap:wrap;gap:8px;margin:.7rem 0;align-items:center}
+#db-block-time button,#db-block-time select{box-sizing:border-box;max-width:100%;margin:0;padding:.55rem .8rem;border-radius:9px;color:#74301f;background:white;border:1px solid #ae8372;font:inherit;font-weight:600;min-height:44px;cursor:pointer}
+#db-block-time button:first-child,#db-block-time button[aria-pressed=true]{background:#803822;color:white;border-color:#803822}
+#db-block-time button[aria-pressed=false]{background:white;color:#74301f}
+#db-block-time :focus-visible{outline:3px solid #146c88;outline-offset:3px}
+#db-block-time audio{max-width:100%;width:100%;margin:.35rem 0}#db-block-time [hidden]{display:none!important}
+#db-block-time a{color:#76351f;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+#db-block-time [role=status],#db-block-time output{display:block;font-size:.96rem;line-height:1.6;color:#653724;font-variant-numeric:tabular-nums}
+#db-block-time details{margin:.3rem 0;border-top:1px solid #e1c9b8;padding:.3rem 0;background:transparent}
+#db-block-time summary{font-weight:700;cursor:pointer;padding:.55rem 0}#db-block-time label{display:flex;flex-direction:column;gap:5px;font-weight:600}</style><h2 id="db-block-time-title">버퍼 크기를 바꾸면 몇 ms 차이 날까?</h2>
+<p>녹음할 때와 믹싱할 때 쓰는 두 값을 골라 보세요. 버퍼의 샘플 수를 초당 샘플 수로 나누고 1,000을 곱하면 한 블록의 길이가 밀리초로 나옵니다.</p>
+<div class="db-line"><label>샘플레이트 (Hz)<select id="db-rate"><option value="44100">44,100</option><option selected="" value="48000">48,000</option><option value="88200">88,200</option><option value="96000">96,000</option><option value="176400">176,400</option><option value="192000">192,000</option></select></label><label>A (샘플)<select id="db-block-a"><option value="32">32</option><option value="64">64</option><option selected="" value="128">128</option><option value="256">256</option><option value="512">512</option><option value="1024">1,024</option><option value="2048">2,048</option></select></label><label>B (샘플)<select id="db-block-b"><option value="32">32</option><option value="64">64</option><option value="128">128</option><option value="256">256</option><option selected="" value="512">512</option><option value="1024">1,024</option><option value="2048">2,048</option></select></label></div>
+<output aria-live="polite" for="db-rate db-block-a db-block-b">A 2.67 ms · B 10.67 ms. B가 A보다 한 블록당 8.00 ms 깁니다.</output>
+<p>48 kHz에서 128과 512의 차이는 한 블록당 8 ms입니다. 마이크에서 이어폰까지의 왕복 시간에는 변환기와 플러그인 등도 영향을 줍니다. 계산값을 녹음 보정 칸에 그대로 넣지 마세요.</p>
+<details><summary>128에서 끊기고 512에서 건반이 늦다면</summary><p>256을 B에 넣어 보세요. 48 kHz에서는 한 블록이 약 5.33 ms입니다. DAW에서도 256으로 바꾼 뒤 같은 20초를 연주하고, 표시 지연과 끊김 횟수를 따로 메모하세요. 숫자를 낮춰도 건반 반응이 비슷하면 복사한 프로젝트에서 룩어헤드가 긴 플러그인을 뺀 조건과 비교합니다.</p></details>
+<p>프로그램별 확인 위치 · <a href="/dawbear/2026/05/logic-pro_01468241282.html">Logic Pro 녹음 지연</a> · <a href="/dawbear/2026/06/ableton-live_01829013560.html">Live 레이턴시</a></p>
+<script>(function(){
+"use strict";
+var e=document.getElementById("db-block-time");
+if(!e||e.dataset.bound)return;
+e.dataset.bound="1";
+var fs=e.querySelector("#db-rate"),a=e.querySelector("#db-block-a"),b=e.querySelector("#db-block-b"),out=e.querySelector("output");
+function show(){
+ var r=Number(fs.value),first=Number(a.value)*1000/r,second=Number(b.value)*1000/r,delta=second-first;
+ var change=delta===0?"두 설정의 한 블록 길이가 같습니다.":("B가 A보다 한 블록당 "+Math.abs(delta).toFixed(2)+" ms "+(delta>0?"깁니다.":"짧습니다."));
+ out.textContent="A "+first.toFixed(2)+" ms \u00b7 B "+second.toFixed(2)+" ms. "+change;
+}
+[fs,a,b].forEach(function(c){c.addEventListener("change",show);});show();
+})();</script>
+</section>
+<section aria-labelledby="dbx-beginner-1" class="dbx-beginner-section"><h2 id="dbx-beginner-1">버퍼는 전체 지연의 한 구간이다</h2>
+<p>오디오 장치는 샘플을 작은 묶음으로 모아 컴퓨터와 주고받습니다. 묶음이 작으면 소프트웨어가 더 자주 반응할 수 있지만 입력·출력 버퍼 외에도 드라이버, 안전 여유, 변환기와 연결 방식의 시간이 더해집니다.</p>
+<p>앞을 미리 보는 리미터, 선형 위상 필터, 일부 리버브 같은 처리는 별도의 지연을 만들 수 있습니다. 재생 트랙끼리 맞추는 지연 보정과 연주자가 느끼는 입력 모니터 지연도 구분해야 합니다.</p>
+</section><section aria-labelledby="dbx-practice" class="dbx-practice"><h2 id="dbx-practice">건반을 누른 순간과 소리가 나는 순간</h2><ol><li>모니터 음량을 낮추고 현재 샘플레이트, 버퍼 크기, 프로그램이 표시한 지연을 적습니다.</li><li>짧은 가상악기 구절이나 마이크 말소리를 20초 동안 듣고 반응이 편한지와 끊김이 있는지를 따로 적습니다.</li><li>프로젝트를 멈춘 뒤 버퍼를 한 단계만 바꾸고 같은 구절을 다시 살펴봅니다.</li><li>더 빠르게 느껴졌는지와 딸깍거림·끊김이 생겼는지를 비교합니다.</li><li>안정적이지 않다면 원래 설정으로 돌아가고 녹음용·믹싱용 값을 각각 메모합니다.</li></ol><aside class="dbx-safety-note">낮은 재생 음량에서 진행하고 직접 모니터와 소프트웨어 모니터를 동시에 켜지 않습니다.</aside>
+<p>같은 세션에서 버퍼를 256샘플로 바꾸면 버퍼 한 구간은 약 5.33ms가 됩니다. 화면의 입출력 지연 표시와 계산값을 서로 다른 칸에 적어 두세요.</p>
+<p class="dbx-listen-cue">건반이나 말소리에 대한 반응이 달라지는지, 소리가 끊기거나 딸깍거리는 현상이 함께 생기는지 따로 듣습니다.</p></section><section aria-labelledby="dbx-beginner-2" class="dbx-beginner-section"><h2 id="dbx-beginner-2">직접 듣기와 프로그램을 거쳐 듣기</h2>
+<p>오디오 장치의 직접 모니터는 입력을 프로그램 왕복 전에 헤드폰으로 보내 체감 지연을 줄일 수 있습니다. 대신 녹음 프로그램의 플러그인 소리를 그대로 들을 수 없는 경우가 있습니다.</p>
+<p>직접 모니터와 소프트웨어 모니터를 동시에 켜면 두 소리가 조금 어긋나 겹쳐 들릴 수 있습니다. 둘 가운데 어느 경로를 듣는지 먼저 정합니다.</p>
+</section><section aria-labelledby="dbx-beginner-3" class="dbx-beginner-section"><h2 id="dbx-beginner-3">녹음과 믹싱은 필요한 설정이 다르다</h2>
+<p>녹음과 가상악기 연주에서는 반응 시간을 우선하고, 믹싱에서는 무거운 처리를 안정적으로 재생하는 일이 더 중요할 수 있습니다. 프로젝트가 커지면 같은 컴퓨터에서도 적당한 버퍼가 달라집니다.</p>
+<ul><li>현재 샘플레이트와 버퍼 크기를 함께 적어 둡니다.</li><li>활성화된 지연이 큰 플러그인을 살펴봅니다.</li><li>반응 느낌과 끊김 여부를 각각 따로 적습니다.</li></ul>
+</section><aside aria-labelledby="dbx-misconception" class="dbx-misconception"><h2 id="dbx-misconception">버퍼를 가장 작게 두면 언제나 좋을까</h2><p>작은 버퍼는 반응 시간을 줄이는 데 도움이 되지만 컴퓨터 여유가 부족하면 끊김이 생기므로 작업별 안정성을 함께 살펴봐야 합니다.</p></aside><details class="dbx-deep-dive"><summary>한 방향 버퍼 시간, 왕복 지연의 구성 요소, 직접 모니터와 드라이버 보정의 역할</summary><div class="dbx-deep-dive-body"><h2 id="dawbear-section-1">버퍼 시간만으로 실제 녹음 지연을 알 수 있을까?</h2><p>예를 들어 48 kHz에서 128샘플 한 블록은 128/48000초, 약 2.67 ms입니다. 그러나 입력과 출력에 같은 블록 하나씩만 있다는 보장은 없습니다. 이 계산은 <strong>버퍼 지속 시간</strong>의 크기 감각일 뿐 왕복 측정값이 아닙니다.</p><div class="dawbear-table-wrap"><table class="dawbear-readable-table"><caption>한 방향 버퍼 시간과 실제 왕복을 분리해 계산하기</caption><thead><tr><th scope="col">항목</th><th scope="col">알 수 있는 것</th><th scope="col">알 수 없는 것</th></tr></thead><tbody><tr><td>N/Fs</td><td>한 블록의 이론 시간</td><td>드라이버·변환기·추가 대기열</td></tr><tr><td>DAW 표시값</td><td>드라이버 보고값을 포함한 예상</td><td>잘못 보고된 오프셋·외부 장비</td></tr><tr><td>케이블 루프백</td><td>현재 경로의 실제 오프셋</td><td>연주자의 음향 경로</td></tr></tbody></table></div><h2 id="dawbear-section-2">드라이버·안전 버퍼·변환기·플러그인 지연을 예산에 넣기</h2><p>입력 경로는 ADC 그룹 지연→인터페이스 전송→드라이버/안전 버퍼→DAW 입력 버퍼로, 출력 경로는 처리→출력 버퍼→드라이버/전송→DAC로 볼 수 있습니다. 룩어헤드 리미터, 선형 위상 EQ, 오버샘플링 장치, 컨볼루션 리버브는 추가 지연을 보고할 수 있습니다.</p><p>플러그인 지연 보상이 재생 트랙을 서로 맞추는 기능과 실시간 입력 모니터링의 지연을 줄이는 문제는 같지 않습니다. 지연 보상된 믹스가 정렬되어도 연주자가 듣는 입력 경로는 느릴 수 있습니다.</p><h2 id="dawbear-section-3">다이렉트 모니터링과 소프트웨어 모니터링의 경계를 듣기</h2><p><strong>다이렉트 모니터링</strong>은 인터페이스 내부에서 입력을 헤드폰/출력 믹스로 보내 DAW 왕복을 우회합니다. 변환기나 내부 디지털 신호 처리(DSP)를 거칠 수 있으므로 “0 ms”라고 단정하지 않습니다. 대신 소프트웨어 플러그인을 들을 수 없거나 인터페이스 믹서에서만 리버브를 넣는 제한이 있습니다.</p><p>소프트웨어 모니터링은 DAW 이펙트와 자동화를 들을 수 있지만 전체 왕복과 플러그인 지연의 영향을 받습니다. 두 경로를 동시에 켜면 콤 필터링이나 이중으로 들리는 현상이 생길 수 있으므로 한쪽을 명확히 선택합니다.</p><h2 id="dawbear-section-4">Logic Pro Resulting Latency와 루프백을 함께 검증하기</h2><p>Logic Pro &gt; Settings &gt; Audio &gt; Devices에서 I/O Buffer Size와 Resulting Latency의 Roundtrip/Output 값을 기록합니다. 빈 프로젝트와 실제 프로젝트를 나누고, Low Latency Mode가 어떤 플러그인과 보조 센드를 우회하는지 확인합니다.</p><p>물리적 출력→입력 케이블 루프백은 모니터 음량을 낮추고 피드백이 없는 출력/입력 한 쌍으로 수행합니다. I/O 측정 유틸리티의 핑 또는 임펄스 녹음을 사용하되 샘플레이트, 버퍼, 드라이버 버전, 플러그인 상태를 함께 저장합니다. 표시값과 측정값이 다르면 임의의 Recording Delay로 숨기기 전에 드라이버 보고값과 라우팅을 확인합니다.</p><h2 id="dawbear-section-5">Ableton Live DEC를 지연 감소가 아닌 기록 정렬로 이해하기</h2><p>Ableton Live의 Audio Settings에서 버퍼 크기와 Input/Output/Overall Latency 표시를 기록합니다. Driver Error Compensation은 재생 지연을 줄이는 노브가 아니라, 인터페이스가 잘못 보고한 녹음 오프셋을 케이블 루프백 결과에 맞추는 보정입니다.</p><p>Ableton Live 12의 Monitor In/Auto/Off와 Keep Monitoring Latency in Recording 상태는 기록 위치에 영향을 줍니다. DEC 값은 측정한 버퍼와 샘플레이트에서만 유효하므로 설정이 바뀌면 다시 시험합니다. Reduced Latency When Monitoring은 모니터링 중인 트랙과 리턴 트랙의 정렬 절충도 남깁니다.</p><h2 id="dawbear-section-6">녹음·가상악기·믹싱마다 안정성 시험표 만들기</h2><p>녹음은 가장 낮은 숫자가 아니라 10분 연속 테이크에서 클릭·팝 노이즈·드롭아웃·과부하가 없고 연주자가 편한 설정을 찾습니다. 가상악기는 MIDI 컨트롤러·블루투스·악기 처리도 분리합니다. 믹싱은 실시간 입력 반응보다 무거운 처리의 안정성을 우선할 수 있습니다.</p><p>각 시나리오마다 버퍼/샘플레이트, CPU 피크, 드롭아웃 수, 표시된 왕복 지연, 측정한 루프백, 활성 상태의 지연 플러그인을 기록합니다. 프로젝트가 커졌다면 같은 표를 다시 채웁니다.</p><figure class="dbx-sound-figure dbx-course-visual"><img alt="입력 컨버터 드라이버 입력 버퍼 플러그인 출력 버퍼 드라이버 출력 컨버터로 이어지는 왕복 레이턴시 예산 도표" decoding="async" height="900" loading="lazy" src="/dawbear/media/2dca5a6c89e55ad623095065059757d28e26fc10e04354840ba692d6708981b4.svg" width="1600"/><figcaption>버퍼 시간은 한 항일 뿐이며 입력·출력 버퍼, 드라이버와 안전 버퍼, 변환기, 플러그인 경로가 왕복 지연을 구성함을 표시합니다.</figcaption></figure></div></details>
+<section class="dawbear-practice-update" id="dawbear-practice-buffer-matrix">
+<h2 id="dawbear-applied-buffer-matrix">버퍼와 플러그인 지연을 2×2 조건으로 나누기</h2>
+<p>샘플 레이트를 48 kHz로 고정하고 같은 8마디를 사용합니다. 무거운 플러그인을 우회한 사본에서 A=128 samples, B=256 samples, 플러그인을 사용한 사본에서 C=128, D=256으로 네 상태를 기록합니다. 각 경우 장치·라우팅·트랙 수는 유지합니다.</p>
+<ol><li>A와 B, C와 D를 각각 비교해 버퍼 변화와 표시 레이턴시·드롭아웃의 관계를 적습니다.</li><li>A와 C, B와 D에서는 버퍼가 같으므로 플러그인 사용 여부의 차이를 봅니다. Bypass가 보고된 지연을 없애지 않는 장치도 있으므로 DAW의 레이턴시 표시를 함께 확인합니다.</li><li>각 상태를 바꾼 뒤 같은 시작점에서 재생하고, 청취 지연과 재생 끊김을 별도 항목으로 적습니다. 테스트 후 녹음에 사용할 안정된 설정으로 복원합니다.</li></ol>
+<p>128→256의 차이는 한 버퍼 블록 기준으로 128÷48000×1000 ≈ 2.67 ms입니다. 이 값을 실제 입출력 왕복 지연의 증가량으로 그대로 선언하지 않습니다. 드라이버·변환기·플러그인이 더해지며 실제 왕복값은 별도 루프백 측정이 필요합니다.</p>
+</section>
+<section aria-labelledby="dbx-references" class="dbx-references"><h2 id="dbx-references">참고한 자료</h2>
+<ul class="dbx-source-list"><li><a href="https://support.apple.com/en-lamr/105040">Apple — input monitoring latency와 Resulting Latency</a></li><li><a href="https://support.apple.com/guide/logicpro/work-with-plug-in-latencies-lgcpe11997ba/mac">Apple — plug-in compensation과 Low Latency Mode</a></li><li><a href="https://www.ableton.com/en/live-manual/12/first-steps/">Ableton — Driver Error Compensation 경계</a></li><li><a href="https://focusrite.com/articles/system-science-part-2-drivers-latency/">Focusrite — driver·buffer·converter latency path</a></li><li><a href="/dawbear/2026/06/sound-basics-audio-interface.html">연결 강의 — interface 역할</a></li></ul>
+</section>
+<section id="dbx-lab-latency-recorded-vs-heard"><h2 id="db-head-15">건반은 늦게 들리는데 녹음된 박자도 밀렸을까?</h2><ol><li>보정이나 자동 퀀타이즈를 끄고 짧은 소리의 가상악기로 클릭에 맞춰 여덟 번 건반을 누릅니다. 손끝과 소리 사이의 느낌을 적어 두세요.</li><li>녹음된 MIDI 노트의 시작점이 박자선 앞뒤 어디에 놓였는지 확인합니다. 버퍼를 한 단계 줄인 뒤 같은 연주를 새로 녹음하세요.</li><li>들을 때의 답답함은 줄었지만 노트의 위치는 비슷하다면 전체를 앞당기지 마세요. 손으로 친 시점의 편차도 있어 이 실습으로 정확한 지연 시간을 재지는 못합니다.</li></ol></section>
+<nav aria-label="음향 입문 이어 읽기" class="dbx-course-links"><ul><li><span>이전 강의</span> <a href="/dawbear/2026/06/sound-basics-quantization-dithering.html">양자화와 디더링을 쉽게 이해하기</a></li><li><span>다음 강의</span> <a href="/dawbear/2026/06/sound-basics-wav-aiff-mp3.html">WAV, AIFF, MP3 차이</a></li><li><span>전체 과정</span> <a href="/dawbear/p/sound-basics.html">음향 입문 전체 강의</a></li></ul></nav></div>
+<div class="pager"><a href="/dawbear/2026/06/sound-basics-quantization-dithering.html"><small>← 이전 강의</small>음향 입문: 양자화와 디더링을 쉽게 이해하기</a><a href="/dawbear/2026/06/sound-basics-wav-aiff-mp3.html"><small>다음 강의 →</small>음향 입문: WAV, AIFF, MP3 차이</a></div>
+</article>
+<aside class="toc"><b>이 강의의 목차</b><nav><a href="#db-block-time-title">버퍼 크기를 바꾸면 몇 ms 차이 날까?</a><a href="#dbx-beginner-1">버퍼는 전체 지연의 한 구간이다</a><a href="#dbx-practice">건반을 누른 순간과 소리가 나는 순간</a><a href="#dbx-beginner-2">직접 듣기와 프로그램을 거쳐 듣기</a><a href="#dbx-beginner-3">녹음과 믹싱은 필요한 설정이 다르다</a><a href="#dbx-misconception">버퍼를 가장 작게 두면 언제나 좋을까</a><a href="#dawbear-applied-buffer-matrix">버퍼와 플러그인 지연을 2×2 조건으로 나누기</a><a href="#dbx-references">참고한 자료</a><a href="#db-head-15">건반은 늦게 들리는데 녹음된 박자도 밀렸을까?</a></nav>
+<a href="#top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"></path></svg>맨 위로</a></aside></div>
+</main>
+<footer class="foot"><div class="wrap"><div><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/dawbear/p/blog-page.html">소개</a><a href="/dawbear/p/blog-page_31.html">문의</a><a href="/dawbear/p/blog-page_563.html">개인정보처리방침</a><a href="/dawbear/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
+<script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
+<script type="module" src="/dawbear/_astro/_...slug_.astro_astro_type_script_index_0_lang.DlVH31xc.js"></script>

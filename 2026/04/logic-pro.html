@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Logic Pro 입문: 초보자를 위한 전체 개념 정리 | DAWBEAR</title><meta name="description" content="첫 Logic Pro 프로젝트에서 피아노 한 음을 한 마디 늦게 울려 보세요. 이 작은 편집을 해 보면 트랙과 리전, 재생 위치를 금방 구별할 수 있습니다."><link rel="icon" href="/dawbear/bear.svg">
+
+<link rel="canonical" href="https://dubeeubbee.github.io/dawbear/2026/04/logic-pro.html">
+<meta property="og:title" content="Logic Pro 입문: 초보자를 위한 전체 개념 정리 | DAWBEAR"><meta property="og:description" content="첫 Logic Pro 프로젝트에서 피아노 한 음을 한 마디 늦게 울려 보세요. 이 작은 편집을 해 보면 트랙과 리전, 재생 위치를 금방 구별할 수 있습니다."><meta property="og:type" content="article"><meta property="og:url" content="https://dubeeubbee.github.io/dawbear/2026/04/logic-pro.html"><meta property="og:site_name" content="DAWBEAR">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Logic Pro 입문: 초보자를 위한 전체 개념 정리","url":"https://dubeeubbee.github.io/dawbear/2026/04/logic-pro.html","description":"첫 Logic Pro 프로젝트에서 피아노 한 음을 한 마디 늦게 울려 보세요. 이 작은 편집을 해 보면 트랙과 리전, 재생 위치를 금방 구별할 수 있습니다.","inLanguage":"ko-KR","headline":"Logic Pro 입문: 초보자를 위한 전체 개념 정리","author":{"@type":"Person","name":"xaeu","url":"https://dubeeubbee.github.io/dawbear/p/blog-page.html#author-xaeu"},"datePublished":"2026-05-05T06:47:00-07:00","dateModified":"2026-12-15T12:33:49-08:00","mainEntityOfPage":"https://dubeeubbee.github.io/dawbear/2026/04/logic-pro.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dubeeubbee.github.io/dawbear/"},{"@type":"ListItem","position":2,"name":"Logic Pro","item":"https://dubeeubbee.github.io/dawbear/p/logic-pro.html"},{"@type":"ListItem","position":3,"name":"Logic Pro 입문: 초보자를 위한 전체 개념 정리","item":"https://dubeeubbee.github.io/dawbear/2026/04/logic-pro.html"}]}]}</script>
+<link rel="stylesheet" href="/dawbear/_astro/Shell.ChC6Tknf.css">
+<link rel="stylesheet" href="/dawbear/_astro/_..DKMLfDm2.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<header class="mast"><div class="wrap topbar"><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
+<nav aria-label="주 메뉴"><a href="/dawbear/">홈</a><a href="/dawbear/p/curriculum.html">전체 강의</a><a href="/dawbear/#lab">실습실</a><a href="/dawbear/p/blog-page.html">소개</a></nav>
+<div class="actions"><form action="/dawbear/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/dawbear/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
+</div></header>
+<main id="main" class="wrap">
+<div class="reader">
+<article>
+<div class="head">
+<nav aria-label="현재 위치"><a href="/dawbear/">홈</a><span>›</span><a href="/dawbear/p/logic-pro.html">Logic Pro</a><span>›</span><b>01강</b></nav>
+<h1>Logic Pro 입문: 초보자를 위한 전체 개념 정리</h1>
+<div class="by"><a href="/dawbear/p/blog-page.html#author-xaeu"><img src="/dawbear/bear.svg" alt="" width="26" height="25"> xaeu</a><span><time datetime="2026-05-05T06:47:00-07:00">2026. 5. 5.</time> 발행</span><span><time datetime="2026-12-15T12:33:49-08:00">2026. 12. 16.</time> 수정</span><button id="save" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg><span>저장</span></button></div>
+
+
+</div>
+<details class="smalltoc"><summary>이 페이지의 목차</summary><a href="#db-bars-logic-title">피아노 롤의 같은 음을 한 옥타브 옮겨 듣기</a><a href="#dawbear-p1-practice-title">4마디 MIDI를 내 트랙에서 재생하고 저장하기</a><a href="#dawbear-section-1">Logic Pro 전체 흐름을 이루는 다섯 요소</a><a href="#dawbear-section-2">Logic Pro 전체 흐름을 잡는 기준</a><a href="#dawbear-section-3">첫 Logic Pro 세션을 이해하는 순서</a><a href="#dawbear-section-12">첫 Logic Pro 세션 흐름을 설명할 수 있는 상태</a><a href="#dawbear-section-13">Logic Pro 입문자가 자주 막히는 지점</a><a href="#dawbear-section-14">첫 세션 화면을 직접 설명해 보기</a><a href="#dawbear-section-15">다음 프로젝트에서 이어서 볼 강의</a><a href="#dawbear-section-16">처음에는 이 다섯 가지만 기억하세요</a><a href="#dawbear-section-official-project-basics">Apple 공식 정의로 트랙과 리전 구분하기</a><a href="#db-head-12">수정할 파일과 들려줄 파일 고르기</a></details>
+<div class="copy"><div class="lesson-hero">
+
+<p class="lesson-intro">첫 Logic Pro 프로젝트에서 피아노 한 음을 한 마디 늦게 울려 보세요. 이 작은 편집을 해 보면 트랙과 리전, 재생 위치를 금방 구별할 수 있습니다.</p>
+<p>악기 트랙에 네 마디를 넣고 첫 마디만 비운 사본을 만듭니다. 두 버전을 같은 위치에서 재생하고 늦게 시작한 쪽의 빈 한 마디가 파일에도 남는지 확인하세요.</p>
+</div>
+<div class="logic-pro-lesson">
+<p>빈 프로젝트에서 트랙 한 줄만 만듭니다. 악기를 고르고 그 줄 위에 짧은 리전을 놓으면 화면의 두 부분이 구분됩니다. 왼쪽은 소리를 낼 트랙이고 오른쪽은 언제 연주할지를 보여 주는 시간선입니다.</p>
+<p>여기서 리전만 오른쪽으로 한 마디 밀어 보세요. 같은 피아노가 늦게 시작합니다. 이번에는 리전을 그대로 두고 피아노를 다른 악기로 바꿔 보세요. 시작 시각은 같은데 소리만 달라집니다.</p>
+
+
+<section aria-labelledby="db-bars-logic-title" class="db-ear" id="db-bars-logic" lang="ko">
+<style>#db-bars-logic{color:#31241f;background:#fff9f3;border:1px solid #e6cbb7;box-sizing:border-box;max-width:100%;margin:1.6rem 0;padding:clamp(14px,3vw,24px);border-radius:16px;line-height:1.75;overflow-wrap:anywhere;word-break:keep-all;scroll-margin-top:94px;text-align:left}
+#db-bars-logic h2{color:#552a1d;font-size:1.23rem;line-height:1.48;margin:0 0 .65em;padding:0;border:0;background:none}
+#db-bars-logic p,#db-bars-logic li,#db-bars-logic summary,#db-bars-logic label{font-size:1rem;color:#31241f;line-height:1.72}#db-bars-logic p{margin:.65rem 0}
+#db-bars-logic ol{padding-inline-start:1.3rem;margin:.8rem 0}#db-bars-logic li+li{margin-top:.55rem}
+#db-bars-logic .db-line{display:flex;flex-wrap:wrap;gap:8px;margin:.7rem 0;align-items:center}
+#db-bars-logic button,#db-bars-logic select{box-sizing:border-box;max-width:100%;margin:0;padding:.55rem .8rem;border-radius:9px;color:#74301f;background:white;border:1px solid #ae8372;font:inherit;font-weight:600;min-height:44px;cursor:pointer}
+#db-bars-logic button:first-child,#db-bars-logic button[aria-pressed=true]{background:#803822;color:white;border-color:#803822}
+#db-bars-logic button[aria-pressed=false]{background:white;color:#74301f}
+#db-bars-logic :focus-visible{outline:3px solid #146c88;outline-offset:3px}
+#db-bars-logic audio{max-width:100%;width:100%;margin:.35rem 0}#db-bars-logic [hidden]{display:none!important}
+#db-bars-logic a{color:#76351f;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+#db-bars-logic [role=status],#db-bars-logic output{display:block;font-size:.96rem;line-height:1.6;color:#653724;font-variant-numeric:tabular-nums}
+#db-bars-logic details{margin:.3rem 0;border-top:1px solid #e1c9b8;padding:.3rem 0;background:transparent}
+#db-bars-logic summary{font-weight:700;cursor:pointer;padding:.55rem 0}#db-bars-logic label{display:flex;flex-direction:column;gap:5px;font-weight:600}</style><h2 id="db-bars-logic-title">피아노 롤의 같은 음을 한 옥타브 옮겨 듣기</h2>
+<p>아래 MIDI에 적힌 16개의 음높이와 세기를 읽어 비교음을 만들었습니다. A의 첫 음은 MIDI 60, B의 첫 음은 48입니다. 두 파일 모두 120 BPM에서 8초이고 노트가 시작하는 시점은 같습니다.</p><div class="db-line"><button data-label="원래 네 마디" data-mode="score" type="button">A · 네 마디 듣기</button><button data-label="한 옥타브 아래" data-mode="down" type="button">B · 12반음 아래</button><button data-stop="" type="button">정지</button></div>
+<div aria-live="polite" role="status">처음에는 음량을 낮춰 주세요. 브라우저가 합성한 연습음입니다.</div>
+<audio aria-label="선택한 연습음 다시 듣기" controls="" hidden="" preload="none"></audio>
+<a data-file="" download="" hidden="">WAV 저장</a>
+<noscript>이 소리 도구에는 자바스크립트가 필요합니다. 아래 실습은 가지고 있는 파일로도 진행할 수 있습니다.</noscript>
+<p>아래 ZIP의 MIDI를 Logic에서 연 뒤 리전을 복사해 두세요. 복사한 리전의 Piano Roll에서 노트 16개만 선택하고 12반음 아래로 내립니다. 첫 마디가 <strong>60·64·67·72 → 48·52·55·60</strong>으로 바뀌었는지 확인합니다. 원본과 복사본은 하나씩 재생합니다.</p>
+<p>높이는 바뀌고 박자와 끝나는 마디는 같아야 합니다. 한 옥타브 내리자 특정 음만 사라졌다면 악기의 연주 범위를 확인하고 기본 피아노로 바꿔 비교하세요. 이 예제는 사인파로 음높이를 비교하므로 피아노 음색까지 일치할 필요는 없습니다. <a href="/dawbear/2026/05/logic-pro-10.html#db-listen-logic">트랙이 조용하면 스테레오 출력부터 확인</a></p>
+<script>(function(){
+"use strict";
+var root=document.getElementById("db-bars-logic");
+if(!root||root.dataset.bound)return;
+root.dataset.bound="1";
+var player=root.querySelector("audio"),link=root.querySelector("a[data-file]"),status=root.querySelector("[role=status]"),buttons=root.querySelectorAll("button[data-mode]"),current=null;
+var notes=[60, 64, 67, 72, 57, 60, 64, 69, 53, 57, 60, 65, 55, 59, 62, 67],velocities=[68, 76, 84, 68, 76, 84, 68, 76, 84, 68, 76, 84, 68, 76, 84, 68],rate=44100;
+function render(mode){
+  var stereo=mode==="path", channels=stereo?2:1, frames=rate*(stereo?2:8),size=frames*channels*2;
+  var b=new ArrayBuffer(44+size),v=new DataView(b);
+  function str(at,val){for(var i=0;i<val.length;i++)v.setUint8(at+i,val.charCodeAt(i));}
+  function w(at,num){v.setUint16(at,num,true);}
+  function d(at,num){v.setUint32(at,num,true);}
+  str(0,"RIFF");d(4,size+36);str(8,"WAVEfmt ");d(16,16);w(20,1);w(22,channels);d(24,rate);d(28,rate*channels*2);w(32,channels*2);w(34,16);str(36,"data");d(40,size);
+  for(var k=0;k<(stereo?3:16);k++){
+    var index=mode==="loop"?k%4:k;
+    var midi=notes[index]-(mode==="down"?12:0),hz=stereo?[440,554.365,659.255][k]:440*Math.pow(2,(midi-69)/12);
+    var start=Math.round(rate*(stereo?(.1+.6*k):k*.5)),n=Math.round(rate*(stereo ? 0.32:.375));
+    var amp=stereo ? 0.12:.135*velocities[index]/84;
+    for(var i=0;i<n;i++){
+      var t=i/rate,fade=Math.min(1,i/265,(n-i-1)/882);
+      var val=Math.round(32767*amp*fade*Math.exp(-2.7*t)*Math.sin(2*Math.PI*hz*t));
+      for(var ch=0;ch<channels;ch++){
+        if(stereo&&((k===0&&ch===1)||(k===2&&ch===0)))continue;
+        v.setInt16(44+((start+i)*channels+ch)*2,val,true);
+      }
+    }
+  }
+  return new Blob([b],{type:"audio/wav"});
+}
+function set(mode,label){
+  var b=render(mode),next=URL.createObjectURL(b),prev=current;
+  player.pause();player.src=next;player.hidden=false;link.href=next;
+  link.download="DAWBEAR-"+mode+"-44100.wav";link.textContent=label+" WAV 저장";link.hidden=false;
+  current=next;if(prev)URL.revokeObjectURL(prev);
+  for(var j=0;j<buttons.length;j++)buttons[j].setAttribute("aria-pressed",String(buttons[j].dataset.mode===mode));
+  status.textContent=label+" \u00b7 "+(mode==="path"?"2초 스테레오":"8초 모노")+" \u00b7 44.1 kHz / 16 bit";
+  var p=player.play();if(p&&p.catch)p.catch(function(){if(current===next)status.textContent="아래 재생 버튼을 누르거나 WAV를 저장해 들어 보세요.";});
+}
+for(var i=0;i<buttons.length;i++)buttons[i].addEventListener("click",function(){
+  try{set(this.dataset.mode,this.dataset.label);}catch(err){status.textContent="이 브라우저에서 WAV를 만들 수 없습니다. 아래 순서를 기존 파일로 따라 해 보세요.";}
+});
+root.querySelector("[data-stop]").addEventListener("click",function(){player.pause();if(player.getAttribute("src"))player.currentTime=0;});
+})();</script>
+</section>
+<section aria-labelledby="dawbear-p1-practice-title" class="dbx-info" id="dawbear-p1-practice" style="margin:1.4em 0">
+<h2 id="dawbear-p1-practice-title">4마디 MIDI를 내 트랙에서 재생하고 저장하기</h2>
+<p>빈 Tracks 프로젝트를 열고 4/4, 120 BPM으로 설정합니다. 연습 파일에는 악기 소리가 담겨 있지 않고, 순서대로 연주할 노트 16개가 들어 있습니다.</p>
+<p><a download="dawbear-4-bar-midi.zip" href="/dawbear/media/b1456774b64f232015a287571a907d9ab7c58c2ec3ee5a2e6c29f5277cd1948b.zip">4마디 MIDI 연습 파일 (ZIP)</a></p>
+<ol><li>Software Instrument 트랙을 하나 만들고 Library에서 기본 피아노를 고릅니다. 압축을 푼 MIDI를 기존 피아노 트랙의 1 1 1 1에 놓습니다. 템포나 트랙을 새로 가져올지 물으면 현재 프로젝트를 유지하고 들어온 위치를 확인합니다.</li><li>Piano Roll을 열어 1~4마디에 마디당 네 음이 있는지 확인합니다. Cycle 범위를 첫 마디부터 다섯째 마디 시작까지 지정하고 재생합니다.</li><li>다른 이름으로 저장한 뒤 프로젝트를 다시 열고 같은 트랙과 시작 위치를 확인합니다. 프로젝트 파일 이름과 피아노 패치명을 메모해 두면 다음 실습에서 찾아오기 쉽습니다.</li></ol>
+<p><strong>재생 결과</strong>  1마디에서 4마디까지 연주하고 프로젝트를 다시 열어도 노트 리전이 1마디에 남아 있습니다. 120 BPM에서 4/4 네 마디의 기준 길이는 8초입니다.</p>
+<p><strong>예상과 다를 때</strong>  리전은 움직이는데 소리가 없다면 해당 트랙의 악기 슬롯·뮤트·Stereo Out 미터부터 확인합니다. Cycle이 한 마디라면 파일이 짧게 들리므로 오른쪽 경계를 5마디 시작으로 옮깁니다.</p>
+<p>이 MIDI를 Logic Pro 11.2의 Studio Grand로 열어 1마디 시작부터 5마디 시작까지 오프라인 WAV로 내보냈습니다. Normalize Off, 48 kHz·24-bit 스테레오에서 384,000프레임, 8.000초를 확인했습니다. 패치와 출력 장치에 따라 재생되는 소리는 달라집니다.</p>
+<p><a href="/dawbear/2026/05/logic-pro-1.html#db-native-listen">다음 단계에서 1분 데모의 실제 출력 듣기</a></p>
+</section>
+<h2 id="dawbear-section-1">Logic Pro 전체 흐름을 이루는 다섯 요소</h2>
+<p>피아노로 네 마디를 만든다고 해 볼게요. 피아노가 앉을 한 줄이 트랙이고 그 줄의 1마디부터 5마디 직전까지 놓인 연주가 리전입니다. 연주와 악기 설정을 담은 작업 전체를 프로젝트로 저장합니다.</p>
+<p>피아노에 드럼을 얹은 뒤 드럼만 너무 크면 Mixer에서 드럼 채널을 찾습니다. 둘의 균형을 맞춘 소리를 휴대폰에서도 듣고 싶을 때 쓰는 기능이 Bounce입니다.</p>
+<p>처음 한 바퀴를 마쳤다면 원래 프로젝트와 내보낸 음원을 각각 다시 열어 보세요. 연주를 바꿀 수 있는 쪽과 듣기만 할 때 건넬 쪽을 구분하면 다음 작업을 어디서 시작할지 알 수 있습니다.</p>
+<h2 id="dawbear-section-2">Logic Pro 전체 흐름을 잡는 기준</h2>
+<ul><li>프로젝트, 트랙, 리전, Mixer, Bounce의 역할을 구분할 수 있습니다.</li><li>Logic Pro를 처음 켰을 때 봐야 할 창의 순서를 정할 수 있습니다.</li><li>설정, 화면 구성, 새 프로젝트, 트랙과 리전 글 중 어디로 이어서 공부할지 판단할 수 있습니다.</li></ul>
+<h2 id="dawbear-section-3">첫 Logic Pro 세션을 이해하는 순서</h2>
+<p><strong>프로젝트 선택 창부터 보인다면:</strong> 아직 Tracks 창이 열린 상태가 아닙니다. <strong>File &gt; New</strong>에서 빈 프로젝트(Empty Project)를 고르고, New Tracks 창에서 <strong>Software Instrument</strong> 트랙 하나를 만들어 시작하세요. 이미 작업 중인 곡이 있으면 먼저 저장하고 별도 연습 프로젝트를 엽니다. 이 입문에서는 마이크와 MIDI 건반을 연결하거나 녹음 버튼을 누를 필요가 없습니다.</p>
+<h3 id="dawbear-section-4">1단계. Tracks 창에서 프로젝트의 큰 구조를 봅니다</h3><p>Logic Pro를 열고 <strong>Tracks</strong> 창이 보이는지 확인합니다. 왼쪽에는 트랙 이름과 버튼이 모인 <strong>Track Header</strong>가 있고, 가운데 넓은 공간은 리전이 놓이는 <strong>Tracks Area</strong>입니다.</p><p>확인할 것은 위쪽 <strong>Control Bar</strong>의 재생 버튼과 Tempo, 왼쪽의 트랙 줄입니다. 아래 캡처의 Empty Kit와 Audio 1은 예시 프로젝트의 이름이며, 새 프로젝트의 트랙 이름이 달라도 정상입니다. 이 화면을 기준으로 이후 강의 대부분이 시작됩니다.</p><figure><img alt="Logic Pro Tracks 창에서 Track Header와 Tracks Area와 Control Bar가 함께 보이는 상태" decoding="async" height="960" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEhKsIm_ayk3fl_-1KpNUq6bxJJ9_7KyhzSW1uKqVTJPdY0zlEdQeBZS_HiredQ1b0v_yIWaNHHAKYRlp9L-RafOu6vOkYPhamIeOEOadlI1Z2IofatLRiIngusj5YDol5aZ8kvMQpTDLk2bb6tB6nvSmN4y_E12hYWdLTWzIj7jvAfrtb4k1vVr_E20cWtu=s16000-rw" width="2500"/><figcaption>왼쪽 Track Header, 가운데 Tracks Area, 위쪽 Control Bar 위치를 먼저 잡으면 이후 강의의 기준 화면을 잃지 않습니다.</figcaption></figure>
+<h3 id="dawbear-section-5">2단계. Track Header에서 선택된 트랙을 확인합니다</h3><p>왼쪽 Track Header에서 연주할 소프트웨어 악기 트랙을 고르세요. 피아노로 연습할 때 트랙 이름도 ‘피아노’로 바꿔 두면 뒤에서 Mixer를 열었을 때도 같은 채널을 찾기 쉽습니다.</p><p>화면처럼 <strong>Empty Kit</strong>와 <strong>Audio 1</strong> 같은 트랙 이름이 보이면, 각 줄이 하나의 작업 대상이라는 뜻입니다. 다음 단계로 넘어가기 전에 내가 조작할 트랙 줄이 맞는지 먼저 확인합니다.</p><figure><img alt="Logic Pro Tracks Area에서 Track Header와 선택된 트랙 줄이 함께 보이는 상태" decoding="async" height="1240" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEhsfkt_B83S5HiSBWRn0XoPUsiNVfGDBryFLopAxOJNt2rEg-fyJv1pL2fdp4QJz5BP9c1f-awQjJyd1BLMa-NHPHL-P4Qkg9k_vyn2W5344Uqz8pXx7ucN7FFT_LA4CROYuBC46eLQK1Y5Mnl3xkYWxBUiFTkqg0MENT2VC66n80h_fPvrBEkE5AHV0zi4=s16000-rw" width="2600"/><figcaption>Track Header에서 트랙 이름과 선택 상태를 보면 지금 조작할 대상이 어느 줄인지 확인할 수 있습니다.</figcaption></figure>
+<h3 id="dawbear-section-6">3단계. Library 버튼을 켜고 소리 목록을 봅니다</h3><p>왼쪽 위의 <strong>Library</strong> 버튼을 켭니다. Library가 열리면 선택한 트랙에 넣을 수 있는 악기나 패치 목록이 왼쪽에 나타납니다.</p><p>Library를 펼친 상태로 오른쪽 시간선이 어디서 시작하는지 눈으로 따라가 보세요. 목록에서 피아노를 골라도 아직 연주한 음은 하나도 생기지 않습니다.</p><figure><img alt="Logic Pro Library가 열리고 Empty Kit 사운드 목록과 Tracks Area가 함께 보이는 상태" decoding="async" height="960" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEhJzuo6sZqaeE9Az7bTv27-Kc9AGEkcVZDa5Q66nZiOABjp8DhCVyivbrLTtHoGUgDXTQB0oulwlELalt6FpCCooJPBmMaHTUbpfZO7BOB7tm1lSjYpamNKexnuZhlLEMvaEhi_FPnkscaefMBG1O9VgNFF1s_RJqy9cfMK0oK-qe67KfiCJy4yp8QONvem=s16000-rw" width="2500"/><figcaption>Library를 켜면 왼쪽에 선택한 트랙에 넣을 소리 목록이 나타납니다.</figcaption></figure>
+<h3 id="dawbear-section-7">4단계. Control Bar에서 Play와 Stop 위치를 확인합니다</h3><p>화면 위쪽 Control Bar에서 <strong>Stop</strong>, <strong>Play</strong>, <strong>Record</strong>, Tempo 영역을 찾습니다. 실제 조작은 <code>Space</code>로 재생과 정지를 바꿔 보고, 화면에서 Play 위치를 눈으로 확인하는 정도면 충분합니다.</p><p>Play를 누르면 재생 헤드가 움직이나요? Control Bar에 표시된 Tempo에 맞춰 마디를 지나는 동안 빈 트랙은 조용합니다. 이때 소리를 찾겠다고 모니터 음량부터 올리지 마세요.</p><figure><img alt="Logic Pro 상단 Control Bar에 재생, 정지, 녹음, 템포 표시가 보이는 상태" decoding="async" height="960" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEgc7ICWvIlY-L5YQKTc3Jwmng623gBKmOGb1RXy2GQhAPyy-msob2ylpzW0NL47UgM7Gp7vQCwtTZRtv7F56ZXP75UddQh2c2o1vcsRgJaDqs47Z0hWmIdhlbVGtn44zO95wxPmmvdrVni-yIDqPV6vfLTXJl-1vWwFWq9NqobPwEaRSJda-bRNJrQgGzbZ=s16000-rw" width="2500"/><figcaption>Control Bar에서는 Stop, Play, Record, Tempo 위치를 먼저 익혀 두면 이후 재생 확인이 빨라집니다.</figcaption></figure>
+<h3 id="dawbear-section-8">5단계. 리전이 트랙 위에 놓인다는 구조를 이해합니다</h3><p>녹음하거나 음을 입력한 뒤 시간선을 확대해 보세요. 오디오 리전에는 파형이, MIDI 리전에는 음의 위치와 길이를 나타내는 작은 선들이 보입니다. 리전 색은 바꿀 수 있으니 두 종류를 구분할 때는 안에 그려진 모양을 봅니다.</p><p>같은 피아노 줄의 뒤쪽에 다른 네 마디를 하나 더 놓으면 트랙은 한 줄이고 리전은 두 개입니다. 첫 리전만 한 마디 늦출 때 어느 블록을 잡아야 할지 짚어 보세요.</p><figure><img alt="Logic Pro Tracks Area의 시간선 위에 리전이 놓이는 구조를 확인하는 상태" decoding="async" height="1640" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEjm98-2pF9HKpXz9P6A6G95xJJs47GzcXcSCfB33MJTtfR97zxrvnGB4Cwf_FJfMQY0r1CHVqQ8vkfB341rkJfVROuYRptFYIztwmZftb0GwS3e7GnciWZ9IvFjZTD_KmII9hFcHTo2Wck7OIfCmfP9NgaCMjd4WQa9xN3NxImlsrd5O0hjcGllXpiwCQ4p=s16000-rw" width="3000"/><figcaption>리전은 트랙 줄 위의 시간선에 놓이는 블록이므로 트랙과 리전의 위치 관계를 이 화면에서 구분합니다.</figcaption></figure>
+<h3 id="dawbear-section-9">6단계. Mixer를 열고 출력 흐름을 봅니다</h3><p><code>X</code> 키를 누르거나 Mixer 버튼을 클릭해 <strong>Mixer</strong>를 엽니다. 아래쪽에 Audio 1, Stereo Out, Master 같은 채널 스트립이 보이면 소리 흐름을 볼 준비가 된 것입니다.</p><p>Mixer에서 피아노가 있는 채널의 출력 이름을 찾으세요. 이 예시처럼 <strong>Stereo Out</strong>으로 보내고 있다면 피아노가 연주되는 마디에서 두 채널의 미터를 나란히 볼 수 있습니다.</p><figure><img alt="Logic Pro Mixer에서 Audio 1과 Stereo Out 채널 스트립의 출력 흐름을 확인하는 상태" decoding="async" height="1120" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEja2YE9r6Q65Qtd0wcQcgVliAk3eRHbRDzm0wVCu4cI4MqS9TL3D1YseEVLBqvHoTUJkMq1buq2cHIFqlKmpIvVskwWHDvDU1OWfGrtiT1qLU8yWVvxMG_xHacQtC1XWNsjJBOMYHYykjXn91H9iJzlHCpn7JDZrJmdeZkG3Pvq8EHy0Ml9djrJMsGFNs0l=s16000-rw" width="2500"/><figcaption>Mixer에서는 Audio 1 같은 트랙 소리가 Stereo Out으로 모이는 흐름을 볼 수 있습니다.</figcaption></figure>
+<h3 id="dawbear-section-10">7단계. Save와 Bounce를 다른 작업으로 구분합니다</h3><p><strong>File &gt; Save</strong>는 지금 작업 중인 Logic Pro 프로젝트를 다시 열 수 있게 저장하는 기능입니다. 작업을 이어서 수정하려면 Save가 필요합니다.</p><p><strong>File &gt; Bounce &gt; Project or Section</strong>은 완성된 소리를 WAV나 MP3 같은 오디오 파일로 내보내는 기능입니다. 이 단계에서는 실행하지 말고, Save와 Bounce가 서로 다른 메뉴라는 점만 확인합니다.</p><figure><img alt="Logic Pro File 메뉴에서 Save와 Bounce Project or Section 항목을 함께 확인하는 상태" decoding="async" height="1500" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEgx36ZKTtBe_n_H7TfCURou6hjyp_DIaiZEtB41Ia0rOZOxX3JxRqCTC1Lc8bYHVy_pYY4PcG7zuec9LUko1m_ukewijZm0WZXtyoQQw5b0k9KP4FW4ETW4Ml5h62i0dKKhos8iEexNhDXK-t7EXZ57UHYakVWFg8h8dAGhHb39H8vjPXLzBKxYwcmrNAf7=s16000-rw" width="1700"/><figcaption>Save는 프로젝트를 계속 수정할 수 있게 저장하는 기능이고, Bounce는 완성 파일로 내보내는 메뉴입니다.</figcaption></figure>
+<h3 id="dawbear-section-11">8단계. 다음 학습 순서를 정합니다</h3><p>Logic Pro가 처음이라면 <a href="/dawbear/2026/04/logic-pro_01028900592.html">기본 설정</a>, <a href="/dawbear/2026/04/logic-pro_30.html">화면 구성</a>, <a href="/dawbear/2026/05/logic-pro.html">새 프로젝트 만들기</a>, <a href="/dawbear/2026/05/logic-pro_1.html">트랙과 리전</a> 순서로 이어서 보면 됩니다.</p><p>지금 막힌 곳이 어디인가요? 피아노를 고르기 어렵다면 화면 구성으로, 연주가 엉뚱한 시점에 나오면 트랙과 리전으로, 출력 미터가 움직이는데도 무음이면 오디오 설정으로 가세요.</p>
+<h2 id="dawbear-section-12">첫 Logic Pro 세션 흐름을 설명할 수 있는 상태</h2>
+<div class="dawbear-table-wrap"><table class="lesson-table dawbear-readable-table"><thead><tr><th>점검 항목</th><th>정상 기준</th></tr></thead><tbody><tr><td>프로젝트</td><td>곡 작업 전체를 담는 Logic Pro 파일이라는 점을 설명할 수 있습니다.</td></tr><tr><td>트랙</td><td>Tracks Area를 가로지르는 수평 행이며, 녹음·루프·악기를 정리하는 단위라는 점을 구분할 수 있습니다.</td></tr><tr><td>리전</td><td>트랙 위에 놓이는 실제 연주나 녹음 조각이라는 점을 이해합니다.</td></tr><tr><td>Mixer</td><td>여러 트랙의 소리가 Stereo Out으로 모이는 창이라는 점을 확인합니다.</td></tr><tr><td>Bounce</td><td>프로젝트를 WAV나 MP3 파일로 내보내는 단계라는 점을 Save와 구분합니다.</td></tr></tbody></table></div>
+<h2 id="dawbear-section-13">Logic Pro 입문자가 자주 막히는 지점</h2>
+<div class="dawbear-table-wrap"><table class="lesson-table dawbear-readable-table"><thead><tr><th>막히는 지점</th><th>해결 방법</th></tr></thead><tbody><tr><td>처음부터 모든 버튼을 외우려 한다</td><td>프로젝트, 트랙, 리전, Mixer, Bounce 다섯 단어만 먼저 익힙니다.</td></tr><tr><td>Library와 Mixer가 헷갈린다</td><td>Library는 소리 선택, Mixer는 여러 트랙의 볼륨과 출력 흐름 확인으로 나눠 봅니다.</td></tr><tr><td>재생 버튼을 눌렀는데 소리가 없다</td><td>재생 헤드가 실제 연주가 들어 있는 마디를 지나가는지 보고, 비어 있다면 연습용 리전 하나부터 놓아 보세요.</td></tr><tr><td>Save와 Bounce를 같은 것으로 생각한다</td><td>Save는 수정 가능한 프로젝트 저장이고, Bounce는 들을 수 있는 오디오 파일 만들기입니다.</td></tr></tbody></table></div>
+<h2 id="dawbear-section-14">첫 세션 화면을 직접 설명해 보기</h2>
+<p>나중에 Bounce까지 익혔다면 네 마디를 저장한 뒤 첫 음을 한 옥타브 옮긴 사본을 만드세요. 원래 버전과 사본을 각각 Bounce해 두면 Logic Pro를 닫은 상태에서도 첫 음을 구별할 수 있겠죠. 내일 그 음을 다시 고치려면 어떤 파일을 열어야 할까요?</p>
+<h2 id="dawbear-section-15">다음 프로젝트에서 이어서 볼 강의</h2>
+<ul><li><a href="/dawbear/2026/04/logic-pro_01028900592.html">Logic Pro 설정: 설치 후 가장 먼저 해야 할 기본 설정</a>: Logic Pro 전체 개념을 본 뒤 설치 직후 오디오 장치와 프로젝트 기본값을 잡을 때 사용합니다.</li><li><a href="/dawbear/2026/04/logic-pro_30.html">Logic Pro 화면 구성 완전 정리: 초보자가 알아야 할 창과 버튼</a>: Logic Pro 전체 개념을 실제 화면 구성과 연결할 때 사용합니다.</li><li><a href="/dawbear/2026/05/logic-pro.html">Logic Pro 새 프로젝트 만드는 법: 템플릿부터 저장까지</a>: Logic Pro 전체 개념을 실제 첫 프로젝트로 연결할 때 사용합니다.</li><li><a href="/dawbear/2026/05/logic-pro_1.html">Logic Pro 트랙과 리전의 차이: 작업 구조 이해하기</a>: Logic Pro 전체 개념을 트랙과 리전 구조로 연결할 때 사용합니다.</li></ul>
+<h2 id="dawbear-section-16">처음에는 이 다섯 가지만 기억하세요</h2>
+<ul><li>Logic Pro는 녹음, MIDI, 편집, 믹싱, Bounce를 한 프로젝트 안에서 이어 가는 DAW입니다.</li><li>처음에는 프로젝트, 트랙, 리전, Mixer, Bounce 다섯 단어만 구분해도 화면이 덜 복잡합니다.</li><li>입문 다음 순서는 설정, 화면 구성, 새 프로젝트, 트랙과 리전 글로 이어가면 자연스럽습니다.</li></ul>
+<h2 id="dawbear-section-official-project-basics">Apple 공식 정의로 트랙과 리전 구분하기</h2>
+<p><a href="https://support.apple.com/guide/logicpro/lgcpe9cc47b2/mac">Apple Logic Pro User Guide: 프로젝트 기본 구조</a>는 Tracks Area를 가로지르는 수평 행을 트랙으로 정의합니다. 또한 Audio Region은 원본 오디오 파일을 참조하고, MIDI Region은 음표·컨트롤러·프로그램 변경 등의 MIDI 데이터를 담는다고 설명합니다. 따라서 트랙의 방향과 리전의 색상을 고정된 판별 기준으로 삼지 않고, 화면 구조와 담긴 데이터로 구분합니다.</p>
+<p>처음 프로젝트를 여는 경로는 <a href="https://support.apple.com/guide/logicpro/projects-lgcp3322d1eb/mac">Apple의 프로젝트 시작 안내</a>에서 확인할 수 있습니다. 빈 프로젝트에서 만든 트랙에는 아직 리전이 없으므로, Play를 눌러 소리가 나지 않는 것만으로 출력 고장이라고 판단하지 않습니다.</p>
+<p class="course-toc-link"><a href="/dawbear/p/logic-pro.html">Logic Pro 전체 강의 목차 보기</a></p>
+</div>
+<section id="dbx-lab-logic-beginner-two-file-choice"><h2 id="db-head-12">수정할 파일과 들려줄 파일 고르기</h2><ol><li>‘첫곡.logicx’와 ‘첫곡.wav’가 나란히 있다고 가정합니다. ‘후렴 피아노 한 음만 바꾸기’와 ‘휴대폰으로 곡 듣기’를 각각 어느 파일로 할지 먼저 골라 봅니다.</li><li>원래 MIDI 노트를 바꾸려면 프로젝트에서 피아노 트랙과 후렴 리전을 찾습니다. 휴대폰에서 완성된 반주와 피아노를 함께 들으려면 한 파일로 내보낸 WAV를 고릅니다.</li><li>피아노를 고치고 프로젝트만 저장했다면 앞서 만든 WAV에는 여전히 예전 음이 들어 있습니다. 바뀐 곡을 들려줄 때 필요한 메뉴가 Save인지 Bounce인지 화면에서 가리켜 봅니다. 지금은 실행하지 않아도 됩니다.</li></ol></section></div>
+<div class="pager"><a href="/dawbear/p/logic-pro.html"><small>전체 과정</small>Logic Pro 목차</a><a href="/dawbear/2026/04/logic-pro_30.html"><small>다음 강의 →</small>Logic Pro 화면 구성 완전 정리: 초보자가 알아야 할 창과 버튼</a></div>
+</article>
+<aside class="toc"><b>이 강의의 목차</b><nav><a href="#db-bars-logic-title">피아노 롤의 같은 음을 한 옥타브 옮겨 듣기</a><a href="#dawbear-p1-practice-title">4마디 MIDI를 내 트랙에서 재생하고 저장하기</a><a href="#dawbear-section-1">Logic Pro 전체 흐름을 이루는 다섯 요소</a><a href="#dawbear-section-2">Logic Pro 전체 흐름을 잡는 기준</a><a href="#dawbear-section-3">첫 Logic Pro 세션을 이해하는 순서</a><a href="#dawbear-section-12">첫 Logic Pro 세션 흐름을 설명할 수 있는 상태</a><a href="#dawbear-section-13">Logic Pro 입문자가 자주 막히는 지점</a><a href="#dawbear-section-14">첫 세션 화면을 직접 설명해 보기</a><a href="#dawbear-section-15">다음 프로젝트에서 이어서 볼 강의</a><a href="#dawbear-section-16">처음에는 이 다섯 가지만 기억하세요</a><a href="#dawbear-section-official-project-basics">Apple 공식 정의로 트랙과 리전 구분하기</a><a href="#db-head-12">수정할 파일과 들려줄 파일 고르기</a></nav>
+<a href="#top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"></path></svg>맨 위로</a></aside></div>
+</main>
+<footer class="foot"><div class="wrap"><div><a class="logo" href="/dawbear/"><img src="/dawbear/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/dawbear/p/blog-page.html">소개</a><a href="/dawbear/p/blog-page_31.html">문의</a><a href="/dawbear/p/blog-page_563.html">개인정보처리방침</a><a href="/dawbear/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
+<script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
+<script type="module" src="/dawbear/_astro/_...slug_.astro_astro_type_script_index_0_lang.DlVH31xc.js"></script>

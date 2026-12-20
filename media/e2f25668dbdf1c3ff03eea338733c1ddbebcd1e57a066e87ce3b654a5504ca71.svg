@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">Blend 숫자보다 transient와 sustain 증거</title>
+<desc id="desc">raw, compressed only, blended, level matched 네 상태에서 transient crest sustain room cymbal wash를 비교하는 병렬 컴프레션 감사표</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">Blend 숫자보다 transient와 sustain 증거</text>
+<text x="72.0" y="126.0" fill="#b8c7db" font-size="24" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">숫자보다 transient·sustain·room 증거</text>
+<line x1="72.0" y1="168.0" x2="1464.0" y2="168.0" stroke="#37506f" stroke-width="2"/>
+<rect x="70.0" y="215.0" width="332.5" height="146.7" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="3"/>
+<text x="90.0" y="250.0" fill="#22d3ee" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">01</text>
+<text x="236.2" y="293.3" fill="#f8fafc" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">RAW</text>
+<rect x="424.5" y="215.0" width="332.5" height="146.7" rx="22" fill="#111f35" stroke="#2dd4bf" stroke-width="3"/>
+<text x="444.5" y="250.0" fill="#2dd4bf" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">02</text>
+<text x="590.8" y="293.3" fill="#f8fafc" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">COMPRESSED ONLY</text>
+<rect x="779.0" y="215.0" width="332.5" height="146.7" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="3"/>
+<text x="799.0" y="250.0" fill="#fbbf24" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">03</text>
+<text x="945.2" y="293.3" fill="#f8fafc" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">BLEND</text>
+<rect x="1133.5" y="215.0" width="332.5" height="146.7" rx="22" fill="#111f35" stroke="#a78bfa" stroke-width="3"/>
+<text x="1153.5" y="250.0" fill="#a78bfa" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">04</text>
+<text x="1299.8" y="293.3" fill="#f8fafc" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">LEVEL-MATCH</text>
+<rect x="70.0" y="383.7" width="332.5" height="146.7" rx="22" fill="#111f35" stroke="#fb7185" stroke-width="3"/>
+<text x="90.0" y="418.7" fill="#fb7185" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">05</text>
+<text x="236.2" y="462.0" fill="#f8fafc" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">TRANSIENT</text>
+<rect x="424.5" y="383.7" width="332.5" height="146.7" rx="22" fill="#111f35" stroke="#4ade80" stroke-width="3"/>
+<text x="444.5" y="418.7" fill="#4ade80" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">06</text>
+<text x="590.8" y="462.0" fill="#f8fafc" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SUSTAIN</text>
+<rect x="779.0" y="383.7" width="332.5" height="146.7" rx="22" fill="#111f35" stroke="#b8c7db" stroke-width="3"/>
+<text x="799.0" y="418.7" fill="#b8c7db" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">07</text>
+<text x="945.2" y="462.0" fill="#f8fafc" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">ROOM</text>
+<rect x="1133.5" y="383.7" width="332.5" height="146.7" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="3"/>
+<text x="1153.5" y="418.7" fill="#22d3ee" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">08</text>
+<text x="1299.8" y="462.0" fill="#f8fafc" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">CYMBAL WASH</text>
+<rect x="70.0" y="552.3" width="332.5" height="146.7" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="3"/>
+<text x="90.0" y="587.3" fill="#fbbf24" font-size="17" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">09</text>
+<text x="236.2" y="630.7" fill="#f8fafc" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">KEEP / REVISE</text>
+<line x1="72.0" y1="738.0" x2="1464.0" y2="738.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="766.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">RAW · COMPRESSED ONLY · BLEND · LEVEL-MATCH · TRANSIENT · SUSTAIN · ROOM · CYMBAL WASH · KEEP / REVISE</text>
+
+</svg>

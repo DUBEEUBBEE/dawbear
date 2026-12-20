@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">-6.02 dB 거리 법칙의 사용 범위</title>
+<desc id="desc">자유음장 점음원 근사에서 거리 두 배에 마이너스 6.02데시벨이 성립하고 반사와 근접장에서는 보류하는 경계도</desc>
+<rect width="1600" height="900" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="52" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">-6.02 dB 거리 법칙의 사용 범위</text>
+<text x="72.0" y="122.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">free-field point-source approximation 바깥에서는 측정</text>
+<line x1="72.0" y1="170.0" x2="1528.0" y2="170.0" stroke="#37506f" stroke-width="2"/>
+<rect x="80.0" y="225.0" width="1440.0" height="500.0" rx="24" fill="#111f35" stroke="#37506f" stroke-width="2"/>
+<circle cx="250.0" cy="485.0" r="34.0" fill="#fbbf24" stroke="#fbbf24" stroke-width="3"/>
+<text x="250.0" y="560.0" fill="#fbbf24" font-size="20" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">POINT SOURCE</text>
+<path d="M 250.0 365.0 A 120.0 120.0 0 0 1 250.0 605.0" fill="none" stroke="#22d3ee" stroke-width="4" stroke-dasharray="12 10"/>
+<path d="M 250.0 245.0 A 240.0 240.0 0 0 1 250.0 725.0" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-dasharray="12 10"/>
+<path d="M 250.0 125.0 A 360.0 360.0 0 0 1 250.0 845.0" fill="none" stroke="#a78bfa" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="730.0" y="315.0" fill="#22d3ee" font-size="38" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">ΔL = 20log10(r1/r2)</text>
+<text x="730.0" y="387.0" fill="#4ade80" font-size="32" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">r2 = 2r1  →  -6.0206 dB</text>
+<rect x="730.0" y="475.0" width="770.0" height="58.0" rx="16" fill="#172945" stroke="#fb7185" stroke-width="2"/>
+<text x="754.0" y="514.0" fill="#fb7185" font-size="22" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">HOLD · REFLECTION</text>
+<rect x="730.0" y="545.0" width="770.0" height="58.0" rx="16" fill="#172945" stroke="#fb7185" stroke-width="2"/>
+<text x="754.0" y="584.0" fill="#fb7185" font-size="22" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">HOLD · NEAR FIELD</text>
+<rect x="730.0" y="615.0" width="770.0" height="58.0" rx="16" fill="#172945" stroke="#fb7185" stroke-width="2"/>
+<text x="754.0" y="654.0" fill="#fb7185" font-size="22" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">HOLD · EXTENDED SOURCE</text>
+<text x="104.0" y="663.0" fill="#b8c7db" font-size="20" font-weight="700" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">FREE FIELD + POINT SOURCE만 수식 적용</text>
+<text x="104.0" y="694.0" fill="#b8c7db" font-size="20" font-weight="700" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">그 밖의 조건은 HOLD 후 실제 측정</text>
+<line x1="72.0" y1="780.0" x2="1528.0" y2="780.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="810.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">ΔL=20log10(r1/r2) · FREE FIELD · POINT SOURCE · 2r ≈ -6.02 dB · REFLECTION · NEAR FIELD · EXTENDED SOURCE</text>
+
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">공기 파열음과 구조 전달 진동의 서로 다른 경로</title>
+<desc id="desc">입에서 공기로 오는 파열음과 바닥 책상 스탠드를 타는 구조 진동이 팝 필터와 쇼크 마운트로 갈라지는 경로도</desc>
+<rect width="1600" height="900" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="52" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">공기 파열음과 구조 전달 진동의 서로 다른 경로</text>
+<text x="72.0" y="122.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">공기 경로와 기계 경로는 서로 다른 액세서리가 담당</text>
+<line x1="72.0" y1="170.0" x2="1528.0" y2="170.0" stroke="#37506f" stroke-width="2"/>
+<rect x="75.0" y="235.0" width="707.0" height="420.0" rx="26" fill="#111f35" stroke="#22d3ee" stroke-width="4"/>
+<text x="105.0" y="293.0" fill="#22d3ee" font-size="28" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">공기 파열음</text>
+<rect x="105.0" y="385.0" width="203.7" height="105.0" rx="16" fill="#172945" stroke="#37506f" stroke-width="2"/>
+<text x="206.8" y="433.0" fill="#f8fafc" font-size="18" font-weight="500" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">MOUTH BURST</text>
+<line x1="308.7" y1="437.0" x2="326.7" y2="437.0" stroke="#22d3ee" stroke-width="4"/>
+<rect x="326.7" y="385.0" width="203.7" height="105.0" rx="16" fill="#172945" stroke="#37506f" stroke-width="2"/>
+<text x="428.5" y="433.0" fill="#f8fafc" font-size="18" font-weight="500" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">POP FILTER</text>
+<line x1="530.3" y1="437.0" x2="548.3" y2="437.0" stroke="#22d3ee" stroke-width="4"/>
+<rect x="548.3" y="385.0" width="203.7" height="105.0" rx="16" fill="#172945" stroke="#37506f" stroke-width="2"/>
+<text x="650.2" y="433.0" fill="#f8fafc" font-size="18" font-weight="500" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">CAPSULE</text>
+<text x="105.0" y="599.0" fill="#b8c7db" font-size="21" font-weight="700" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">별도 source action으로 재현</text>
+<rect x="818.0" y="235.0" width="707.0" height="420.0" rx="26" fill="#111f35" stroke="#fbbf24" stroke-width="4"/>
+<text x="848.0" y="293.0" fill="#fbbf24" font-size="28" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">구조 진동</text>
+<rect x="848.0" y="385.0" width="148.2" height="105.0" rx="16" fill="#172945" stroke="#37506f" stroke-width="2"/>
+<text x="922.1" y="433.0" fill="#f8fafc" font-size="18" font-weight="500" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">FLOOR /</text>
+<text x="922.1" y="457.3" fill="#f8fafc" font-size="18" font-weight="500" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">DESK</text>
+<line x1="996.2" y1="437.0" x2="1014.2" y2="437.0" stroke="#fbbf24" stroke-width="4"/>
+<rect x="1014.2" y="385.0" width="148.2" height="105.0" rx="16" fill="#172945" stroke="#37506f" stroke-width="2"/>
+<text x="1088.4" y="433.0" fill="#f8fafc" font-size="18" font-weight="500" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">STAND</text>
+<line x1="1162.5" y1="437.0" x2="1180.5" y2="437.0" stroke="#fbbf24" stroke-width="4"/>
+<rect x="1180.5" y="385.0" width="148.2" height="105.0" rx="16" fill="#172945" stroke="#37506f" stroke-width="2"/>
+<text x="1254.6" y="433.0" fill="#f8fafc" font-size="18" font-weight="500" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SHOCK MOUNT</text>
+<line x1="1328.8" y1="437.0" x2="1346.8" y2="437.0" stroke="#fbbf24" stroke-width="4"/>
+<rect x="1346.8" y="385.0" width="148.2" height="105.0" rx="16" fill="#172945" stroke="#37506f" stroke-width="2"/>
+<text x="1420.9" y="433.0" fill="#f8fafc" font-size="18" font-weight="500" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">MIC BODY</text>
+<text x="848.0" y="599.0" fill="#b8c7db" font-size="21" font-weight="700" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">별도 source action으로 재현</text>
+<text x="800.0" y="690.0" fill="#fb7185" font-size="26" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">두 경로 밖: 전기적 험 · 방 반사음</text>
+<line x1="72.0" y1="780.0" x2="1528.0" y2="780.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="810.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">공기 파열음 · POP FILTER · CAPSULE · 구조 진동 · SHOCK MOUNT · ELECTRICAL HUM · ROOM REFLECTION</text>
+
+</svg>

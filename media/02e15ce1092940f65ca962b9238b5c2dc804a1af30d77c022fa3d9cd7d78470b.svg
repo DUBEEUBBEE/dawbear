@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#081426"/>
+<text x="72" y="96.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="58" font-weight="700">HPF·pad 삽입 위치와 과부하 진단</text>
+<text x="72" y="140.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="400">스위치는 자기 앞에서 이미 생긴 distortion을 되돌리지 못합니다</text>
+<rect x="45" y="255" width="280" height="400" rx="22" fill="#10233b" stroke="#ff6b6b" stroke-width="3"/>
+<circle cx="88" cy="298" r="25" fill="#ff6b6b"/>
+<text x="83.5" y="307.0" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="24" font-weight="700">1</text>
+<text x="129" y="305.0" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="700">CAPSULE</text>
+<text x="73" y="355.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="400">air/plosive</text>
+<text x="73" y="384.48" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="400">capsule overload</text>
+<polyline points="328,455 352,455" fill="none" stroke="#ff6b6b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="352,455 338.35960764704794,463.36299566289057 338.35960764704794,446.63700433710943" fill="#ff6b6b"/>
+<rect x="355" y="255" width="280" height="400" rx="22" fill="#10233b" stroke="#38d6d0" stroke-width="3"/>
+<circle cx="398" cy="298" r="25" fill="#38d6d0"/>
+<text x="391.5" y="307.0" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="24" font-weight="700">2</text>
+<text x="439" y="305.0" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="700">MIC</text>
+<text x="439" y="340.0" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="700">ELECTRONICS</text>
+<text x="383" y="355.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="400">mic pad / mic HPF</text>
+<text x="383" y="384.48" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="400">정확한 위치는 모델별</text>
+<polyline points="638,455 662,455" fill="none" stroke="#38d6d0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="662,455 648.3596076470479,463.36299566289057 648.3596076470479,446.63700433710943" fill="#38d6d0"/>
+<rect x="665" y="255" width="280" height="400" rx="22" fill="#10233b" stroke="#ffad42" stroke-width="3"/>
+<circle cx="708" cy="298" r="25" fill="#ffad42"/>
+<text x="701.5" y="307.0" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="24" font-weight="700">3</text>
+<text x="749" y="305.0" fill="#ffad42" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="700">PREAMP</text>
+<text x="693" y="355.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="400">interface pad</text>
+<text x="693" y="384.48" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="400">gain / overload</text>
+<polyline points="948,455 972,455" fill="none" stroke="#ffad42" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="972,455 958.3596076470479,463.36299566289057 958.3596076470479,446.63700433710943" fill="#ffad42"/>
+<rect x="975" y="255" width="280" height="400" rx="22" fill="#10233b" stroke="#c597ff" stroke-width="3"/>
+<circle cx="1018" cy="298" r="25" fill="#c597ff"/>
+<text x="1011.5" y="307.0" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="24" font-weight="700">4</text>
+<text x="1059" y="305.0" fill="#c597ff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="700">ADC</text>
+<text x="1003" y="355.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="400">converter clipping</text>
+<polyline points="1258,455 1282,455" fill="none" stroke="#c597ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1282,455 1268.3596076470478,463.36299566289057 1268.3596076470478,446.63700433710943" fill="#c597ff"/>
+<rect x="1285" y="255" width="280" height="400" rx="22" fill="#10233b" stroke="#73df9b" stroke-width="3"/>
+<circle cx="1328" cy="298" r="25" fill="#73df9b"/>
+<text x="1322.0" y="307.0" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="24" font-weight="700">5</text>
+<text x="1369" y="305.0" fill="#73df9b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="700">DAW</text>
+<text x="1313" y="355.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="400">post-ADC HPF</text>
+<rect x="55" y="675" width="1490" height="205" rx="22" fill="#142c47" stroke="#ff6b6b" stroke-width="3"/>
+<text x="85" y="724.0" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="29" font-weight="700">FAIL-CLOSED</text>
+<text x="270" y="720.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">스위치 앞에서 이미 발생한 손상은 뒤의 필터·감쇠로 복원할 수 없음</text>
+<text x="85" y="782.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="400">• mic pad: 삽입 위치를 모르면 capsule overload 방지를 선언하지 않음</text>
+<text x="85" y="827.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="400">• DAW HPF: post-ADC — preamp overload·ADC clipping을 없애지 못함</text>
+<text x="85" y="872.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="400">• cutoff·slope·Q·phase와 잘려 녹음된 정보를 함께 기록</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc" data-alt-exact="WAV·AIFF container와 common PCM, lossy MP3 delivery, 보존된 작업 master의 관계" data-caption-exact="WAV와 AIFF는 payload를 확인하고, MP3는 전달 사본으로만 사용합니다. lossy 파일이 PCM 작업 원본을 대체하지 않습니다." data-post-id="5536573586952295952" data-figure-index="3">
+<style>
+      text{font-family:'Apple SD Gothic Neo','Noto Sans KR','Arial',sans-serif;fill:#f8fafc}
+      .title{font-size:44px;font-weight:800;letter-spacing:-.4px}.subtitle{font-size:24px;fill:#b8c7d9}
+      .heading{font-size:28px;font-weight:760}.body{font-size:22px}.small{font-size:19px;fill:#b8c7d9}
+      .formula{font-size:30px;font-weight:760}.strong{font-weight:800}.section{font-size:20px;font-weight:800;letter-spacing:.8px}
+      .m-title{font-size:56px;font-weight:800;letter-spacing:-.6px}.m-subtitle{font-size:48px;fill:#b8c7d9}
+      .m-heading{font-size:48px;font-weight:780}.m-body{font-size:48px}.m-section{font-size:48px;font-weight:800}
+    </style>
+<defs>
+<marker id="cyanArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#38d6e7"/></marker>
+<marker id="redArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fb7185"/></marker>
+<marker id="amberArrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#fbbf24"/></marker>
+</defs>
+
+<rect width="1536" height="864" fill="#06111f"/>
+<path d="M0 0 H1536 V12 H0 Z" fill="#38d6e7"/>
+<title id="title">PCM master 유지 · MP3 delivery</title>
+<desc id="desc">WAV·AIFF container와 common PCM, lossy MP3 delivery, 보존된 작업 master의 관계</desc>
+<text x="48" y="58" class="title" text-anchor="start">PCM master 유지 · MP3 delivery</text>
+<text x="48" y="100" class="subtitle" text-anchor="start">payload를 확인하고 MP3가 PCM 작업 원본을 대체하지 않게 합니다.</text>
+
+<rect x="80" y="152" width="1376" height="150" rx="18" fill="#0d1d30" stroke="#60a5fa" stroke-width="3"/>
+<g data-exact="WAV/AIFF container"><text x="768" y="192" class="heading" text-anchor="middle">WAV/AIFF container</text></g>
+<g data-exact="common linear PCM"><text x="768" y="230" class="body" text-anchor="middle">common linear PCM</text></g>
+<g data-exact="inspect format tag"><text x="768" y="257" class="body" text-anchor="middle">inspect format tag</text></g>
+<rect x="120" y="362" width="560" height="190" rx="18" fill="#0d1d30" stroke="#4ade80" stroke-width="3"/>
+<g data-exact="PCM master retained"><text x="400" y="402" class="heading" text-anchor="middle">PCM master retained</text></g>
+<g data-exact="immutable working source"><text x="400" y="440" class="body" text-anchor="middle">immutable working source</text></g>
+<line x1="680" y1="456" x2="850" y2="456" stroke="#38d6e7" stroke-width="6" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<rect x="856" y="362" width="560" height="190" rx="18" fill="#0d1d30" stroke="#c084fc" stroke-width="3"/>
+<g data-exact="MP3 lossy"><text x="1136" y="402" class="heading" text-anchor="middle">MP3 lossy</text></g>
+<g data-exact="encode → decoded QC"><text x="1136" y="440" class="body" text-anchor="middle">encode → decoded QC</text></g>
+<g data-exact="bitrate ≠ bit depth"><text x="1136" y="467" class="body" text-anchor="middle">bitrate ≠ bit depth</text></g>
+<line x1="1120" y1="570" x2="420" y2="570" stroke="#fb7185" stroke-width="7" stroke-linecap="round" stroke-dasharray="14 10" marker-end="url(#redArrow)"/>
+<text x="768" y="592" class="small" text-anchor="middle">lossy delivery는 PCM working master를 대체하지 않음</text>
+<text x="48" y="623" class="section" text-anchor="start">측정 조건</text>
+<rect x="40" y="640" width="1456" height="76" rx="16" fill="#0d1d30" stroke="#40566f" stroke-width="2"/>
+<g data-exact="same source"><text x="60" y="674" class="body" text-anchor="start">same source</text></g>
+<g data-exact="codec verified"><text x="545.333" y="674" class="body" text-anchor="start">codec verified</text></g>
+<g data-exact="decoded delivery QC"><text x="1030.67" y="674" class="body" text-anchor="start">decoded delivery QC</text></g>
+<text x="48" y="750" class="section" text-anchor="start">이렇게 단정하지 않기</text>
+<rect x="40" y="767" width="1456" height="66" rx="16" fill="#26151e" stroke="#fb7185" stroke-width="3"/>
+<g data-exact="WAV/AIFF always lossless"><text x="60" y="802" class="body" text-anchor="start">WAV/AIFF always lossless</text></g>
+<g data-exact="MP3 work original"><text x="424" y="802" class="body" text-anchor="start">MP3 work original</text></g>
+<g data-exact="MP3 decode restores source"><text x="788" y="802" class="body" text-anchor="start">MP3 decode restores source</text></g>
+<g data-exact="320 kbps equals 24-bit PCM"><text x="1152" y="802" class="body" text-anchor="start">320 kbps equals 24-bit PCM</text></g>
+
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#081426"/>
+<text x="72" y="96.0" fill="#f7fbff" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="58" font-weight="700">킥 인·포트·아웃 위치 지도</text>
+<text x="72" y="140.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="28" font-weight="400">beater head / port / resonant head · air blast와 충돌 안전선</text>
+<rect x="55" y="295" width="1490" height="390" rx="28" fill="#142c47" stroke="#29435f" stroke-width="3"/>
+<polyline points="260,345 260,635" fill="none" stroke="#ff6b6b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="190.5" y="288.625" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">BEATER HEAD</text>
+<polyline points="1120,345 1120,635" fill="none" stroke="#38d6d0" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1034.0" y="288.625" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="23" font-weight="700">RESONANT HEAD</text>
+<circle cx="1120" cy="490" r="70" fill="#081426" stroke="#ffad42" stroke-width="8"/>
+<text x="1094.0" y="498.25" fill="#ffad42" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">PORT</text>
+<circle cx="430" cy="490" r="20" fill="#ff6b6b"/>
+<text x="397.0" y="553.25" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">KICK IN</text>
+<circle cx="990" cy="490" r="20" fill="#ffad42"/>
+<text x="964.0" y="553.25" fill="#ffad42" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">PORT</text>
+<circle cx="1325" cy="490" r="20" fill="#38d6d0"/>
+<text x="1281.0" y="553.25" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">KICK OUT</text>
+<polyline points="1000,405 870,405" fill="none" stroke="#ff6b6b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="870,405 887.0504904411902,394.54625542138683 887.0504904411902,415.45374457861317" fill="#ff6b6b"/>
+<text x="776.0" y="365.0" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="700">공기 분출</text>
+<text x="768.0" y="390.0" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="700">중앙 피하기</text>
+<rect x="55" y="725" width="445" height="155" rx="22" fill="#10233b" stroke="#ff6b6b" stroke-width="3"/>
+<circle cx="95" cy="765" r="23" fill="#ff6b6b"/>
+<text x="91.0" y="773.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">1</text>
+<text x="133" y="770.0" fill="#ff6b6b" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">KICK IN</text>
+<text x="82" y="817.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">inside · near beater head</text>
+<text x="82" y="844.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">attack / click</text>
+<text x="82" y="871.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">keep clear of beater + stand</text>
+<rect x="565" y="725" width="445" height="155" rx="22" fill="#10233b" stroke="#ffad42" stroke-width="3"/>
+<circle cx="605" cy="765" r="23" fill="#ffad42"/>
+<text x="599.0" y="773.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">2</text>
+<text x="643" y="770.0" fill="#ffad42" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">PORT</text>
+<text x="592" y="817.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">at port boundary</text>
+<text x="592" y="844.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">attack + body</text>
+<text x="592" y="871.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">중앙 피하기 air blast</text>
+<rect x="1075" y="725" width="445" height="155" rx="22" fill="#10233b" stroke="#38d6d0" stroke-width="3"/>
+<circle cx="1115" cy="765" r="23" fill="#38d6d0"/>
+<text x="1109.0" y="773.25" fill="#081426" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="22" font-weight="700">3</text>
+<text x="1153" y="770.0" fill="#38d6d0" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="25" font-weight="700">KICK OUT</text>
+<text x="1102" y="817.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">outside resonant head</text>
+<text x="1102" y="844.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">low body + air</text>
+<text x="1102" y="871.0" fill="#b8c8dc" font-family="Apple SD Gothic Neo, Arial, sans-serif" font-size="20" font-weight="400">log capsule distance</text>
+</svg>

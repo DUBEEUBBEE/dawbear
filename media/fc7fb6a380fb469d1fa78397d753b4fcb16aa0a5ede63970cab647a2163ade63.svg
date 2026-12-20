@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">Logic automation mode의 기록 범위</title>
+<desc id="desc">Read는 재생, Touch는 놓으면 기존 곡선 복귀, Latch는 놓은 뒤 새 값 유지, Write는 재생 헤드가 지나며 기존 자동화를 덮는 차이를 나타낸 안전표</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#b8c7db"/></marker></defs>
+<rect width="1536" height="864" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="50" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">Logic automation mode의 기록 범위</text>
+<text x="72.0" y="126.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">재생·복귀·지속·덮어쓰기 범위를 분리</text>
+<line x1="72.0" y1="168.0" x2="1464.0" y2="168.0" stroke="#37506f" stroke-width="2"/>
+<rect x="70.0" y="225.0" width="332.5" height="335.0" rx="22" fill="#111f35" stroke="#22d3ee" stroke-width="4"/>
+<text x="236.2" y="295.0" fill="#22d3ee" font-size="28" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">01</text>
+<text x="236.2" y="422.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">READ PLAYBACK</text>
+<rect x="424.5" y="225.0" width="332.5" height="335.0" rx="22" fill="#111f35" stroke="#2dd4bf" stroke-width="4"/>
+<text x="590.8" y="295.0" fill="#2dd4bf" font-size="28" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">02</text>
+<text x="590.8" y="422.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">TOUCH RETURNS</text>
+<rect x="779.0" y="225.0" width="332.5" height="335.0" rx="22" fill="#111f35" stroke="#fbbf24" stroke-width="4"/>
+<text x="945.2" y="295.0" fill="#fbbf24" font-size="28" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">03</text>
+<text x="945.2" y="422.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">LATCH HOLDS</text>
+<rect x="1133.5" y="225.0" width="332.5" height="335.0" rx="22" fill="#111f35" stroke="#a78bfa" stroke-width="4"/>
+<text x="1299.8" y="295.0" fill="#a78bfa" font-size="28" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">04</text>
+<text x="1299.8" y="422.5" fill="#f8fafc" font-size="23" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">WRITE OVERWRITES</text>
+<rect x="70.0" y="584.0" width="1396.0" height="105.0" rx="22" fill="#172945" stroke="#4ade80" stroke-width="3"/>
+<text x="768.0" y="645.0" fill="#4ade80" font-size="22" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">SHORT RANGE · BACK TO READ</text>
+<line x1="72.0" y1="738.0" x2="1464.0" y2="738.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="766.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">READ PLAYBACK · TOUCH RETURNS · LATCH HOLDS · WRITE OVERWRITES · SHORT RANGE · BACK TO READ</text>
+
+</svg>

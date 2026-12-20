@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img">
+<title data-alt-exact="3×3 결과에서 공통 문제와 한 위치 문제를 갈라 반복 측정까지 이어지는 저음 진단 트리">3×3 결과에서 공통 문제와 한 위치 문제를 갈라 반복 측정까지 이어지는 저음 진단 트리</title>
+<desc data-caption-exact="진단 트리는 측정 반복과 깊은 null 보호를 통과해야 다음 단계로 갑니다. 처리와 EQ는 마지막 검토 항목입니다.">진단 트리는 측정 반복과 깊은 null 보호를 통과해야 다음 단계로 갑니다. 처리와 EQ는 마지막 검토 항목입니다.</desc>
+
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06111f"/><stop offset="1" stop-color="#172554"/></linearGradient>
+<marker id="cyanArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#67e8f9"/></marker>
+<marker id="amberArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fbbf24"/></marker>
+<marker id="redArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#fb7185"/></marker>
+<style>
+text{font-family:"Apple SD Gothic Neo","Noto Sans KR",sans-serif}.title{font-size:42px;font-weight:850;fill:#f8fafc}.subtitle{font-size:19px;font-weight:650;fill:#bae6fd}.panel-title{font-size:23px;font-weight:850;fill:#f8fafc}.label{font-size:19px;font-weight:750;fill:#e2e8f0}.small{font-size:20px;font-weight:650;fill:#cbd5e1}.tiny{font-size:18px;font-weight:650;fill:#cbd5e1}.micro{font-size:18px;font-weight:650;fill:#cbd5e1}.accent{font-size:19px;font-weight:850;fill:#a5f3fc}.amber{font-size:18px;font-weight:850;fill:#fde68a}.danger{font-size:18px;font-weight:850;fill:#fecaca}.dark{font-size:18px;font-weight:900;fill:#0f172a}.mobile-title{font-size:38px;font-weight:850;fill:#f8fafc}.mobile-subtitle{font-size:21px;font-weight:650;fill:#bae6fd}.mobile-panel{font-size:26px;font-weight:850;fill:#f8fafc}.mobile-label{font-size:22px;font-weight:750;fill:#e2e8f0}.mobile-small{font-size:19px;font-weight:650;fill:#cbd5e1}.mobile-tiny{font-size:17px;font-weight:650;fill:#cbd5e1}.mobile-micro{font-size:18px;font-weight:650;fill:#cbd5e1}.mobile-accent{font-size:23px;font-weight:850;fill:#a5f3fc}.mobile-danger{font-size:21px;font-weight:850;fill:#fecaca}.mobile-dark{font-size:20px;font-weight:900;fill:#0f172a}
+</style></defs>
+<rect width="1536" height="864" fill="url(#bg)"/>
+<rect x="28" y="28" width="1480" height="808" rx="28" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="58" y="82" class="title" text-anchor="start">3×3에서 증거 게이트까지</text>
+<text x="58" y="116" class="subtitle" text-anchor="start">공통/한 위치 후보를 반복 측정으로 합친 뒤 null·peak·처리 증거를 나눕니다.</text>
+
+<rect x="46" y="145" width="1444" height="395" rx="20" fill="#071d30" stroke="#38bdf8" stroke-width="2"/>
+<rect x="64" y="151" width="1408" height="35" rx="12" fill="#172033" stroke="#a78bfa" stroke-width="2"/>
+<text x="768" y="175" class="small" text-anchor="middle">ROOM HUB → 저주파 peak·null → 원인 분리</text>
+<rect x="650" y="198" width="236" height="50" rx="13" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="768" y="230" class="panel-title" text-anchor="middle" data-exact="3×3 먼저">3×3 먼저</text>
+<line x1="768" y1="248" x2="420" y2="285" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<line x1="768" y1="248" x2="1116" y2="285" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<rect x="214" y="285" width="412" height="68" rx="14" fill="#164e46" stroke="#34d399" stroke-width="2"/>
+<text x="420" y="326" class="label" text-anchor="middle" data-exact="공통 문제">공통 문제 후보</text>
+<text x="420" y="347" class="tiny" text-anchor="middle">source·channel·symmetry·port</text>
+<rect x="910" y="285" width="412" height="68" rx="14" fill="#32275c" stroke="#a78bfa" stroke-width="2"/>
+<text x="1116" y="326" class="label" text-anchor="middle" data-exact="한 위치 문제">한 위치 문제 후보</text>
+<text x="1116" y="347" class="tiny" text-anchor="middle">listener move · SBIR distance</text>
+<line x1="420" y1="353" x2="768" y2="385" stroke="#64748b" stroke-width="3" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<line x1="1116" y1="353" x2="768" y2="385" stroke="#64748b" stroke-width="3" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<rect x="630" y="375" width="276" height="50" rx="13" fill="#17324d" stroke="#60a5fa" stroke-width="2"/>
+<text x="768" y="407" class="label" text-anchor="middle" data-exact="반복 측정">반복 측정</text>
+<line x1="768" y1="425" x2="420" y2="454" stroke="#fb7185" stroke-width="3" stroke-linecap="round" marker-end="url(#redArrow)"/>
+<line x1="768" y1="425" x2="1116" y2="454" stroke="#34d399" stroke-width="3" stroke-linecap="round" marker-end="url(#cyanArrow)"/>
+<line x1="1230" y1="469" x2="1260" y2="469" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" marker-end="url(#amberArrow)"/>
+<rect x="190" y="450" width="460" height="38" rx="12" fill="#4a1d24" stroke="#fb7185" stroke-width="2"/>
+<text x="420" y="475" class="danger" text-anchor="middle" data-exact="deep null boost 금지">deep null boost 금지</text>
+<rect x="840" y="450" width="390" height="38" rx="12" fill="#143a33" stroke="#34d399" stroke-width="2"/>
+<text x="1035" y="475" class="accent" text-anchor="middle" data-exact="stable peak만 후속 EQ 검토">stable peak만 후속 EQ 검토</text>
+<rect x="1260" y="450" width="202" height="38" rx="12" fill="#3b2e12" stroke="#fbbf24" stroke-width="2"/>
+<text x="1361" y="475" class="small" text-anchor="middle" data-exact="처리 전후 증거">처리 전후 증거</text>
+<rect x="64" y="495" width="1408" height="39" rx="13" fill="#3a1f24" stroke="#fb7185" stroke-width="2"/>
+<text x="768" y="520" class="danger" text-anchor="middle" data-exact="dBFS ≠ SPL">dBFS ≠ SPL  ·  lowest usable-SNR  ·  휴식/누적 A-weighted exposure  ·  증상/distortion/rattle/limiter 즉시 중단</text>
+<rect x="46" y="552" width="900" height="266" rx="20" fill="#0b2338" stroke="#38bdf8" stroke-width="2"/>
+<text x="72" y="587" class="panel-title" text-anchor="start">측정 조건 · 기록할 조건</text>
+<rect x="962" y="552" width="528" height="266" rx="20" fill="#3a1f24" stroke="#f87171" stroke-width="2"/>
+<text x="988" y="587" class="panel-title" text-anchor="start">오해 방지 · 금지 문구</text>
+<g data-exact="same measurement chain"><text x="72" y="622" class="small" text-anchor="start">• same measurement chain</text></g>
+<g data-exact="repeat run"><text x="72" y="658" class="small" text-anchor="start">• repeat run</text></g>
+<g data-exact="manufacturer port guidance"><text x="72" y="694" class="small" text-anchor="start">• manufacturer port guidance</text></g>
+<g data-exact="EQ 먼저"><text x="988" y="622" class="tiny" text-anchor="start">× EQ 먼저</text></g>
+<g data-exact="deep null boost"><text x="1235" y="622" class="tiny" text-anchor="start">× deep null boost</text></g>
+<g data-exact="원인 없이 bass trap"><text x="988" y="686" class="tiny" text-anchor="start">× 원인 없이 bass trap</text></g>
+<g data-exact="3×3 생략"><text x="1235" y="686" class="tiny" text-anchor="start">× 3×3 생략</text></g>
+<g data-exact="한 번에 복수 변경"><text x="988" y="750" class="tiny" text-anchor="start">× 한 번에 복수 변경</text></g>
+
+</svg>

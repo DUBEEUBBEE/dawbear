@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">null 방향을 실제 방에 대입하는 검증 지도</title>
+<desc id="desc">보컬은 정면, 소음원은 주파수별 null 후보, 후면 소스는 rear lobe에 놓고 비교하는 마이크 배치 지도</desc>
+<rect width="1600" height="900" fill="#07111f"/>
+<text x="72.0" y="72.0" fill="#f8fafc" font-size="52" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">null 방향을 실제 방에 대입하는 검증 지도</text>
+<text x="72.0" y="122.0" fill="#b8c7db" font-size="25" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">capsule center와 angle을 고정하고 실제 테이크로 확인</text>
+<line x1="72.0" y1="170.0" x2="1528.0" y2="170.0" stroke="#37506f" stroke-width="2"/>
+<rect x="75.0" y="220.0" width="1450.0" height="525.0" rx="24" fill="#111f35" stroke="#37506f" stroke-width="2"/>
+<circle cx="800.0" cy="490.0" r="58.0" fill="#172945" stroke="#22d3ee" stroke-width="4"/>
+<text x="800.0" y="498.0" fill="#22d3ee" font-size="24" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">MIC</text>
+<line x1="800.0" y1="490.0" x2="800.0" y2="270.0" stroke="#4ade80" stroke-width="5"/>
+<text x="800.0" y="252.0" fill="#4ade80" font-size="24" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">VOICE 0°</text>
+<line x1="800.0" y1="490.0" x2="1006.7" y2="565.2" stroke="#fbbf24" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="1006.7" cy="565.2" r="26.0" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+<text x="1006.7" y="620.2" fill="#fbbf24" font-size="19" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">110°</text>
+<line x1="800.0" y1="490.0" x2="980.2" y2="616.2" stroke="#22d3ee" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="980.2" cy="616.2" r="26.0" fill="#22d3ee" stroke="#22d3ee" stroke-width="2"/>
+<text x="980.2" y="671.2" fill="#22d3ee" font-size="19" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">125°</text>
+<line x1="800.0" y1="490.0" x2="800.0" y2="710.0" stroke="#fb7185" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="800.0" cy="710.0" r="26.0" fill="#fb7185" stroke="#fb7185" stroke-width="2"/>
+<text x="800.0" y="765.0" fill="#fb7185" font-size="19" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">180°</text>
+<line x1="800.0" y1="490.0" x2="910.0" y2="299.5" stroke="#a78bfa" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="910.0" cy="299.5" r="26.0" fill="#a78bfa" stroke="#a78bfa" stroke-width="2"/>
+<text x="910.0" y="354.5" fill="#a78bfa" font-size="19" font-weight="800" text-anchor="middle" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">30°</text>
+<text x="107.0" y="275.0" fill="#fbbf24" font-size="25" font-weight="800" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">NULL CANDIDATE ≠ 180° REAR</text>
+<text x="107.0" y="690.0" fill="#b8c7db" font-size="22" font-weight="600" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">125 Hz · 1 kHz · 8 kHz 각각 ±10° 회전 확인</text>
+<line x1="72.0" y1="780.0" x2="1528.0" y2="780.0" stroke="#37506f" stroke-width="2"/>
+<text x="72.0" y="810.0" fill="#b8c7db" font-size="17" font-weight="500" text-anchor="start" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">VOICE 0° · NOISE NULL CANDIDATE · REAR LOBE · 125 Hz · 1 kHz · 8 kHz · ROTATE ±10°</text>
+
+</svg>
