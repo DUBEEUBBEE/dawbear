@@ -60,7 +60,7 @@
 <p>외부 오디오 인터페이스의 입력은 Audio Track의 Input Type chooser에서 Ext. In을 선택합니다. Input Channel chooser에는 사용 가능한 개별 입력 채널이 나타나며, 각 항목의 미터는 신호 존재와 과부하를 식별하는 데 도움을 줍니다.</p>
 <p>마이크 하나로 녹음할 때는 Audio From에서 단자 번호 하나를 고르세요. 예를 들어 1은 한 채널이고 1/2는 두 채널을 한 쌍으로 받습니다. 첫 번째 단자에 마이크 하나만 연결하고 1/2를 고르면 한쪽에만 소리가 담길 수 있습니다.</p>
 <p>목록에 1/2는 있는데 1이 따로 보이지 않나요? 오디오 설정의 Input Config를 열고 모노 입력 1이 활성화돼 있는지 확인하세요. 설정을 닫고 트랙의 입력 목록을 다시 펼쳐 봅니다.</p>
-<figure><img alt="Ableton Live Vocal Take Audio Track에서 Resampling 입력, Monitor In·Auto·Off, Arm OFF와 mixer가 보이는 실제 화면" decoding="async" height="1635" loading="lazy" src="/figures/e90587e9f42f0c5055886bb3ccc8b6fa5d5d8bd2ef428abee5305ffb4101f307.jpg" title="Vocal Take Track의 Resampling 입력, Monitor Auto 선택, Arm OFF, Main 출력이 보이는 실제 화면" width="780"/><figcaption>Ableton Live Audio Track에서 입력 chooser, Monitor In·Auto·Off, Arm과 mixer 상태를 함께 확인할 수 있는 실제 화면입니다. 표시 상태는 캡처 시점의 UI일 뿐 입력 신호, 녹음 성공 또는 소리 출력을 입증하지 않습니다.</figcaption></figure>
+<figure><img alt="Ableton Live Vocal Take Audio Track에서 Resampling 입력, Monitor In·Auto·Off, Arm OFF와 mixer가 보이는 실제 화면" decoding="async" height="1600" loading="lazy" src="/figures/e90587e9f42f0c5055886bb3ccc8b6fa5d5d8bd2ef428abee5305ffb4101f307.jpg" title="Vocal Take Track의 Resampling 입력, Monitor Auto 선택, Arm OFF, Main 출력이 보이는 실제 화면" width="763"/><figcaption>Ableton Live Audio Track에서 입력 chooser, Monitor In·Auto·Off, Arm과 mixer 상태를 함께 확인할 수 있는 실제 화면입니다. 표시 상태는 캡처 시점의 UI일 뿐 입력 신호, 녹음 성공 또는 소리 출력을 입증하지 않습니다.</figcaption></figure>
 <h2 id="dawbear-section-5">Monitor와 Arm의 역할 구분</h2>
 <p>Monitor는 트랙 입력을 트랙 출력으로 전달할 조건을 정합니다. Auto는 트랙이 녹음 대기 상태일 때 입력을 모니터링하지만 트랙이 클립을 재생하는 동안에는 모니터링을 막습니다. In은 녹음 대기나 클립 재생 상태와 관계없이 입력을 계속 모니터링하고, Off는 Live 트랙을 통한 모니터링을 끕니다.</p>
 <p>Arm은 녹음 대상을 고릅니다. 기본 동작에서 한 트랙의 Arm을 누르면 다른 트랙은 해제되지만, modifier나 다중 선택을 사용하면 여러 트랙을 동시에 arm할 수 있습니다. Arrangement Record는 Arm이 켜진 모든 트랙에 새 클립을 만듭니다.</p>
@@ -78,7 +78,7 @@
 <p>Main Out은 인터페이스에서 main output으로 사용할 출력을 고릅니다. Cue Out은 cueing에 사용할 별도 hardware output을 고르며, 공식 문서는 Main과 다른 output이어야 한다고 설명합니다. 사용할 interface에는 필요한 별도 output이 있어야 합니다.</p>
 <p>따라서 Cue Out을 보컬리스트용 헤드폰 믹스라고 자동으로 간주할 수 없습니다. 별도 모니터링 믹스가 필요하다면 실제 인터페이스 출력 수, 라우팅, 큐 모니터링 설정을 확인해야 합니다. 단일 출력 환경에서는 별도 큐 경로를 구성할 수 있는지 인터페이스 사양부터 확인합니다.</p>
 <p>입력 신호가 녹음되는 문제와 누가 어떤 출력을 듣는지는 구분합니다. 먼저 Audio Track의 입력과 Arm을 확인하고, 그 다음 Monitor와 Main/Cue 라우팅을 확인하면 녹음 대상과 청취 경로를 섞지 않을 수 있습니다.</p>
-<figure><img alt="Ableton Live Main Track에서 Cue Out과 Main Out chooser의 1/2 표시가 보이는 실제 화면" decoding="async" height="1635" loading="lazy" src="/figures/b1cc3f401c6d04f6d5a1eca7fb521fe0f683aa9f9f38f11db100d7cbbe7f31ec.jpg" title="Main Track과 Return Track 맥락, Cue Out 1/2와 Main Out 1/2가 표시된 실제 화면" width="750"/><figcaption>Ableton Live Main Track과 output chooser 맥락이 함께 보이는 실제 화면입니다. 표시된 출력 대상은 캡처 시점의 UI 상태일 뿐 실제 라우팅 성공, 신호 출력 또는 청취 결과를 입증하지 않습니다.</figcaption></figure>
+<figure><img alt="Ableton Live Main Track에서 Cue Out과 Main Out chooser의 1/2 표시가 보이는 실제 화면" decoding="async" height="1600" loading="lazy" src="/figures/b1cc3f401c6d04f6d5a1eca7fb521fe0f683aa9f9f38f11db100d7cbbe7f31ec.jpg" title="Main Track과 Return Track 맥락, Cue Out 1/2와 Main Out 1/2가 표시된 실제 화면" width="734"/><figcaption>Ableton Live Main Track과 output chooser 맥락이 함께 보이는 실제 화면입니다. 표시된 출력 대상은 캡처 시점의 UI 상태일 뿐 실제 라우팅 성공, 신호 출력 또는 청취 결과를 입증하지 않습니다.</figcaption></figure>
 <h2 id="dawbear-section-9">Record 전에 확인할 순서</h2>
 <ol>
 <li><strong>Audio Settings:</strong> 사용할 입·출력 장치와 필요한 채널이 Live에 노출되어 있는지 봅니다.</li>
