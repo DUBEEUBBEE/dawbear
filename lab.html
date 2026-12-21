@@ -6,7 +6,7 @@
 <link rel="canonical" href="https://dawbear.tech/lab.html">
 <meta property="og:title" content="음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련 | DAWBEAR"><meta property="og:description" content="곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다."><meta property="og:type" content="website"><meta property="og:url" content="https://dawbear.tech/lab.html"><meta property="og:site_name" content="DAWBEAR">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련","url":"https://dawbear.tech/lab.html","image":"https://dawbear.tech/share-home.png","description":"곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다.","inLanguage":"ko-KR"}]}</script>
-<link rel="stylesheet" href="/_astro/lab.BWBpV2wE.css">
+<link rel="stylesheet" href="/_astro/lab.BSMCuAWa.css">
 <link rel="stylesheet" href="/_astro/Shell.CH6W2cyY.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
 <header class="mast"><div class="wrap topbar"><a class="logo" href="/"><img src="/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
 <nav aria-label="주 메뉴"><a href="/">홈</a><a href="/p/curriculum.html">전체 강의</a><a href="/lab.html" aria-current="page">실습실</a><a href="/p/blog-page.html">소개</a></nav>
@@ -17,7 +17,7 @@
 <header><a href="/">DAWBEAR</a>　/　실습실<h1>곡을 찾고 소리로 익히는 음악 실습실</h1>
 <p>좋아하는 노래의 키와 템포를 찾거나, 같은 소리에 효과를 걸기 전과 후를 들어 보세요.</p></header>
 <nav class="modes" aria-label="실습 고르기">
-<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#session">클립 연주</a><a href="#band">반주 만들기</a></nav>
+<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#session">클립 연주</a><a href="#routing">녹음 연결</a><a href="#band">반주 만들기</a></nav>
 <noscript>소리를 만들고 곡을 찾으려면 브라우저에서 JavaScript를 켜 주세요. 아래 강의는 바로 읽을 수 있습니다.</noscript>
 <section class="bay" id="song">
 <h2>곡의 키와 BPM 찾기</h2>
@@ -171,6 +171,43 @@
 <p>같은 악기의 클립을 세로로 놓고 세 악기를 가로 한 줄로 맞춥니다. 위쪽의 Global Quantization은 1 Bar, 각 클립의 실행 설정은 Global로 두세요. 다음 마디로 넘어가기 전에 오른쪽 장면 버튼을 누릅니다.</p>
 <p>여기서는 C장조 안에서 한 마디씩 반복하는 예제를 합성합니다. 저장한 MIDI에는 각 마디의 음표가 시간 순서대로 들어갑니다. 96 BPM으로 열고 Drums에는 킥이 36번에 있는 드럼 키트, Bass에는 베이스, Chords에는 건반 음색을 넣으세요.</p></details>
 </section>
+<section id="routing" class="bay" hidden aria-labelledby="wire-title" data-astro-cid-axl75ppb>
+<h2 id="wire-title" data-astro-cid-axl75ppb>헤드폰엔 들리는데, 녹음은 왜 비었을까?</h2>
+<p data-astro-cid-axl75ppb>마이크는 인터페이스 1번에 꽂았고 전체 녹음 버튼도 눌렀습니다. 목소리 대신 짧은 세 음으로 <strong data-astro-cid-axl75ppb>헤드폰과 녹음 트랙</strong>을 따로 확인해 보세요. 실제 마이크는 쓰지 않습니다.</p>
+<label for="wire-case" data-astro-cid-axl75ppb>연습할 상황</label>
+<select id="wire-case" data-astro-cid-axl75ppb>
+ <option data-astro-cid-axl75ppb>1. 장치를 바꾼 뒤 녹음이 비어요</option>
+ <option data-astro-cid-axl75ppb>2. 옆 채널은 조용해요</option>
+ <option data-astro-cid-axl75ppb>3. 신호는 있는데 녹음이 비어요</option>
+ <option data-astro-cid-axl75ppb>4. 내 소리가 두 번씩 들려요</option>
+</select>
+<div class="wire-box" data-astro-cid-axl75ppb>
+ <div class="wire-source" data-astro-cid-axl75ppb>마이크 → 인터페이스 1번</div>
+ <div class="wire-map" data-astro-cid-axl75ppb>
+  <div data-astro-cid-axl75ppb>직접 듣기<b id="wire-direct" data-astro-cid-axl75ppb></b></div>
+  <div data-astro-cid-axl75ppb>트랙 입력<b id="wire-input" data-astro-cid-axl75ppb></b></div>
+  <div data-astro-cid-axl75ppb>DAW로 듣기<b id="wire-software" data-astro-cid-axl75ppb></b></div>
+ </div>
+ <div class="wire-map wire-end" data-astro-cid-axl75ppb>
+  <button id="wire-phones" data-astro-cid-axl75ppb>▶ 헤드폰 듣기<b id="wire-count" data-astro-cid-axl75ppb></b></button>
+  <button id="wire-record" data-astro-cid-axl75ppb>▶ 녹음 듣기<b id="wire-saved" data-astro-cid-axl75ppb></b></button>
+ </div>
+</div>
+<div class="wire-grid" data-astro-cid-axl75ppb>
+ <label data-astro-cid-axl75ppb>DAW 입력 장치<select id="wire-device" data-astro-cid-axl75ppb><option data-astro-cid-axl75ppb>선택 안 함</option><option data-astro-cid-axl75ppb>인터페이스</option></select></label>
+ <label data-astro-cid-axl75ppb>트랙 입력<select id="wire-channel" data-astro-cid-axl75ppb><option data-astro-cid-axl75ppb>모노 1</option><option data-astro-cid-axl75ppb>모노 2</option></select></label>
+ <label data-astro-cid-axl75ppb>녹음 대기 · Arm<select id="wire-arm" data-astro-cid-axl75ppb><option data-astro-cid-axl75ppb>끔</option><option data-astro-cid-axl75ppb>켬</option></select></label>
+ <label data-astro-cid-axl75ppb>DAW 모니터<select id="wire-monitor" data-astro-cid-axl75ppb><option value="auto" data-astro-cid-axl75ppb>Auto</option><option value="in" data-astro-cid-axl75ppb>In</option><option value="off" data-astro-cid-axl75ppb>Off</option></select></label>
+ <label data-astro-cid-axl75ppb>인터페이스 직접 듣기<select id="wire-hardware" data-astro-cid-axl75ppb><option data-astro-cid-axl75ppb>끔</option><option data-astro-cid-axl75ppb>켬</option></select></label>
+ <label data-astro-cid-axl75ppb><span data-astro-cid-axl75ppb>지연 <span id="wire-ms" data-astro-cid-axl75ppb>50</span> ms</span><input id="wire-delay" type="range" min="1" max="90" value="50" data-astro-cid-axl75ppb></label>
+</div>
+<p role="status" id="wire-tip" data-astro-cid-axl75ppb></p>
+<button id="wire-reset" data-astro-cid-axl75ppb>이 상황 다시 풀기</button>
+<details data-astro-cid-axl75ppb><summary data-astro-cid-axl75ppb>어떤 소리가 파일에 남을까요?</summary>
+<p data-astro-cid-axl75ppb>이 연습에서는 Live에서 클립을 재생하지 않고 외부 입력을 녹음합니다. Auto는 녹음 대기를 켜야, In은 녹음 대기를 꺼도 입력을 들려줘요. Off를 골라도 트랙이 녹음 대기 중이면 입력을 담을 수 있습니다.</p>
+<p data-astro-cid-axl75ppb>직접 듣기는 컴퓨터를 거치지 않아요. DAW 소리까지 함께 들으면 지연이 짧을 때는 음색이 달라지고, 길어지면 두 번 치는 것처럼 들릴 수 있습니다. 비교를 위해 지연을 과장할 수 있게 했습니다. 실제 장비의 지연을 측정하거나 녹음 위치를 계산하는 도구는 아닙니다.</p>
+</details>
+</section>
 <section class="bay" id="band">
 <h2>네 마디로 만드는 반주</h2>
 <p>한 마디에 코드 하나를 고르세요. ‘근음부터 쌓기’와 ‘가까운 음으로 연결’을 번갈아 듣고, 두 번째 마디에서 피아노의 맨 윗음이 어디로 움직이는지 보세요.</p>
@@ -199,7 +236,7 @@
 <div class="studio-foot"><button id="quiet">소리 정지</button><label>실습 음량 <input type="range" id="level" min="0" max="100" value="30"></label><span id="sound-status" role="status"></span></div>
 <h2>강의 속 실습 이어 하기</h2><div class="nextlab"><a href="/2026/05/logic-pro-1.html"><small>오디오 · MIDI</small>60초 데모에서 악기가 들어오는 순간 찾기 ↗</a><a href="/2026/06/ableton-live-bass-kick.html"><small>비교 듣기</small>킥과 베이스가 겹칠 때, 길이 바꿔 듣기 ↗</a><a href="/2026/06/sound-basics-phase-changes-sound.html"><small>파형 실습</small>두 파형을 겹쳐서 위상 차이 확인하기 ↗</a><a href="/2026/06/sound-basics-musical-tempo-delay.html"><small>BPM 계산</small>내 곡의 템포에 맞춰 딜레이 시간 구하기 ↗</a><a href="/2026/05/logic-pro-bounce-mp3wav.html"><small>파일 검사</small>내보낸 WAV 파일의 길이와 형식 비교하기 ↗</a><a href="/2026/06/ableton-live-export-audiovideo-wavmp3.html"><small>오디오 비교</small>6초와 8초 WAV에서 잘린 마디 찾기 ↗</a></div>
 </div>
-<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.DXLNMOAx.js"></script>
+<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.vydINLAh.js"></script>
 </main>
 <footer class="foot"><div class="wrap"><div><a class="logo" href="/"><img src="/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/p/blog-page.html">소개</a><a href="/p/blog-page_31.html">문의</a><a href="/p/blog-page_563.html">개인정보처리방침</a><a href="/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
 <script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
