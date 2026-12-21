@@ -6,7 +6,7 @@
 <link rel="canonical" href="https://dawbear.tech/lab.html">
 <meta property="og:title" content="음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련 | DAWBEAR"><meta property="og:description" content="곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다."><meta property="og:type" content="website"><meta property="og:url" content="https://dawbear.tech/lab.html"><meta property="og:site_name" content="DAWBEAR">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련","url":"https://dawbear.tech/lab.html","image":"https://dawbear.tech/share-home.png","description":"곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다.","inLanguage":"ko-KR"}]}</script>
-<link rel="stylesheet" href="/_astro/lab.BSMCuAWa.css">
+<link rel="stylesheet" href="/_astro/lab.DEhdo_4A.css">
 <link rel="stylesheet" href="/_astro/Shell.CH6W2cyY.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
 <header class="mast"><div class="wrap topbar"><a class="logo" href="/"><img src="/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
 <nav aria-label="주 메뉴"><a href="/">홈</a><a href="/p/curriculum.html">전체 강의</a><a href="/lab.html" aria-current="page">실습실</a><a href="/p/blog-page.html">소개</a></nav>
@@ -17,7 +17,7 @@
 <header><a href="/">DAWBEAR</a>　/　실습실<h1>곡을 찾고 소리로 익히는 음악 실습실</h1>
 <p>좋아하는 노래의 키와 템포를 찾거나, 같은 소리에 효과를 걸기 전과 후를 들어 보세요.</p></header>
 <nav class="modes" aria-label="실습 고르기">
-<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#session">클립 연주</a><a href="#routing">녹음 연결</a><a href="#band">반주 만들기</a></nav>
+<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#session">클립 연주</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
 <noscript>소리를 만들고 곡을 찾으려면 브라우저에서 JavaScript를 켜 주세요. 아래 강의는 바로 읽을 수 있습니다.</noscript>
 <section class="bay" id="song">
 <h2>곡의 키와 BPM 찾기</h2>
@@ -208,6 +208,39 @@
 <p data-astro-cid-axl75ppb>직접 듣기는 컴퓨터를 거치지 않아요. DAW 소리까지 함께 들으면 지연이 짧을 때는 음색이 달라지고, 길어지면 두 번 치는 것처럼 들릴 수 있습니다. 비교를 위해 지연을 과장할 수 있게 했습니다. 실제 장비의 지연을 측정하거나 녹음 위치를 계산하는 도구는 아닙니다.</p>
 </details>
 </section>
+<section class="bay" id="bounce" hidden aria-labelledby="print-title" data-astro-cid-ur5upp32>
+<h2 id="print-title" data-astro-cid-ur5upp32>7마디부터 11마디까지, 몇 초일까?</h2>
+<p data-astro-cid-ur5upp32>7마디 첫 박에 시작해 11마디 첫 박 바로 앞에서 멈춥니다. 7, 8, 9, 10을 소리 내어 세어 보세요. 이 네 마디를 영상에 넣으면 어디에서 끝날까요?</p>
+<div class="choices" data-astro-cid-ur5upp32>
+<button id="print-short" data-astro-cid-ur5upp32>네 마디로 초기화</button><button id="print-long" data-astro-cid-ur5upp32>128마디 예시</button>
+</div>
+<div class="print-grid" data-astro-cid-ur5upp32>
+<label data-astro-cid-ur5upp32>시작 마디<input id="print-start" type="number" min="1" max="9998" value="7" required data-astro-cid-ur5upp32></label>
+<label data-astro-cid-ur5upp32>끝 경계 마디<input id="print-end" type="number" min="2" max="9999" value="11" required data-astro-cid-ur5upp32></label>
+<label data-astro-cid-ur5upp32>템포 · BPM<input id="print-bpm" type="number" min="40" max="240" value="120" required data-astro-cid-ur5upp32></label>
+<label data-astro-cid-ur5upp32>박자<select id="print-beats" data-astro-cid-ur5upp32><option value="4" data-astro-cid-ur5upp32>4/4</option><option value="3" data-astro-cid-ur5upp32>3/4</option></select></label>
+<label data-astro-cid-ur5upp32>뒤에 더 담을 여운<select id="print-tail" data-astro-cid-ur5upp32><option value="0" data-astro-cid-ur5upp32>0 ms</option><option value="250" data-astro-cid-ur5upp32>250 ms</option><option value="500" data-astro-cid-ur5upp32>500 ms</option><option value="1000" data-astro-cid-ur5upp32>1000 ms</option></select></label>
+<label data-astro-cid-ur5upp32>파일 규격<select id="print-format" data-astro-cid-ur5upp32><option value="48000/24" data-astro-cid-ur5upp32>48 kHz · 24비트</option><option value="48000/16" data-astro-cid-ur5upp32>48 kHz · 16비트</option><option value="44100/24" data-astro-cid-ur5upp32>44.1 kHz · 24비트</option><option value="44100/16" data-astro-cid-ur5upp32>44.1 kHz · 16비트</option></select></label>
+</div>
+<div class="print-read" role="status" data-astro-cid-ur5upp32>
+<strong id="print-time" data-astro-cid-ur5upp32></strong>
+<div id="print-strip" aria-hidden="true" data-astro-cid-ur5upp32></div>
+<div id="print-calc" data-astro-cid-ur5upp32></div>
+<div id="print-size" data-astro-cid-ur5upp32></div>
+</div>
+<div class="choices" data-astro-cid-ur5upp32>
+<button id="print-hear" class="go" data-astro-cid-ur5upp32>▶ 끝부분 비교</button>
+<button id="print-save" data-astro-cid-ur5upp32>연습용 WAV 저장</button>
+</div>
+<p id="print-help" data-astro-cid-ur5upp32></p>
+<p id="print-feedback" role="status" data-astro-cid-ur5upp32></p>
+<details data-astro-cid-ur5upp32><summary data-astro-cid-ur5upp32>저장한 파일은 어떻게 쓸까요?</summary>
+<p data-astro-cid-ur5upp32>일정한 템포에서 한 마디의 첫 박마다 높은 음을 넣고 마지막 박은 길게 울리도록 합성했습니다. 좌우에 같은 소리가 들어간 2채널 PCM입니다. 마지막에는 클릭을 줄이기 위해 9 ms 동안 줄였습니다.</p>
+<p data-astro-cid-ur5upp32>빈 DAW 프로젝트를 같은 템포와 박자로 맞추세요. 시간 늘이기를 끄고 첫 박에 파일을 놓은 뒤 마지막 박을 확대합니다. 여운 0 ms와 500 ms 두 파일을 같은 자리에 나란히 놓으면 길이 차이가 보입니다.</p>
+<p data-astro-cid-ur5upp32>여기서는 여운을 직접 정합니다. 실제 바운스의 잔향 길이는 악기와 효과에 따라 달라져요. 템포나 박자가 곡 중간에 바뀌면 구간을 나눠 계산하세요.</p>
+</details>
+<p data-astro-cid-ur5upp32><a href="/2026/05/logic-pro-bounce-mp3wav.html#db-wav-check" data-astro-cid-ur5upp32>저장한 WAV의 길이와 샘플 피크 검사하기 ↗</a></p>
+</section>
 <section class="bay" id="band">
 <h2>네 마디로 만드는 반주</h2>
 <p>한 마디에 코드 하나를 고르세요. ‘근음부터 쌓기’와 ‘가까운 음으로 연결’을 번갈아 듣고, 두 번째 마디에서 피아노의 맨 윗음이 어디로 움직이는지 보세요.</p>
@@ -236,7 +269,7 @@
 <div class="studio-foot"><button id="quiet">소리 정지</button><label>실습 음량 <input type="range" id="level" min="0" max="100" value="30"></label><span id="sound-status" role="status"></span></div>
 <h2>강의 속 실습 이어 하기</h2><div class="nextlab"><a href="/2026/05/logic-pro-1.html"><small>오디오 · MIDI</small>60초 데모에서 악기가 들어오는 순간 찾기 ↗</a><a href="/2026/06/ableton-live-bass-kick.html"><small>비교 듣기</small>킥과 베이스가 겹칠 때, 길이 바꿔 듣기 ↗</a><a href="/2026/06/sound-basics-phase-changes-sound.html"><small>파형 실습</small>두 파형을 겹쳐서 위상 차이 확인하기 ↗</a><a href="/2026/06/sound-basics-musical-tempo-delay.html"><small>BPM 계산</small>내 곡의 템포에 맞춰 딜레이 시간 구하기 ↗</a><a href="/2026/05/logic-pro-bounce-mp3wav.html"><small>파일 검사</small>내보낸 WAV 파일의 길이와 형식 비교하기 ↗</a><a href="/2026/06/ableton-live-export-audiovideo-wavmp3.html"><small>오디오 비교</small>6초와 8초 WAV에서 잘린 마디 찾기 ↗</a></div>
 </div>
-<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.bCQADQRf.js"></script>
+<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.B6Aq5QuS.js"></script>
 </main>
 <footer class="foot"><div class="wrap"><div><a class="logo" href="/"><img src="/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/p/blog-page.html">소개</a><a href="/p/blog-page_31.html">문의</a><a href="/p/blog-page_563.html">개인정보처리방침</a><a href="/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
 <script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
