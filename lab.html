@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련 | DAWBEAR</title><meta name="description" content="곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정, 화음, EQ, 딜레이, 패닝과 리듬을 귀로 익힙니다."><link rel="icon" href="/bear.svg">
+
+<meta name="google-adsense-account" content="ca-pub-9401696568580025"><meta property="og:image" content="https://dawbear.tech/share-home.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://dawbear.tech/share-home.png">
+<link rel="canonical" href="https://dawbear.tech/lab.html">
+<meta property="og:title" content="음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련 | DAWBEAR"><meta property="og:description" content="곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정, 화음, EQ, 딜레이, 패닝과 리듬을 귀로 익힙니다."><meta property="og:type" content="website"><meta property="og:url" content="https://dawbear.tech/lab.html"><meta property="og:site_name" content="DAWBEAR">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련","url":"https://dawbear.tech/lab.html","image":"https://dawbear.tech/share-home.png","description":"곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정, 화음, EQ, 딜레이, 패닝과 리듬을 귀로 익힙니다.","inLanguage":"ko-KR"}]}</script>
+<link rel="stylesheet" href="/_astro/lab.chnA0ueq.css">
+<link rel="stylesheet" href="/_astro/Shell.C1s13Qu5.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<header class="mast"><div class="wrap topbar"><a class="logo" href="/"><img src="/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
+<nav aria-label="주 메뉴"><a href="/">홈</a><a href="/p/curriculum.html">전체 강의</a><a href="/lab.html" aria-current="page">실습실</a><a href="/p/blog-page.html">소개</a></nav>
+<div class="actions"><form action="/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
+</div></header>
+<main id="main" class="wrap">
+<div class="studio">
+<header><a href="/">DAWBEAR</a>　/　실습실<h1>이 곡의 키와 템포는?</h1>
+<p>찾아낸 숫자에 맞춰 손으로 박자를 짚고, 마지막 음을 흥얼거리며 키를 확인해 보세요.</p></header>
+<nav class="modes" aria-label="실습 고르기">
+<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a></nav>
+<noscript>소리를 만들고 곡을 찾으려면 브라우저에서 JavaScript를 켜 주세요. 아래 강의는 바로 읽을 수 있습니다.</noscript>
+<section class="bay" id="song">
+<h2>곡의 키와 BPM 찾기</h2>
+<form id="track-search"><label for="track">가수와 곡명 또는 YouTube 영상 링크</label>
+<div class="barline"><input id="track" required maxlength="600" type="search" placeholder="예시　Daft Punk Get Lucky" autocomplete="off"><button class="go">찾기</button></div></form>
+<p class="muted">첫 검색 때 10만 곡 목록을 내려받아 브라우저에서 찾습니다. 링크로 찾으면 영상 ID를 YouTube에 보내 공개 제목을 읽습니다. 음원은 가져오지 않습니다.</p>
+<div class="examples"><button>Daft Punk Get Lucky</button><button>BTS Dynamite</button><button>Adele Hello</button></div>
+<p role="status" id="song-status"></p><div id="matches"></div>
+<a hidden id="youtube" target="_blank" rel="noreferrer">YouTube에서 검색 ↗</a>
+<details><summary>어떤 버전의 곡인가요?</summary>
+<p>영상 제목과 가까운 녹음의 값을 찾아 보여 줍니다. 라이브, 커버, 속도를 바꾼 영상은 원곡과 다를 수 있습니다. 템포는 80과 160처럼 두 배 차이로 잡히기도 합니다. 같은 이름의 곡은 가수와 버전까지 확인하세요.</p>
+<p>곡명은 <a href="https://musicbrainz.org/doc/Canonical_MusicBrainz_data">MusicBrainz</a>, 키와 템포 후보는 <a href="https://acousticbrainz.org/download">AcousticBrainz</a>의 공개 자료 일부입니다. 같은 녹음에서 가장 자주 나온 키와 정수 BPM 한 쌍을 표시합니다. 횟수는 정답률이 아닙니다. 분석 자료 수집은 2022년에 끝났습니다. 최신 곡은 <a href="#file">내 파일</a>이나 <a href="#tap">탭 템포</a>로 확인하세요.</p>
+<p>영상 링크 조회와 YouTube 검색에는 <a href="https://www.youtube.com/t/terms">YouTube 서비스 약관</a> 및 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>이 적용됩니다.</p></details>
+</section>
+<section class="bay" id="file">
+<h2>내 파일에서 직접 구하기</h2>
+<p>박자가 일정하고 코드가 잘 들리는 구간을 고르세요. 파일은 브라우저 안에서만 읽습니다.</p>
+<label for="music-file">내가 사용해도 되는 오디오 · 최대 40 MB</label>
+<input id="music-file" type="file" accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg">
+<label for="offset">분석을 시작할 위치 (초)</label>
+<div class="barline"><input type="number" id="offset" value="0" min="0" step="1"><button id="analyze" class="go">최대 45초 분석</button></div>
+<audio controls preload="metadata" hidden id="monitor"></audio>
+<p class="muted">8초 이상, 10분 이내 파일을 권합니다. 박자 변화가 크면 구간을 나눠 보세요. 드럼만 있는 구간에서는 키를 판단하기 어렵습니다.</p>
+<p role="status" id="analysis-status"></p><div id="estimate"></div>
+</section>
+<section class="bay" id="tap">
+<h2>손으로 박자를 세고, 귀로 키 찾기</h2>
+<p>노래에 맞춰 네 번 이상 눌러 보세요. 여덟 번쯤 누르면 손이 조금 흔들려도 박자를 읽기 쉽습니다.</p>
+<div class="tapline"><button class="go" id="pulse">박자 탭</button><output id="bpm">— BPM</output><button id="clear">다시 세기</button></div>
+<p id="tapping" role="status"></p>
+<h3>마지막 음과 맞춰 보기</h3><p>음량을 낮춘 뒤 곡이 끝날 때 편안하게 멈추는 음을 흥얼거리세요. 그 음에 어울리는 건반을 누른 뒤 장화음과 단화음을 번갈아 들어 보세요.</p>
+<div class="keys"><button data-note="0" aria-pressed="true">C</button><button data-note="1" aria-pressed="false">D♭</button><button data-note="2" aria-pressed="false">D</button><button data-note="3" aria-pressed="false">E♭</button><button data-note="4" aria-pressed="false">E</button><button data-note="5" aria-pressed="false">F</button><button data-note="6" aria-pressed="false">F♯</button><button data-note="7" aria-pressed="false">G</button><button data-note="8" aria-pressed="false">A♭</button><button data-note="9" aria-pressed="false">A</button><button data-note="10" aria-pressed="false">B♭</button><button data-note="11" aria-pressed="false">B</button></div>
+<div class="choices"><button id="major">C 장화음</button><button id="minor">C 단화음</button></div>
+<p id="chord-notes" role="status"></p>
+</section>
+<section class="bay" id="ear">
+<h2>여섯 가지 듣기 훈련</h2><p>처음에는 기기 음량을 작게 두세요. 같은 문제를 다시 듣거나 정답을 확인한 뒤 다른 선택지의 소리와 비교할 수 있습니다.</p>
+<div class="choices" id="training"><button data-game="interval" aria-pressed="true">음정</button><button data-game="chord" aria-pressed="false">화음</button><button data-game="eq" aria-pressed="false">이퀄라이저</button><button data-game="echo" aria-pressed="false">딜레이</button><button data-game="pan" aria-pressed="false">스테레오</button><button data-game="timing" aria-pressed="false">리듬</button></div>
+<div class="challenge" id="quiz-interval">
+<h3>두 음 사이의 거리</h3><p>첫 음은 같습니다. 두 번째 음이 얼마나 올라가는지 따라 불러 보세요.</p>
+<div class="choices"><button class="go play">문제 듣기</button><button class="new">새 문제</button></div>
+<div class="choices answers"><button disabled>단3도 · 3반음</button><button disabled>장3도 · 4반음</button><button disabled>완전5도 · 7반음</button></div>
+<p class="result" role="status"></p></div><div class="challenge" hidden id="quiz-chord">
+<h3>장화음과 단화음</h3><p>맨 아래와 위의 음을 그대로 두고 가운데 음만 바꿉니다. 세 음이 차례로 울린 뒤 한꺼번에 울려요.</p>
+<div class="choices"><button class="go play">문제 듣기</button><button class="new">새 문제</button></div>
+<div class="choices answers"><button disabled>장3화음</button><button disabled>단3화음</button></div>
+<p class="result" role="status"></p></div><div class="challenge" hidden id="quiz-eq">
+<h3>어느 대역이 커졌을까?</h3><p>같은 노이즈가 두 번 들립니다. 두 번째에 강조한 곳을 찾아보세요. 먹먹한 저음, 코맹맹이 같은 중음, 날카로운 고음 중 어느 쪽인가요?</p>
+<div class="choices"><button class="go play">문제 듣기</button><button class="new">새 문제</button></div>
+<div class="choices answers"><button disabled>250 Hz</button><button disabled>1 kHz</button><button disabled>4 kHz</button></div>
+<p class="result" role="status"></p></div><div class="challenge" hidden id="quiz-echo">
+<h3>첫 메아리까지 몇 박일까?</h3><p>120 BPM의 낮은 클릭을 따라 세세요. 높은 음이 난 뒤 작은 메아리가 다음 박 전에 오는지, 박에 맞는지 들어 보세요.</p>
+<div class="choices"><button class="go play">문제 듣기</button><button class="new">새 문제</button></div>
+<div class="choices answers"><button disabled>8분음표 · 250 ms</button><button disabled>점8분음표 · 375 ms</button><button disabled>4분음표 · 500 ms</button></div>
+<p class="result" role="status"></p></div><div class="challenge" hidden id="quiz-pan">
+<h3>가운데에서 어디로 갔을까?</h3><p>헤드폰을 쓰고 첫 소리와 둘째 소리의 위치를 비교하세요. 한쪽만 들리면 기기의 모노 오디오 설정을 확인하세요.</p>
+<div class="choices"><button class="go play">문제 듣기</button><button class="new">새 문제</button></div>
+<div class="choices answers"><button disabled>왼쪽</button><button disabled>가운데</button><button disabled>오른쪽</button></div>
+<p class="result" role="status"></p></div><div class="challenge" hidden id="quiz-timing">
+<h3>스네어가 앞설까, 처질까?</h3><p>네 박의 낮은 킥을 세세요. 둘째와 넷째 박에서 짧은 스네어가 킥과 한 덩어리로 들리는지 확인하세요.</p>
+<div class="choices"><button class="go play">문제 듣기</button><button class="new">새 문제</button></div>
+<div class="choices answers"><button disabled>60 ms 앞</button><button disabled>같은 시각</button><button disabled>60 ms 뒤</button></div>
+<p class="result" role="status"></p></div>
+</section>
+<div class="studio-foot"><button id="quiet">소리 정지</button><label>실습 음량 <input type="range" id="level" min="0" max="100" value="30"></label><span id="sound-status" role="status"></span></div>
+<h2>강의 속 실습 이어 하기</h2><div class="nextlab"><a href="/2026/05/logic-pro-1.html"><small>오디오 · MIDI</small>60초 데모에서 악기가 들어오는 순간 찾기 ↗</a><a href="/2026/06/ableton-live-bass-kick.html"><small>비교 듣기</small>킥과 베이스가 겹칠 때, 길이 바꿔 듣기 ↗</a><a href="/2026/06/sound-basics-phase-changes-sound.html"><small>파형 실습</small>두 파형을 겹쳐서 위상 차이 확인하기 ↗</a><a href="/2026/06/sound-basics-musical-tempo-delay.html"><small>BPM 계산</small>내 곡의 템포에 맞춰 딜레이 시간 구하기 ↗</a><a href="/2026/05/logic-pro-bounce-mp3wav.html"><small>파일 검사</small>내보낸 WAV 파일의 길이와 형식 비교하기 ↗</a><a href="/2026/06/ableton-live-export-audiovideo-wavmp3.html"><small>오디오 비교</small>6초와 8초 WAV에서 잘린 마디 찾기 ↗</a></div>
+</div>
+<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.BCOVeJ_-.js"></script>
+</main>
+<footer class="foot"><div class="wrap"><div><a class="logo" href="/"><img src="/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/p/blog-page.html">소개</a><a href="/p/blog-page_31.html">문의</a><a href="/p/blog-page_563.html">개인정보처리방침</a><a href="/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
+<script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
