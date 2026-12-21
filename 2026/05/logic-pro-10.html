@@ -7,7 +7,7 @@
 <meta property="og:title" content="Logic Pro 소리 안 날 때 가장 먼저 확인할 10가지 | DAWBEAR"><meta property="og:description" content="재생 막대는 가는데 조용하다면 트랙과 Stereo Out 미터 중 어디까지 움직이는지 보세요. 두 표시만으로도 처음 열어 볼 설정이 달라집니다."><meta property="og:type" content="article"><meta property="og:url" content="https://dawbear.tech/2026/05/logic-pro-10.html"><meta property="og:site_name" content="DAWBEAR">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Logic Pro 소리 안 날 때 가장 먼저 확인할 10가지","url":"https://dawbear.tech/2026/05/logic-pro-10.html","image":"https://dawbear.tech/figures/884990f5f8e5e0fd8a141568472e0e1b4800daa7e8b35718a54d9a3c3f6702d0.png","description":"재생 막대는 가는데 조용하다면 트랙과 Stereo Out 미터 중 어디까지 움직이는지 보세요. 두 표시만으로도 처음 열어 볼 설정이 달라집니다.","inLanguage":"ko-KR","headline":"Logic Pro 소리 안 날 때 가장 먼저 확인할 10가지","author":{"@type":"Person","name":"xaeu","url":"https://dawbear.tech/p/blog-page.html#author-xaeu"},"datePublished":"2026-05-05T06:58:31-07:00","dateModified":"2026-12-21T14:10:40+09:00","mainEntityOfPage":"https://dawbear.tech/2026/05/logic-pro-10.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dawbear.tech/"},{"@type":"ListItem","position":2,"name":"Logic Pro","item":"https://dawbear.tech/p/logic-pro.html"},{"@type":"ListItem","position":3,"name":"Logic Pro 소리 안 날 때 가장 먼저 확인할 10가지","item":"https://dawbear.tech/2026/05/logic-pro-10.html"}]}]}</script>
 <link rel="stylesheet" href="/_astro/Shell.C1s13Qu5.css">
-<link rel="stylesheet" href="/_astro/_..YpbCF2PB.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<link rel="stylesheet" href="/_astro/_..DzkURHlx.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
 <header class="mast"><div class="wrap topbar"><a class="logo" href="/"><img src="/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
 <nav aria-label="주 메뉴"><a href="/">홈</a><a href="/p/curriculum.html">전체 강의</a><a href="/lab.html">실습실</a><a href="/p/blog-page.html">소개</a></nav>
 <div class="actions"><form action="/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
@@ -22,6 +22,7 @@
 
 
 </div>
+<a class="fieldwork" href="#db-head-10"><small>실습 바로가기</small><span>같은 트랙에서 가운데 리전만 조용하다면</span><span aria-hidden="true">↓</span></a>
 <details class="smalltoc"><summary>이 페이지의 목차</summary><a href="#db-listen-logic-title">Stereo Out까지 간 신호가 헤드폰에도 도착할까요?</a><a href="#logic-no-sound-map">미터가 멈춘 위치부터 찾기</a><a href="#logic-no-sound-first-four">재생 전에 확인할 네 가지</a><a href="#logic-no-sound-meters">트랙과 Stereo Out 미터 비교</a><a href="#logic-no-sound-device">Logic Pro 출력과 System Setting 구분하기</a><a href="#logic-no-sound-source">MIDI 리전과 오디오 리전 구분</a><a href="#logic-no-sound-recording">녹음 입력 문제는 따로 분리하기</a><a href="#logic-no-sound-final">그래도 조용할 때 다음 분기</a><a href="#logic-no-sound-sources">Logic Pro 신호 경로를 더 확인할 자료</a><a href="#db-head-10">같은 트랙에서 가운데 리전만 조용하다면</a></details>
 <div class="copy"><article class="lesson-article">
 <div class="lesson-hero">
@@ -106,13 +107,13 @@ root.querySelector("[data-stop]").addEventListener("click",function(){player.pau
 
 <h2 id="logic-no-sound-map">미터가 멈춘 위치부터 찾기</h2>
 <p><code>Space</code> 키를 눌러 소리가 있어야 하는 구간을 재생하고, 문제 트랙과 Stereo Out의 미터를 차례로 봅니다. 두 미터의 조합만으로도 확인 범위가 크게 줄어듭니다.</p>
-<div class="dawbear-table-wrap"><table class="dawbear-readable-table">
-<thead><tr><th>보이는 상태</th><th>먼저 볼 곳</th><th>다음 행동</th></tr></thead>
-<tbody>
-<tr><td>트랙 미터가 움직이지 않음</td><td>리전, Playhead, Mute·Solo, 가상악기 또는 오디오 파일</td><td>출력 장치는 건드리지 말고 소스가 트랙에 도착하는지부터 확인합니다.</td></tr>
-<tr><td>트랙 미터만 움직임</td><td>채널 스트립 Output, 버스, Stereo Out, Solo 상태</td><td>문제 트랙의 Output이 의도한 출력 채널로 향하는지 봅니다.</td></tr>
-<tr><td>트랙과 Stereo Out 미터가 모두 움직임</td><td>Logic Pro의 Output Device, Mac 사운드 출력, 인터페이스·스피커</td><td>DAW 바깥의 출력 장치와 실제 볼륨을 확인합니다.</td></tr>
-<tr><td>재생은 되지만 마이크 입력만 없음</td><td>Input Device, 트랙 Input, Record Enable, Input Monitoring</td><td>재생 문제와 녹음 입력 문제를 분리해 점검합니다.</td></tr>
+<div class="dawbear-table-wrap"><table class="dawbear-readable-table" data-stack role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">보이는 상태</th><th role="columnheader" scope="col">먼저 볼 곳</th><th role="columnheader" scope="col">다음 행동</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-col="보이는 상태">트랙 미터가 움직이지 않음</td><td role="cell" data-col="먼저 볼 곳">리전, Playhead, Mute·Solo, 가상악기 또는 오디오 파일</td><td role="cell" data-col="다음 행동">출력 장치는 건드리지 말고 소스가 트랙에 도착하는지부터 확인합니다.</td></tr>
+<tr role="row"><td role="cell" data-col="보이는 상태">트랙 미터만 움직임</td><td role="cell" data-col="먼저 볼 곳">채널 스트립 Output, 버스, Stereo Out, Solo 상태</td><td role="cell" data-col="다음 행동">문제 트랙의 Output이 의도한 출력 채널로 향하는지 봅니다.</td></tr>
+<tr role="row"><td role="cell" data-col="보이는 상태">트랙과 Stereo Out 미터가 모두 움직임</td><td role="cell" data-col="먼저 볼 곳">Logic Pro의 Output Device, Mac 사운드 출력, 인터페이스·스피커</td><td role="cell" data-col="다음 행동">DAW 바깥의 출력 장치와 실제 볼륨을 확인합니다.</td></tr>
+<tr role="row"><td role="cell" data-col="보이는 상태">재생은 되지만 마이크 입력만 없음</td><td role="cell" data-col="먼저 볼 곳">Input Device, 트랙 Input, Record Enable, Input Monitoring</td><td role="cell" data-col="다음 행동">재생 문제와 녹음 입력 문제를 분리해 점검합니다.</td></tr>
 </tbody></table></div>
 <figure>
 <img alt="Logic Pro 교육용 프로젝트에서 Playback Check 트랙과 Stereo Out 미터가 함께 반응하는 화면" decoding="async" height="2338" loading="lazy" src="/figures/884990f5f8e5e0fd8a141568472e0e1b4800daa7e8b35718a54d9a3c3f6702d0.png" width="3600"/>
@@ -172,7 +173,7 @@ root.querySelector("[data-stop]").addEventListener("click",function(){player.pau
 </ul>
 <p class="course-toc-link"><a href="/p/logic-pro.html">Logic Pro 전체 강의 목차 보기</a></p>
 </article>
-<section id="dbx-lab-logic-muted-middle-region"><h2 id="db-head-10">같은 트랙에서 가운데 리전만 조용하다면</h2>
+<section id="dbx-lab-logic-muted-middle-region" data-exercise><h2 id="db-head-10">같은 트랙에서 가운데 리전만 조용하다면</h2>
 <figure class="step-shot"><img loading="lazy" decoding="async" src="/figures/ac3d2be7071afb2521951391371e3c0e96bf9a844fb5f14f5c57fedce7236d99.png" alt="왼쪽 Region 인스펙터의 Mute 체크 상자와 오른쪽 트랙 헤더의 M 버튼" width="1600" height="900"/><figcaption>왼쪽 위 Region 아래의 Mute는 지금 선택한 리전에만 적용됩니다. 오른쪽 트랙 이름 아래 M을 누르면 같은 줄의 나머지 두 마디까지 조용해집니다.</figcaption></figure><ol><li>잘 들리는 한 마디 피아노 리전을 같은 트랙에 세 번 연달아 놓습니다. 트랙 헤더의 M은 끈 상태로 두고 가운데 리전 하나만 선택합니다.</li><li>Region Inspector에서 Mute에 체크해 세 마디를 처음부터 듣습니다. 앞뒤는 들리는데 가운데만 빠질 때 트랙의 M 버튼과 회색으로 바뀐 리전 표시를 비교합니다.</li><li>가운데 리전의 Mute만 해제해 다시 듣습니다. 소리가 돌아왔다면 출력 장치를 바꿀 이유가 없습니다. 그대로라면 그 리전만 열어 실제로 노트가 있는지, 재생 위치가 노트 시작을 지나는지 확인합니다.</li></ol></section></div>
 <div class="pager"><a href="/2026/05/logic-pro-library-browser.html"><small>← 이전 강의</small>Logic Pro Library와 Browser 차이: 소리와 파일 찾는 법</a><a href="/2026/05/logic-pro_96.html"><small>다음 강의 →</small>Logic Pro 가상악기 사용법: 내장 피아노와 신스 선택하기</a></div>
 </article>

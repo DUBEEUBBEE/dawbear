@@ -7,7 +7,7 @@
 <meta property="og:title" content="Logic Pro 레이턴시 해결법: 녹음할 때 지연시간 줄이기 | DAWBEAR"><meta property="og:description" content="노래한 소리가 헤드폰에서 한 번 더 돌아오나요? Logic을 거친 목소리와 인터페이스에서 곧바로 오는 목소리를 나눠 들으면 원인을 좁힐 수 있습니다."><meta property="og:type" content="article"><meta property="og:url" content="https://dawbear.tech/2026/05/logic-pro_01468241282.html"><meta property="og:site_name" content="DAWBEAR">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Logic Pro 레이턴시 해결법: 녹음할 때 지연시간 줄이기","url":"https://dawbear.tech/2026/05/logic-pro_01468241282.html","image":"https://dawbear.tech/figures/1cdfbd4e7025d35c7d278b9d2659ad8dbb25678d650d572c0bf0f45617aba169.jpg","description":"노래한 소리가 헤드폰에서 한 번 더 돌아오나요? Logic을 거친 목소리와 인터페이스에서 곧바로 오는 목소리를 나눠 들으면 원인을 좁힐 수 있습니다.","inLanguage":"ko-KR","headline":"Logic Pro 레이턴시 해결법: 녹음할 때 지연시간 줄이기","author":{"@type":"Person","name":"xaeu","url":"https://dawbear.tech/p/blog-page.html#author-xaeu"},"datePublished":"2026-05-07T05:36:51-07:00","dateModified":"2026-12-21T14:10:40+09:00","mainEntityOfPage":"https://dawbear.tech/2026/05/logic-pro_01468241282.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dawbear.tech/"},{"@type":"ListItem","position":2,"name":"Logic Pro","item":"https://dawbear.tech/p/logic-pro.html"},{"@type":"ListItem","position":3,"name":"Logic Pro 레이턴시 해결법: 녹음할 때 지연시간 줄이기","item":"https://dawbear.tech/2026/05/logic-pro_01468241282.html"}]}]}</script>
 <link rel="stylesheet" href="/_astro/Shell.C1s13Qu5.css">
-<link rel="stylesheet" href="/_astro/_..YpbCF2PB.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<link rel="stylesheet" href="/_astro/_..DzkURHlx.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
 <header class="mast"><div class="wrap topbar"><a class="logo" href="/"><img src="/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
 <nav aria-label="주 메뉴"><a href="/">홈</a><a href="/p/curriculum.html">전체 강의</a><a href="/lab.html">실습실</a><a href="/p/blog-page.html">소개</a></nav>
 <div class="actions"><form action="/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
@@ -22,6 +22,7 @@
 
 
 </div>
+<a class="fieldwork" href="#db-head-11"><small>실습 바로가기</small><span>늦게 들리는 것과 녹음이 늦게 놓인 것을 나눠 보기</span><span aria-hidden="true">↓</span></a>
 <details class="smalltoc"><summary>이 페이지의 목차</summary><a href="#logic-latency-symptom">레이턴시인지 먼저 구분하기</a><a href="#logic-latency-settings">현재 버퍼와 Resulting Latency 기록하기</a><a href="#logic-latency-path">한 가지 모니터링 경로만 선택하기</a><a href="#db-two-paths-title">1 ms만 늦어도 첫 음이 사라질까요?</a><a href="#logic-latency-test">버퍼를 한 단계씩 시험하기</a><a href="#logic-latency-plugins">플러그인 때문에 늦을 때</a><a href="#logic-latency-decision">결과에 따라 다음 값을 정하기</a><a href="#logic-latency-reset">녹음 뒤 믹싱 상태로 돌아가기</a><a href="#logic-latency-links">레이턴시가 아닌 문제라면</a><a href="#logic-latency-sources">기능 이름과 동작을 확인한 자료</a><a href="#db-head-11">늦게 들리는 것과 녹음이 늦게 놓인 것을 나눠 보기</a></details>
 <div class="copy"><article class="lesson-article">
 <p>노래한 소리가 헤드폰에서 한 번 더 돌아오나요? Logic을 거친 목소리와 인터페이스에서 곧바로 오는 목소리를 나눠 들으면 원인을 좁힐 수 있습니다.</p>
@@ -31,14 +32,14 @@
 <p>녹음용 사본에서 같은 한 음절을 세 번 말해 보세요. 직접 듣기만, Logic만, 두 경로를 함께 들을 때의 차이를 비교하면 지연과 겹침을 구분하기 쉽습니다.</p>
 
 <h2 id="logic-latency-symptom">레이턴시인지 먼저 구분하기</h2>
-<div class="dawbear-table-wrap"><table class="dawbear-readable-table">
-<thead><tr><th>증상</th><th>레이턴시와의 관계</th><th>먼저 확인할 것</th></tr></thead>
-<tbody>
-<tr><td>미터는 움직이지만 내 목소리나 악기가 늦게 들림</td><td>모니터링 경로의 지연일 가능성이 큽니다.</td><td>I/O Buffer Size, Resulting Latency, Input Monitoring, 플러그인 경로</td></tr>
-<tr><td>입력 미터가 움직이지 않음</td><td>레이턴시보다 입력 라우팅 문제입니다.</td><td>Input Device, 트랙 Input, Record Enable, 마이크·인터페이스 연결</td></tr>
-<tr><td>같은 소리가 두 번 겹쳐 들림</td><td>직접 모니터링과 Logic Pro 모니터링이 동시에 들릴 수 있습니다.</td><td>오디오 인터페이스의 직접 모니터링과 트랙의 I 버튼</td></tr>
-<tr><td>버퍼를 낮춘 뒤 클릭·팝·끊김이 생김</td><td>현재 프로젝트에서 처리 여유가 부족할 수 있습니다.</td><td>버퍼를 한 단계 되돌리고 지연이 큰 플러그인을 분리</td></tr>
-<tr><td>Bluetooth 헤드폰에서만 더 늦게 들림</td><td>무선 전송 경로가 지연을 더할 수 있습니다.</td><td>녹음 모니터링은 유선 헤드폰 또는 인터페이스 출력으로 다시 비교</td></tr>
+<div class="dawbear-table-wrap"><table class="dawbear-readable-table" data-stack role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">증상</th><th role="columnheader" scope="col">레이턴시와의 관계</th><th role="columnheader" scope="col">먼저 확인할 것</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-col="증상">미터는 움직이지만 내 목소리나 악기가 늦게 들림</td><td role="cell" data-col="레이턴시와의 관계">모니터링 경로의 지연일 가능성이 큽니다.</td><td role="cell" data-col="먼저 확인할 것">I/O Buffer Size, Resulting Latency, Input Monitoring, 플러그인 경로</td></tr>
+<tr role="row"><td role="cell" data-col="증상">입력 미터가 움직이지 않음</td><td role="cell" data-col="레이턴시와의 관계">레이턴시보다 입력 라우팅 문제입니다.</td><td role="cell" data-col="먼저 확인할 것">Input Device, 트랙 Input, Record Enable, 마이크·인터페이스 연결</td></tr>
+<tr role="row"><td role="cell" data-col="증상">같은 소리가 두 번 겹쳐 들림</td><td role="cell" data-col="레이턴시와의 관계">직접 모니터링과 Logic Pro 모니터링이 동시에 들릴 수 있습니다.</td><td role="cell" data-col="먼저 확인할 것">오디오 인터페이스의 직접 모니터링과 트랙의 I 버튼</td></tr>
+<tr role="row"><td role="cell" data-col="증상">버퍼를 낮춘 뒤 클릭·팝·끊김이 생김</td><td role="cell" data-col="레이턴시와의 관계">현재 프로젝트에서 처리 여유가 부족할 수 있습니다.</td><td role="cell" data-col="먼저 확인할 것">버퍼를 한 단계 되돌리고 지연이 큰 플러그인을 분리</td></tr>
+<tr role="row"><td role="cell" data-col="증상">Bluetooth 헤드폰에서만 더 늦게 들림</td><td role="cell" data-col="레이턴시와의 관계">무선 전송 경로가 지연을 더할 수 있습니다.</td><td role="cell" data-col="먼저 확인할 것">녹음 모니터링은 유선 헤드폰 또는 인터페이스 출력으로 다시 비교</td></tr>
 </tbody></table></div>
 <p>트랙 미터가 가만히 있다면 입력 번호부터 보세요. 미터는 소리에 맞춰 움직이는데 헤드폰에서만 한발 늦게 들리면 이제 소리가 돌아오는 길을 살필 차례입니다.</p>
 <h2 id="logic-latency-settings">현재 버퍼와 Resulting Latency 기록하기</h2>
@@ -160,14 +161,14 @@ root.querySelector("button[data-stop]").addEventListener("click",function(){play
 </figure>
 <p>따라서 Low Latency Mode는 녹음 중 임시 비교에 사용하고, 녹음이 끝나면 꺼서 원래 플러그인 체인으로 되돌아왔는지 확인합니다. 아래 화면은 메뉴와 토글 위치를 보여 줄 뿐, 자신의 프로젝트에서 어떤 플러그인이 우회되는지나 소리가 어떻게 달라지는지는 보여 주지 않습니다. 켜기 전후의 회색·주황 표시와 센드 상태를 직접 확인하세요.</p>
 <h2 id="logic-latency-decision">결과에 따라 다음 값을 정하기</h2>
-<div class="dawbear-table-wrap"><table class="dawbear-readable-table">
-<thead><tr><th>시험 결과</th><th>판단</th><th>다음 한 가지 변경</th></tr></thead>
-<tbody>
-<tr><td>지연은 편하고 재생도 안정적</td><td>현재 녹음 조건의 후보값입니다.</td><td>짧은 시험 녹음을 저장해 재생까지 확인합니다.</td></tr>
-<tr><td>지연은 줄었지만 클릭·팝이 생김</td><td>버퍼가 현재 부하에 비해 작을 수 있습니다.</td><td>버퍼를 직전 단계로 올립니다.</td></tr>
-<tr><td>버퍼를 바꿔도 특정 트랙만 늦음</td><td>플러그인 또는 버스 경로를 의심합니다.</td><td>가장 지연이 의심되는 플러그인 하나만 Bypass합니다.</td></tr>
-<tr><td>소리가 두 겹으로 들림</td><td>두 모니터링 경로가 겹쳤을 수 있습니다.</td><td>직접 모니터링 또는 Input Monitoring 중 하나를 끕니다.</td></tr>
-<tr><td>Bluetooth에서만 지연이 큼</td><td>무선 출력 경로가 변수가 됩니다.</td><td>유선 출력으로 같은 프로젝트를 다시 비교합니다.</td></tr>
+<div class="dawbear-table-wrap"><table class="dawbear-readable-table" data-stack role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">시험 결과</th><th role="columnheader" scope="col">판단</th><th role="columnheader" scope="col">다음 한 가지 변경</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-col="시험 결과">지연은 편하고 재생도 안정적</td><td role="cell" data-col="판단">현재 녹음 조건의 후보값입니다.</td><td role="cell" data-col="다음 한 가지 변경">짧은 시험 녹음을 저장해 재생까지 확인합니다.</td></tr>
+<tr role="row"><td role="cell" data-col="시험 결과">지연은 줄었지만 클릭·팝이 생김</td><td role="cell" data-col="판단">버퍼가 현재 부하에 비해 작을 수 있습니다.</td><td role="cell" data-col="다음 한 가지 변경">버퍼를 직전 단계로 올립니다.</td></tr>
+<tr role="row"><td role="cell" data-col="시험 결과">버퍼를 바꿔도 특정 트랙만 늦음</td><td role="cell" data-col="판단">플러그인 또는 버스 경로를 의심합니다.</td><td role="cell" data-col="다음 한 가지 변경">가장 지연이 의심되는 플러그인 하나만 Bypass합니다.</td></tr>
+<tr role="row"><td role="cell" data-col="시험 결과">소리가 두 겹으로 들림</td><td role="cell" data-col="판단">두 모니터링 경로가 겹쳤을 수 있습니다.</td><td role="cell" data-col="다음 한 가지 변경">직접 모니터링 또는 Input Monitoring 중 하나를 끕니다.</td></tr>
+<tr role="row"><td role="cell" data-col="시험 결과">Bluetooth에서만 지연이 큼</td><td role="cell" data-col="판단">무선 출력 경로가 변수가 됩니다.</td><td role="cell" data-col="다음 한 가지 변경">유선 출력으로 같은 프로젝트를 다시 비교합니다.</td></tr>
 </tbody></table></div>
 <h2 id="logic-latency-reset">녹음 뒤 믹싱 상태로 돌아가기</h2>
 <p>낮은 버퍼와 Low Latency Mode는 녹음 반응을 확인하기 위한 작업 상태입니다. 녹음이 끝나면 Low Latency Mode를 끄고, Bypass했던 플러그인을 원래 상태로 되돌린 뒤, 믹스가 안정적으로 재생되는 버퍼로 조정합니다.</p>
@@ -186,7 +187,7 @@ root.querySelector("button[data-stop]").addEventListener("click",function(){play
 </ul>
 <p class="course-toc-link"><a href="/p/logic-pro.html">Logic Pro 전체 강의 목차 보기</a></p>
 </article>
-<section id="dbx-lab-latency-monitor-vs-take"><h2 id="db-head-11">늦게 들리는 것과 녹음이 늦게 놓인 것을 나눠 보기</h2><p>헤드폰에서 밀린다고 바로 리전을 앞으로 옮기면, 녹음 자체의 타이밍과 연주자가 들으며 보정한 타이밍이 섞입니다.</p><ol><li>프로젝트 사본에서 클릭이 있는 네 마디를 준비하고, 처음 두 박은 기다렸다가 손뼉을 일정하게 녹음합니다. 같은 유선 헤드폰과 입력을 쓰고 녹음 후 원래 위치를 변경하지 않습니다.</li><li>인터페이스가 지원한다면 다이렉트 모니터링만 쓰는 버전과 Logic 입력 모니터링만 쓰는 버전을 각각 두 번 녹음합니다. 듣기 편했는지 적고, 재생할 때는 입력 모니터링을 끈 상태에서 클릭과 파형을 나란히 봅니다.</li><li>한 경로에서 들을 때만 밀렸는지, 재생 파일에서도 같은 차이가 반복되는지 구분합니다. 사람의 박자 오차가 섞이므로 이 시험으로 지연 밀리초를 측정하거나 프로젝트 전체의 리전을 일괄 보정하지 않습니다.</li></ol></section></div>
+<section id="dbx-lab-latency-monitor-vs-take" data-exercise><h2 id="db-head-11">늦게 들리는 것과 녹음이 늦게 놓인 것을 나눠 보기</h2><p>헤드폰에서 밀린다고 바로 리전을 앞으로 옮기면, 녹음 자체의 타이밍과 연주자가 들으며 보정한 타이밍이 섞입니다.</p><ol><li>프로젝트 사본에서 클릭이 있는 네 마디를 준비하고, 처음 두 박은 기다렸다가 손뼉을 일정하게 녹음합니다. 같은 유선 헤드폰과 입력을 쓰고 녹음 후 원래 위치를 변경하지 않습니다.</li><li>인터페이스가 지원한다면 다이렉트 모니터링만 쓰는 버전과 Logic 입력 모니터링만 쓰는 버전을 각각 두 번 녹음합니다. 듣기 편했는지 적고, 재생할 때는 입력 모니터링을 끈 상태에서 클릭과 파형을 나란히 봅니다.</li><li>한 경로에서 들을 때만 밀렸는지, 재생 파일에서도 같은 차이가 반복되는지 구분합니다. 사람의 박자 오차가 섞이므로 이 시험으로 지연 밀리초를 측정하거나 프로젝트 전체의 리전을 일괄 보정하지 않습니다.</li></ol></section></div>
 <div class="pager"><a href="/2026/05/logic-pro_02009687707.html"><small>← 이전 강의</small>Logic Pro 보컬 녹음하는 법: 마이크 설정부터 녹음까지</a><a href="/2026/05/logic-pro_0850354988.html"><small>다음 강의 →</small>Logic Pro 컴핑 방법: 여러 번 녹음한 보컬 중 좋은 부분 고르기</a></div>
 </article>
 <aside class="toc"><b>이 강의의 목차</b><nav><a href="#logic-latency-symptom">레이턴시인지 먼저 구분하기</a><a href="#logic-latency-settings">현재 버퍼와 Resulting Latency 기록하기</a><a href="#logic-latency-path">한 가지 모니터링 경로만 선택하기</a><a href="#db-two-paths-title">1 ms만 늦어도 첫 음이 사라질까요?</a><a href="#logic-latency-test">버퍼를 한 단계씩 시험하기</a><a href="#logic-latency-plugins">플러그인 때문에 늦을 때</a><a href="#logic-latency-decision">결과에 따라 다음 값을 정하기</a><a href="#logic-latency-reset">녹음 뒤 믹싱 상태로 돌아가기</a><a href="#logic-latency-links">레이턴시가 아닌 문제라면</a><a href="#logic-latency-sources">기능 이름과 동작을 확인한 자료</a><a href="#db-head-11">늦게 들리는 것과 녹음이 늦게 놓인 것을 나눠 보기</a></nav>
