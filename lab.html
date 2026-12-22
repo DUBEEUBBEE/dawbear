@@ -6,7 +6,7 @@
 <link rel="canonical" href="https://dawbear.tech/lab.html">
 <meta property="og:title" content="음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련 | DAWBEAR"><meta property="og:description" content="곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다."><meta property="og:type" content="website"><meta property="og:url" content="https://dawbear.tech/lab.html"><meta property="og:site_name" content="DAWBEAR">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련","url":"https://dawbear.tech/lab.html","image":"https://dawbear.tech/share-home.png","description":"곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다.","inLanguage":"ko-KR"}]}</script>
-<link rel="stylesheet" href="/_astro/lab.1XF7clcC.css">
+<link rel="stylesheet" href="/_astro/lab.okicQhqn.css">
 <link rel="stylesheet" href="/_astro/Shell.CH6W2cyY.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
 <header class="mast"><div class="wrap topbar"><a class="logo" href="/"><img src="/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
 <nav aria-label="주 메뉴"><a href="/">홈</a><a href="/p/curriculum.html">전체 강의</a><a href="/lab.html" aria-current="page">실습실</a><a href="/p/blog-page.html">소개</a></nav>
@@ -17,7 +17,7 @@
 <header><a href="/">DAWBEAR</a>　/　실습실<h1>곡을 찾고 소리로 익히는 음악 실습실</h1>
 <p>좋아하는 노래의 키와 템포를 찾거나, 같은 소리에 효과를 걸기 전과 후를 들어 보세요.</p></header>
 <nav class="modes" aria-label="실습 고르기">
-<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#session">클립 연주</a><a href="#comp">테이크 잇기</a><a href="#form32">후렴의 시작</a><a href="#beat64">드럼 64칸</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
+<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#stereo">좌우와 모노</a><a href="#session">클립 연주</a><a href="#comp">테이크 잇기</a><a href="#form32">후렴의 시작</a><a href="#beat64">드럼 64칸</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
 <noscript>소리를 만들고 곡을 찾으려면 브라우저에서 JavaScript를 켜 주세요. 아래 강의는 바로 읽을 수 있습니다.</noscript>
 <section class="bay" id="song">
 <h2>곡의 키와 BPM 찾기</h2>
@@ -123,6 +123,42 @@
 <div class="choices audition"><button data-hear="a">A 원음</button><button data-hear="b">B 조절한 음</button><button class="go" data-hear="both">A 다음 B 듣기</button></div>
 <p id="observation" role="status"></p>
 <details><summary>어떤 소리로 비교하나요?</summary><p id="model"></p><p>브라우저에서 만든 예제입니다. 두 파형은 같은 눈금으로 그렸습니다. 아래의 실습 음량은 기기로 나가는 소리만 바꿉니다.</p></details>
+</section>
+<section class="bay" id="stereo" data-astro-cid-f7zbtkzm>
+<h2 data-astro-cid-f7zbtkzm>모노로 들으면 왜 한 악기가 사라질까?</h2>
+<p data-astro-cid-f7zbtkzm>낮은 네 음은 가운데에, 높은 여덟 음은 양쪽에 넣었습니다. 헤드폰 음량을 낮추고 스테레오와 모노를 차례로 들어 보세요.</p>
+<div class="choices" aria-label="출발점" data-astro-cid-f7zbtkzm>
+<button data-pair="same" data-astro-cid-f7zbtkzm>같은 두 소리</button>
+<button data-pair="flip" data-astro-cid-f7zbtkzm>높은 음 지우기</button>
+<button data-pair="delay" data-astro-cid-f7zbtkzm>5 ms 늦추기</button>
+</div>
+<div class="pair-controls" data-astro-cid-f7zbtkzm>
+<label data-astro-cid-f7zbtkzm>오른쪽 높은 음의 지연 <output id="pair-time" for="pair-delay" data-astro-cid-f7zbtkzm></output>
+<input id="pair-delay" type="range" min="0" max="10" step="0.5" value="0" data-astro-cid-f7zbtkzm></label>
+<label data-astro-cid-f7zbtkzm>좌우 폭 <output id="pair-size" for="pair-width" data-astro-cid-f7zbtkzm></output>
+<input id="pair-width" type="range" min="0" max="200" step="5" value="100" data-astro-cid-f7zbtkzm></label>
+</div>
+<label class="reverse" data-astro-cid-f7zbtkzm><input type="checkbox" checked id="pair-flip" data-astro-cid-f7zbtkzm> 오른쪽의 높은 음만 극성 반전</label>
+<div class="pair-plot" aria-hidden="true" data-astro-cid-f7zbtkzm>
+<div data-astro-cid-f7zbtkzm><b data-astro-cid-f7zbtkzm>왼쪽</b><svg viewBox="0 0 576 94" preserveAspectRatio="none" data-astro-cid-f7zbtkzm><path d="M0 47H576" stroke="#ffffff55" data-astro-cid-f7zbtkzm></path><path id="pair-left" fill="none" stroke-width="1.8" vector-effect="non-scaling-stroke" data-astro-cid-f7zbtkzm></path></svg></div><div data-astro-cid-f7zbtkzm><b data-astro-cid-f7zbtkzm>오른쪽</b><svg viewBox="0 0 576 94" preserveAspectRatio="none" data-astro-cid-f7zbtkzm><path d="M0 47H576" stroke="#ffffff55" data-astro-cid-f7zbtkzm></path><path id="pair-right" fill="none" stroke-width="1.8" vector-effect="non-scaling-stroke" data-astro-cid-f7zbtkzm></path></svg></div><div data-astro-cid-f7zbtkzm><b data-astro-cid-f7zbtkzm>모노</b><svg viewBox="0 0 576 94" preserveAspectRatio="none" data-astro-cid-f7zbtkzm><path d="M0 47H576" stroke="#ffffff55" data-astro-cid-f7zbtkzm></path><path id="pair-mid" fill="none" stroke-width="1.8" vector-effect="non-scaling-stroke" data-astro-cid-f7zbtkzm></path></svg></div>
+</div>
+<small data-astro-cid-f7zbtkzm>첫 24 ms · 세 줄은 같은 눈금입니다.</small>
+<p id="pair-stats" data-astro-cid-f7zbtkzm></p>
+<div class="choices" data-astro-cid-f7zbtkzm>
+<button class="go" data-pair-play="stereo" data-astro-cid-f7zbtkzm>스테레오</button>
+<button data-pair-play="mono" data-astro-cid-f7zbtkzm>모노 합</button>
+<button data-pair-play="side" data-astro-cid-f7zbtkzm>좌우 차이만</button>
+<button id="pair-stop" data-astro-cid-f7zbtkzm>정지</button>
+</div>
+<p role="status" id="pair-message" data-astro-cid-f7zbtkzm></p>
+<p id="pair-why" data-astro-cid-f7zbtkzm></p>
+<button id="pair-save" data-astro-cid-f7zbtkzm>지금 설정의 스테레오 WAV 받기</button>
+<details data-astro-cid-f7zbtkzm><summary data-astro-cid-f7zbtkzm>폭을 200%로 올린 뒤 비교해 보세요</summary>
+<p data-astro-cid-f7zbtkzm>‘5 ms 늦추기’를 누른 뒤 폭을 0%, 100%, 200%로 바꿔 보세요. 스테레오로 들을 때 위치가 바뀌어도 모노로 들을 때는 어떨까요?</p>
+<p data-astro-cid-f7zbtkzm>왼쪽과 오른쪽을 더해 반으로 나눈 값이 가운데 성분(Mid)입니다. 두 소리의 차이를 반으로 나눈 값이 옆 성분(Side)입니다. 폭 200%에서는 옆 성분만 두 배로 키웁니다. 모노로 더하면 이 성분은 사라집니다. ‘좌우 차이만’은 이 옆 성분을 양쪽에 똑같이 들려줍니다.</p>
+<p data-astro-cid-f7zbtkzm>상관도는 이 구간에서 좌우 파형이 같은 방향으로 움직이는 정도입니다. +1에 가까워도 서로 다른 크기로 들릴 수 있습니다. 모노 변화량은 두 채널의 평균 전력 대비 모노 전력의 비율입니다. 체감 음량이나 합격 점수가 아닙니다.</p>
+<p data-astro-cid-f7zbtkzm>브라우저에서 합성한 48 kHz·16비트 스테레오 파일입니다. 원본 설정과 바꾼 설정을 각각 저장하고 두 트랙의 시작을 맞춰 하나씩 재생하세요. 자동 음량 보정은 하지 않습니다.</p>
+</details>
 </section>
 <section class="bay" id="session" hidden aria-labelledby="session-title">
 <h2 id="session-title">한 악기만 바꿀까, 한 줄을 다 바꿀까?</h2>
@@ -449,7 +485,7 @@
 <div class="studio-foot"><button id="quiet">소리 정지</button><label>실습 음량 <input type="range" id="level" min="0" max="100" value="30"></label><span id="sound-status" role="status"></span></div>
 <h2>강의 속 실습 이어 하기</h2><div class="nextlab"><a href="/2026/05/logic-pro-1.html"><small>오디오 · MIDI</small>60초 데모에서 악기가 들어오는 순간 찾기 ↗</a><a href="/2026/06/ableton-live-bass-kick.html"><small>비교 듣기</small>킥과 베이스가 겹칠 때, 길이 바꿔 듣기 ↗</a><a href="/2026/06/sound-basics-phase-changes-sound.html"><small>파형 실습</small>두 파형을 겹쳐서 위상 차이 확인하기 ↗</a><a href="/2026/06/sound-basics-musical-tempo-delay.html"><small>BPM 계산</small>내 곡의 템포에 맞춰 딜레이 시간 구하기 ↗</a><a href="/2026/05/logic-pro-bounce-mp3wav.html"><small>파일 검사</small>내보낸 WAV 파일의 길이와 형식 비교하기 ↗</a><a href="/2026/06/ableton-live-export-audiovideo-wavmp3.html"><small>오디오 비교</small>6초와 8초 WAV에서 잘린 마디 찾기 ↗</a></div>
 </div>
-<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.DfKl0PHq.js"></script>
+<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.ngA6XMpC.js"></script>
 </main>
 <footer class="foot"><div class="wrap"><div><a class="logo" href="/"><img src="/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/p/blog-page.html">소개</a><a href="/p/blog-page_31.html">문의</a><a href="/p/blog-page_563.html">개인정보처리방침</a><a href="/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
 <script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
