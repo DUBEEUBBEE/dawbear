@@ -17,7 +17,7 @@
 <header><a href="/">DAWBEAR</a>　/　실습실<h1>곡을 찾고 소리로 익히는 음악 실습실</h1>
 <p>좋아하는 노래의 키와 템포를 찾거나, 같은 소리에 효과를 걸기 전과 후를 들어 보세요.</p></header>
 <nav class="modes" aria-label="실습 고르기">
-<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#session">클립 연주</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
+<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#session">클립 연주</a><a href="#comp">테이크 잇기</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
 <noscript>소리를 만들고 곡을 찾으려면 브라우저에서 JavaScript를 켜 주세요. 아래 강의는 바로 읽을 수 있습니다.</noscript>
 <section class="bay" id="song">
 <h2>곡의 키와 BPM 찾기</h2>
@@ -171,6 +171,60 @@
 <p>같은 악기의 클립을 세로로 놓고 세 악기를 가로 한 줄로 맞춥니다. 위쪽의 Global Quantization은 1 Bar, 각 클립의 실행 설정은 Global로 두세요. 다음 마디로 넘어가기 전에 오른쪽 장면 버튼을 누릅니다.</p>
 <p>여기서는 C장조 안에서 한 마디씩 반복하는 예제를 합성합니다. 저장한 MIDI에는 각 마디의 음표가 시간 순서대로 들어갑니다. 96 BPM으로 열고 Drums에는 킥이 36번에 있는 드럼 키트, Bass에는 베이스, Chords에는 건반 음색을 넣으세요.</p></details>
 </section>
+<section class="bay" id="comp" hidden aria-labelledby="comp-title">
+<h2 id="comp-title">한 번 친 음이 왜 두 번 들릴까요?</h2>
+<p>먼저 <strong>이은 곳만</strong>을 눌러 보세요. 네 마디를 두 번 연주했다고 가정하고 앞의 두 마디는 A, 뒤는 B에서 골랐습니다. 세 번째 마디 첫 박을 A는 70 ms 빨리, B는 70 ms 늦게 칩니다.</p>
+<div class="cut-settings">
+<label>앞쪽<select id="cut-left"><option>A</option><option>B</option></select></label>
+<label>뒤쪽<select id="cut-right"><option>B</option><option>A</option></select></label>
+<label>겹치기<select id="cut-fade"><option value="0">0 ms</option><option value="10">10 ms</option><option value="40">40 ms</option></select></label>
+</div>
+<div class="cut-view" aria-hidden="true">
+<div><b>A</b><svg viewBox="0 0 700 88" preserveAspectRatio="none">
+<path d="M0 44H700 M350 0V88" stroke="#b3becd" stroke-dasharray="5 5" stroke-width="2"></path>
+<path id="cut-A" stroke="currentColor" stroke-width="1.6"></path>
+<rect class="cut-span" y="0" height="88" fill="#f59e0b" opacity=".25"></rect>
+<path class="cut-line" d="M0 0V88" stroke="#b74923" stroke-width="4"></path>
+</svg></div><div><b>B</b><svg viewBox="0 0 700 88" preserveAspectRatio="none">
+<path d="M0 44H700 M350 0V88" stroke="#b3becd" stroke-dasharray="5 5" stroke-width="2"></path>
+<path id="cut-B" stroke="currentColor" stroke-width="1.6"></path>
+<rect class="cut-span" y="0" height="88" fill="#f59e0b" opacity=".25"></rect>
+<path class="cut-line" d="M0 0V88" stroke="#b74923" stroke-width="4"></path>
+</svg></div><div><b>결과</b><svg viewBox="0 0 700 88" preserveAspectRatio="none">
+<path d="M0 44H700 M350 0V88" stroke="#b3becd" stroke-dasharray="5 5" stroke-width="2"></path>
+<path id="cut-결과" stroke="currentColor" stroke-width="1.6"></path>
+<rect class="cut-span" y="0" height="88" fill="#f59e0b" opacity=".25"></rect>
+<path class="cut-line" d="M0 0V88" stroke="#b74923" stroke-width="4"></path>
+</svg></div>
+<footer><span>3.65초</span><span>4초</span><span>4.35초</span></footer>
+</div>
+<label>바꾸는 지점 <strong id="cut-read"></strong>
+<input id="cut-offset" type="range" min="-200" max="200" step="10" value="0"></label>
+<div class="choices">
+<button data-cut-play="short">이은 곳만 · 1.2초</button><button data-cut-play="mix">전체 듣기</button>
+<button data-cut-play="A">A 듣기</button><button data-cut-play="B">B 듣기</button>
+<button id="cut-stop">정지</button><button id="cut-reset">처음으로</button>
+</div>
+<p role="status" id="cut-hint"></p>
+<details><summary>두 파일로 직접 편집하기</summary>
+<p>브라우저에서 합성한 연습용 소리입니다. 120 BPM, 4/4로 프로젝트를 열고 A와 B를 각각 다른 트랙의 첫 박에 맞추세요. 자동으로 길이가 바뀌지 않았는지 확인합니다. 5마디 첫 박에서 두 파일이 함께 끝나면 맞습니다.</p>
+<p>각각 3.85초에서 잘라 A 앞부분과 B 뒷부분만 켜 보세요. 둘을 합친 소리와 여기서 같은 위치로 이은 결과를 번갈아 들어 보세요. 각 파일은 8초, 48 kHz, 16비트 WAV이며 좌우에 같은 소리가 들어 있습니다. 재생 음량은 파일에 반영되지 않습니다.</p>
+<div class="choices"><button data-cut-save="A">A 받기</button><button data-cut-save="B">B 받기</button><button data-cut-save="mix">현재 결과 받기</button></div>
+</details>
+</section>
+<style>
+#comp .cut-settings{display:grid;gap:.8rem;grid-template-columns:1fr 1fr 1.6fr}
+#comp .cut-settings label{min-width:0}
+#comp select,#cut-offset{display:block;width:100%;min-width:0;min-height:44px;margin:4px 0 0}
+#comp select{appearance:auto;border:1px solid #cdcac2;background:white;color:#212120;font:inherit;border-radius:10px;padding:0 .3rem}
+#comp .cut-view{margin:1rem 0;font-variant-numeric:tabular-nums}
+#comp .cut-view>div{display:grid;grid-template-columns:3rem 1fr;align-items:center;margin:.25rem 0}
+#comp .cut-view svg{width:100%;height:3.4rem;background:#eff5fa;color:#24619e;border-radius:6px}
+#comp .cut-view div:nth-child(2) svg{color:#7a51ad}
+#comp .cut-view div:nth-child(3) svg{color:#086e61;background:#e3f6f3}
+#comp .cut-view footer{display:flex;justify-content:space-between;margin-left:3rem;font-size:.82rem}
+#cut-hint{min-height:3em;padding:.8rem 0}
+</style>
 <section id="routing" class="bay" hidden aria-labelledby="wire-title" data-astro-cid-axl75ppb>
 <h2 id="wire-title" data-astro-cid-axl75ppb>헤드폰엔 들리는데, 녹음은 왜 비었을까?</h2>
 <p data-astro-cid-axl75ppb>마이크는 인터페이스 1번에 꽂았고 전체 녹음 버튼도 눌렀습니다. 목소리 대신 짧은 세 음으로 <strong data-astro-cid-axl75ppb>헤드폰과 녹음 트랙</strong>을 따로 확인해 보세요. 실제 마이크는 쓰지 않습니다.</p>
@@ -269,7 +323,7 @@
 <div class="studio-foot"><button id="quiet">소리 정지</button><label>실습 음량 <input type="range" id="level" min="0" max="100" value="30"></label><span id="sound-status" role="status"></span></div>
 <h2>강의 속 실습 이어 하기</h2><div class="nextlab"><a href="/2026/05/logic-pro-1.html"><small>오디오 · MIDI</small>60초 데모에서 악기가 들어오는 순간 찾기 ↗</a><a href="/2026/06/ableton-live-bass-kick.html"><small>비교 듣기</small>킥과 베이스가 겹칠 때, 길이 바꿔 듣기 ↗</a><a href="/2026/06/sound-basics-phase-changes-sound.html"><small>파형 실습</small>두 파형을 겹쳐서 위상 차이 확인하기 ↗</a><a href="/2026/06/sound-basics-musical-tempo-delay.html"><small>BPM 계산</small>내 곡의 템포에 맞춰 딜레이 시간 구하기 ↗</a><a href="/2026/05/logic-pro-bounce-mp3wav.html"><small>파일 검사</small>내보낸 WAV 파일의 길이와 형식 비교하기 ↗</a><a href="/2026/06/ableton-live-export-audiovideo-wavmp3.html"><small>오디오 비교</small>6초와 8초 WAV에서 잘린 마디 찾기 ↗</a></div>
 </div>
-<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.DPkbCwYd.js"></script>
+<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.C5ZaMVlU.js"></script>
 </main>
 <footer class="foot"><div class="wrap"><div><a class="logo" href="/"><img src="/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/p/blog-page.html">소개</a><a href="/p/blog-page_31.html">문의</a><a href="/p/blog-page_563.html">개인정보처리방침</a><a href="/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
 <script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
