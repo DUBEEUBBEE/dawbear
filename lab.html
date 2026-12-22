@@ -17,7 +17,7 @@
 <header><a href="/">DAWBEAR</a>　/　실습실<h1>곡을 찾고 소리로 익히는 음악 실습실</h1>
 <p>좋아하는 노래의 키와 템포를 찾거나, 같은 소리에 효과를 걸기 전과 후를 들어 보세요.</p></header>
 <nav class="modes" aria-label="실습 고르기">
-<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#session">클립 연주</a><a href="#comp">테이크 잇기</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
+<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#session">클립 연주</a><a href="#comp">테이크 잇기</a><a href="#form32">후렴의 시작</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
 <noscript>소리를 만들고 곡을 찾으려면 브라우저에서 JavaScript를 켜 주세요. 아래 강의는 바로 읽을 수 있습니다.</noscript>
 <section class="bay" id="song">
 <h2>곡의 키와 BPM 찾기</h2>
@@ -225,6 +225,55 @@
 #comp .cut-view footer{display:flex;justify-content:space-between;margin-left:3rem;font-size:.82rem}
 #cut-hint{min-height:3em;padding:.8rem 0}
 </style>
+<section class="bay" id="form32" hidden aria-labelledby="form-title">
+<h2 id="form-title">후렴을 한 마디 먼저 들려준다면?</h2>
+<p>15~18마디를 들어 보세요. 17마디에 처음 들리는 높은 도·미·솔이 후렴의 시작입니다. 이번에는 16마디에도 같은 세 음을 넣어 보세요. 어느 쪽에서 후렴이 더 또렷한가요?</p>
+<div class="form-buttons choices">
+<button data-part-start="15" data-part-end="18">15~18마디 듣기</button>
+<button data-part-start="1" data-part-end="32">전체 64초</button>
+<button id="form-stop">정지</button>
+</div>
+<label class="form-extra"><input type="checkbox" id="form-early">한 마디 먼저 예고</label>
+<p id="form-summary" role="status"></p>
+<div class="form-map">
+<span>구간</span>
+<button data-part-start="1" data-part-end="8">도입<small>1~8</small></button><button data-part-start="9" data-part-end="16">벌스<small>9~16</small></button><button data-part-start="17" data-part-end="24">후렴<small>17~24</small></button><button data-part-start="25" data-part-end="32">마무리<small>25~32</small></button>
+
+<span>드럼</span>
+<span class="form-line"><i data-num="1" data-voice="1"></i><i data-num="2" data-voice="1"></i><i data-num="3" data-voice="1"></i><i data-num="4" data-voice="1"></i><i data-num="5" data-voice="1"></i><i data-num="6" data-voice="1"></i><i data-num="7" data-voice="1"></i><i data-num="8" data-voice="1"></i></span><span class="form-line"><i data-num="9" data-voice="1" class="has"></i><i data-num="10" data-voice="1" class="has"></i><i data-num="11" data-voice="1" class="has"></i><i data-num="12" data-voice="1" class="has"></i><i data-num="13" data-voice="1" class="has"></i><i data-num="14" data-voice="1" class="has"></i><i data-num="15" data-voice="1" class="has"></i><i data-num="16" data-voice="1" class="has"></i></span><span class="form-line"><i data-num="17" data-voice="1" class="has"></i><i data-num="18" data-voice="1" class="has"></i><i data-num="19" data-voice="1" class="has"></i><i data-num="20" data-voice="1" class="has"></i><i data-num="21" data-voice="1" class="has"></i><i data-num="22" data-voice="1" class="has"></i><i data-num="23" data-voice="1" class="has"></i><i data-num="24" data-voice="1" class="has"></i></span><span class="form-line"><i data-num="25" data-voice="1"></i><i data-num="26" data-voice="1"></i><i data-num="27" data-voice="1"></i><i data-num="28" data-voice="1"></i><i data-num="29" data-voice="1"></i><i data-num="30" data-voice="1"></i><i data-num="31" data-voice="1"></i><i data-num="32" data-voice="1"></i></span>
+
+<span>베이스</span>
+<span class="form-line"><i data-num="1" data-voice="2"></i><i data-num="2" data-voice="2"></i><i data-num="3" data-voice="2"></i><i data-num="4" data-voice="2"></i><i data-num="5" data-voice="2"></i><i data-num="6" data-voice="2"></i><i data-num="7" data-voice="2"></i><i data-num="8" data-voice="2"></i></span><span class="form-line"><i data-num="9" data-voice="2" class="has"></i><i data-num="10" data-voice="2" class="has"></i><i data-num="11" data-voice="2" class="has"></i><i data-num="12" data-voice="2" class="has"></i><i data-num="13" data-voice="2" class="has"></i><i data-num="14" data-voice="2" class="has"></i><i data-num="15" data-voice="2" class="has"></i><i data-num="16" data-voice="2" class="has"></i></span><span class="form-line"><i data-num="17" data-voice="2" class="has"></i><i data-num="18" data-voice="2" class="has"></i><i data-num="19" data-voice="2" class="has"></i><i data-num="20" data-voice="2" class="has"></i><i data-num="21" data-voice="2" class="has"></i><i data-num="22" data-voice="2" class="has"></i><i data-num="23" data-voice="2" class="has"></i><i data-num="24" data-voice="2" class="has"></i></span><span class="form-line"><i data-num="25" data-voice="2"></i><i data-num="26" data-voice="2"></i><i data-num="27" data-voice="2"></i><i data-num="28" data-voice="2"></i><i data-num="29" data-voice="2"></i><i data-num="30" data-voice="2"></i><i data-num="31" data-voice="2"></i><i data-num="32" data-voice="2"></i></span>
+
+<span>코드</span>
+<span class="form-line"><i data-num="1" data-voice="3" class="has"></i><i data-num="2" data-voice="3" class="has"></i><i data-num="3" data-voice="3" class="has"></i><i data-num="4" data-voice="3" class="has"></i><i data-num="5" data-voice="3" class="has"></i><i data-num="6" data-voice="3" class="has"></i><i data-num="7" data-voice="3" class="has"></i><i data-num="8" data-voice="3" class="has"></i></span><span class="form-line"><i data-num="9" data-voice="3" class="has"></i><i data-num="10" data-voice="3" class="has"></i><i data-num="11" data-voice="3" class="has"></i><i data-num="12" data-voice="3" class="has"></i><i data-num="13" data-voice="3" class="has"></i><i data-num="14" data-voice="3" class="has"></i><i data-num="15" data-voice="3" class="has"></i><i data-num="16" data-voice="3" class="has"></i></span><span class="form-line"><i data-num="17" data-voice="3" class="has"></i><i data-num="18" data-voice="3" class="has"></i><i data-num="19" data-voice="3" class="has"></i><i data-num="20" data-voice="3" class="has"></i><i data-num="21" data-voice="3" class="has"></i><i data-num="22" data-voice="3" class="has"></i><i data-num="23" data-voice="3" class="has"></i><i data-num="24" data-voice="3" class="has"></i></span><span class="form-line"><i data-num="25" data-voice="3" class="has"></i><i data-num="26" data-voice="3" class="has"></i><i data-num="27" data-voice="3" class="has"></i><i data-num="28" data-voice="3" class="has"></i><i data-num="29" data-voice="3" class="has"></i><i data-num="30" data-voice="3" class="has"></i><i data-num="31" data-voice="3" class="has"></i><i data-num="32" data-voice="3" class="has"></i></span>
+
+<span>멜로디</span>
+<span class="form-line"><i data-num="1" data-voice="4"></i><i data-num="2" data-voice="4"></i><i data-num="3" data-voice="4"></i><i data-num="4" data-voice="4"></i><i data-num="5" data-voice="4"></i><i data-num="6" data-voice="4"></i><i data-num="7" data-voice="4"></i><i data-num="8" data-voice="4"></i></span><span class="form-line"><i data-num="9" data-voice="4"></i><i data-num="10" data-voice="4"></i><i data-num="11" data-voice="4"></i><i data-num="12" data-voice="4"></i><i data-num="13" data-voice="4"></i><i data-num="14" data-voice="4"></i><i data-num="15" data-voice="4"></i><i data-num="16" data-voice="4"></i></span><span class="form-line"><i data-num="17" data-voice="4" class="has"></i><i data-num="18" data-voice="4" class="has"></i><i data-num="19" data-voice="4" class="has"></i><i data-num="20" data-voice="4" class="has"></i><i data-num="21" data-voice="4" class="has"></i><i data-num="22" data-voice="4" class="has"></i><i data-num="23" data-voice="4" class="has"></i><i data-num="24" data-voice="4" class="has"></i></span><span class="form-line"><i data-num="25" data-voice="4" class="has"></i><i data-num="26" data-voice="4" class="has"></i><i data-num="27" data-voice="4" class="has"></i><i data-num="28" data-voice="4" class="has"></i><i data-num="29" data-voice="4" class="has"></i><i data-num="30" data-voice="4" class="has"></i><i data-num="31" data-voice="4" class="has"></i><i data-num="32" data-voice="4" class="has"></i></span>
+
+</div>
+<p id="form-now">한 칸은 한 마디입니다. 구간 이름을 누르면 그 여덟 마디만 들립니다.</p>
+<fieldset class="form-tracks"><legend>같이 들을 악기</legend>
+<label><input type="checkbox" value="1" checked>드럼</label><label><input type="checkbox" value="2" checked>베이스</label><label><input type="checkbox" value="3" checked>코드</label><label><input type="checkbox" value="4" checked>멜로디</label>
+</fieldset>
+<p>드럼을 빼면 25마디의 변화가 얼마나 남을까요? 베이스도 빼고 후렴과 마무리를 번갈아 들어 보세요. 이 두 구간은 남은 두 악기의 음표가 같습니다.</p>
+<p>120 BPM, 4/4박자입니다. <a href="/2026/06/ableton-live-1-clip-arrangement.html#db-study-demo-material">1분 데모 MIDI 파일</a>의 352개 음표를 브라우저에서 합성해 연주합니다. ‘한 마디 먼저 예고’를 켜면 세 음만 더합니다. 원본 파일은 그대로입니다.</p>
+</section>
+<style>
+#form32 .form-map{display:grid;grid-template-columns:1.15fr repeat(4,1fr);gap:.4rem .25rem;align-items:center;font-size:clamp(.76rem,2.6vw,.95rem);margin-top:1rem}
+#form32 .form-map button{padding:.55rem 0;font-size:inherit;min-width:0}
+#form32 .form-map small{display:block;font-size:.8em}
+#form32 .form-line{display:flex;gap:1px;height:1.25rem}
+#form32 i{display:block;flex:1;background:#deded9;border-radius:2px}
+#form32 .has{background:#4d61be}
+#form32 i[data-voice="4"].has{background:#077964}
+#form32 i.now{outline:2px solid #1e1c1a;outline-offset:1px;z-index:1}
+#form32 .form-tracks{display:flex;gap:.12rem .95rem;flex-wrap:wrap;border:1px solid #c8c7bf;border-radius:14px;margin:1rem 0;min-width:0}
+#form32 label{display:flex;align-items:center;gap:.48rem;min-height:44px;cursor:pointer}
+#form32 input{width:1.2rem;height:1.2rem;margin:0;accent-color:#0b6d5d}
+#form32 #form-now{min-height:3.1em}
+#form32 #form-summary{font-weight:700;margin:.25rem 0}
+</style>
 <section id="routing" class="bay" hidden aria-labelledby="wire-title" data-astro-cid-axl75ppb>
 <h2 id="wire-title" data-astro-cid-axl75ppb>헤드폰엔 들리는데, 녹음은 왜 비었을까?</h2>
 <p data-astro-cid-axl75ppb>마이크는 인터페이스 1번에 꽂았고 전체 녹음 버튼도 눌렀습니다. 목소리 대신 짧은 세 음으로 <strong data-astro-cid-axl75ppb>헤드폰과 녹음 트랙</strong>을 따로 확인해 보세요. 실제 마이크는 쓰지 않습니다.</p>
@@ -323,7 +372,7 @@
 <div class="studio-foot"><button id="quiet">소리 정지</button><label>실습 음량 <input type="range" id="level" min="0" max="100" value="30"></label><span id="sound-status" role="status"></span></div>
 <h2>강의 속 실습 이어 하기</h2><div class="nextlab"><a href="/2026/05/logic-pro-1.html"><small>오디오 · MIDI</small>60초 데모에서 악기가 들어오는 순간 찾기 ↗</a><a href="/2026/06/ableton-live-bass-kick.html"><small>비교 듣기</small>킥과 베이스가 겹칠 때, 길이 바꿔 듣기 ↗</a><a href="/2026/06/sound-basics-phase-changes-sound.html"><small>파형 실습</small>두 파형을 겹쳐서 위상 차이 확인하기 ↗</a><a href="/2026/06/sound-basics-musical-tempo-delay.html"><small>BPM 계산</small>내 곡의 템포에 맞춰 딜레이 시간 구하기 ↗</a><a href="/2026/05/logic-pro-bounce-mp3wav.html"><small>파일 검사</small>내보낸 WAV 파일의 길이와 형식 비교하기 ↗</a><a href="/2026/06/ableton-live-export-audiovideo-wavmp3.html"><small>오디오 비교</small>6초와 8초 WAV에서 잘린 마디 찾기 ↗</a></div>
 </div>
-<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.C5ZaMVlU.js"></script>
+<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.kYMMmn2i.js"></script>
 </main>
 <footer class="foot"><div class="wrap"><div><a class="logo" href="/"><img src="/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/p/blog-page.html">소개</a><a href="/p/blog-page_31.html">문의</a><a href="/p/blog-page_563.html">개인정보처리방침</a><a href="/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
 <script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
