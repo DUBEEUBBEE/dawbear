@@ -17,7 +17,7 @@
 <header><a href="/">DAWBEAR</a>　/　실습실<h1>곡을 찾고 소리로 익히는 음악 실습실</h1>
 <p>좋아하는 노래의 키와 템포를 찾거나, 같은 소리에 효과를 걸기 전과 후를 들어 보세요.</p></header>
 <nav class="modes" aria-label="실습 고르기">
-<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#session">클립 연주</a><a href="#comp">테이크 잇기</a><a href="#form32">후렴의 시작</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
+<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#session">클립 연주</a><a href="#comp">테이크 잇기</a><a href="#form32">후렴의 시작</a><a href="#beat64">드럼 64칸</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
 <noscript>소리를 만들고 곡을 찾으려면 브라우저에서 JavaScript를 켜 주세요. 아래 강의는 바로 읽을 수 있습니다.</noscript>
 <section class="bay" id="song">
 <h2>곡의 키와 BPM 찾기</h2>
@@ -274,6 +274,74 @@
 #form32 #form-now{min-height:3.1em}
 #form32 #form-summary{font-weight:700;margin:.25rem 0}
 </style>
+<section class="bay" id="beat64" hidden aria-labelledby="beat-title">
+<h2 id="beat-title">마지막 킥을 딱 한 번만 치려면?</h2>
+<p>한 마디가 열여섯 칸입니다. 16번에 킥을 넣고 네 번 반복하면 매번 ‘쿵’이 붙습니다. 마지막 한 번만 남기려면 네 번째 마디의 16번, 처음부터 세어 64번에 넣어야 합니다.</p>
+<div class="beat-picks">
+<label>기본 킥<select id="beat-kick"><option>1·3박</option><option>매 박</option></select></label>
+<label>하이햇<select id="beat-hat"><option value="eight">여덟 번</option><option value="on">정박 네 번</option><option value="off">사이 네 번</option></select></label>
+<label>추가 킥<select id="beat-fill"><option value="each">매 마디 끝</option><option value="last">네 번째 끝</option><option value="none">없음</option></select></label>
+</div>
+<div class="beat-grid">
+<div data-beat-bar="1">
+<b>1마디</b><small>1</small><small>2</small><small>3</small><small>4</small><small>5</small><small>6</small><small>7</small><small>8</small><small>9</small><small>10</small><small>11</small><small>12</small><small>13</small><small>14</small><small>15</small><small>16</small>
+
+<span>킥</span><i data-hit="36-1"></i><i data-hit="36-2"></i><i data-hit="36-3"></i><i data-hit="36-4"></i><i data-hit="36-5"></i><i data-hit="36-6"></i><i data-hit="36-7"></i><i data-hit="36-8"></i><i data-hit="36-9"></i><i data-hit="36-10"></i><i data-hit="36-11"></i><i data-hit="36-12"></i><i data-hit="36-13"></i><i data-hit="36-14"></i><i data-hit="36-15"></i><i data-hit="36-16"></i>
+
+<span>스네어</span><i data-hit="38-1"></i><i data-hit="38-2"></i><i data-hit="38-3"></i><i data-hit="38-4"></i><i data-hit="38-5"></i><i data-hit="38-6"></i><i data-hit="38-7"></i><i data-hit="38-8"></i><i data-hit="38-9"></i><i data-hit="38-10"></i><i data-hit="38-11"></i><i data-hit="38-12"></i><i data-hit="38-13"></i><i data-hit="38-14"></i><i data-hit="38-15"></i><i data-hit="38-16"></i>
+
+<span>하이햇</span><i data-hit="42-1"></i><i data-hit="42-2"></i><i data-hit="42-3"></i><i data-hit="42-4"></i><i data-hit="42-5"></i><i data-hit="42-6"></i><i data-hit="42-7"></i><i data-hit="42-8"></i><i data-hit="42-9"></i><i data-hit="42-10"></i><i data-hit="42-11"></i><i data-hit="42-12"></i><i data-hit="42-13"></i><i data-hit="42-14"></i><i data-hit="42-15"></i><i data-hit="42-16"></i>
+
+</div><div data-beat-bar="2">
+<b>2마디</b><small>1</small><small>2</small><small>3</small><small>4</small><small>5</small><small>6</small><small>7</small><small>8</small><small>9</small><small>10</small><small>11</small><small>12</small><small>13</small><small>14</small><small>15</small><small>16</small>
+
+<span>킥</span><i data-hit="36-17"></i><i data-hit="36-18"></i><i data-hit="36-19"></i><i data-hit="36-20"></i><i data-hit="36-21"></i><i data-hit="36-22"></i><i data-hit="36-23"></i><i data-hit="36-24"></i><i data-hit="36-25"></i><i data-hit="36-26"></i><i data-hit="36-27"></i><i data-hit="36-28"></i><i data-hit="36-29"></i><i data-hit="36-30"></i><i data-hit="36-31"></i><i data-hit="36-32"></i>
+
+<span>스네어</span><i data-hit="38-17"></i><i data-hit="38-18"></i><i data-hit="38-19"></i><i data-hit="38-20"></i><i data-hit="38-21"></i><i data-hit="38-22"></i><i data-hit="38-23"></i><i data-hit="38-24"></i><i data-hit="38-25"></i><i data-hit="38-26"></i><i data-hit="38-27"></i><i data-hit="38-28"></i><i data-hit="38-29"></i><i data-hit="38-30"></i><i data-hit="38-31"></i><i data-hit="38-32"></i>
+
+<span>하이햇</span><i data-hit="42-17"></i><i data-hit="42-18"></i><i data-hit="42-19"></i><i data-hit="42-20"></i><i data-hit="42-21"></i><i data-hit="42-22"></i><i data-hit="42-23"></i><i data-hit="42-24"></i><i data-hit="42-25"></i><i data-hit="42-26"></i><i data-hit="42-27"></i><i data-hit="42-28"></i><i data-hit="42-29"></i><i data-hit="42-30"></i><i data-hit="42-31"></i><i data-hit="42-32"></i>
+
+</div><div data-beat-bar="3">
+<b>3마디</b><small>1</small><small>2</small><small>3</small><small>4</small><small>5</small><small>6</small><small>7</small><small>8</small><small>9</small><small>10</small><small>11</small><small>12</small><small>13</small><small>14</small><small>15</small><small>16</small>
+
+<span>킥</span><i data-hit="36-33"></i><i data-hit="36-34"></i><i data-hit="36-35"></i><i data-hit="36-36"></i><i data-hit="36-37"></i><i data-hit="36-38"></i><i data-hit="36-39"></i><i data-hit="36-40"></i><i data-hit="36-41"></i><i data-hit="36-42"></i><i data-hit="36-43"></i><i data-hit="36-44"></i><i data-hit="36-45"></i><i data-hit="36-46"></i><i data-hit="36-47"></i><i data-hit="36-48"></i>
+
+<span>스네어</span><i data-hit="38-33"></i><i data-hit="38-34"></i><i data-hit="38-35"></i><i data-hit="38-36"></i><i data-hit="38-37"></i><i data-hit="38-38"></i><i data-hit="38-39"></i><i data-hit="38-40"></i><i data-hit="38-41"></i><i data-hit="38-42"></i><i data-hit="38-43"></i><i data-hit="38-44"></i><i data-hit="38-45"></i><i data-hit="38-46"></i><i data-hit="38-47"></i><i data-hit="38-48"></i>
+
+<span>하이햇</span><i data-hit="42-33"></i><i data-hit="42-34"></i><i data-hit="42-35"></i><i data-hit="42-36"></i><i data-hit="42-37"></i><i data-hit="42-38"></i><i data-hit="42-39"></i><i data-hit="42-40"></i><i data-hit="42-41"></i><i data-hit="42-42"></i><i data-hit="42-43"></i><i data-hit="42-44"></i><i data-hit="42-45"></i><i data-hit="42-46"></i><i data-hit="42-47"></i><i data-hit="42-48"></i>
+
+</div><div data-beat-bar="4">
+<b>4마디</b><small>1</small><small>2</small><small>3</small><small>4</small><small>5</small><small>6</small><small>7</small><small>8</small><small>9</small><small>10</small><small>11</small><small>12</small><small>13</small><small>14</small><small>15</small><small>16</small>
+
+<span>킥</span><i data-hit="36-49"></i><i data-hit="36-50"></i><i data-hit="36-51"></i><i data-hit="36-52"></i><i data-hit="36-53"></i><i data-hit="36-54"></i><i data-hit="36-55"></i><i data-hit="36-56"></i><i data-hit="36-57"></i><i data-hit="36-58"></i><i data-hit="36-59"></i><i data-hit="36-60"></i><i data-hit="36-61"></i><i data-hit="36-62"></i><i data-hit="36-63"></i><i data-hit="36-64"></i>
+
+<span>스네어</span><i data-hit="38-49"></i><i data-hit="38-50"></i><i data-hit="38-51"></i><i data-hit="38-52"></i><i data-hit="38-53"></i><i data-hit="38-54"></i><i data-hit="38-55"></i><i data-hit="38-56"></i><i data-hit="38-57"></i><i data-hit="38-58"></i><i data-hit="38-59"></i><i data-hit="38-60"></i><i data-hit="38-61"></i><i data-hit="38-62"></i><i data-hit="38-63"></i><i data-hit="38-64"></i>
+
+<span>하이햇</span><i data-hit="42-49"></i><i data-hit="42-50"></i><i data-hit="42-51"></i><i data-hit="42-52"></i><i data-hit="42-53"></i><i data-hit="42-54"></i><i data-hit="42-55"></i><i data-hit="42-56"></i><i data-hit="42-57"></i><i data-hit="42-58"></i><i data-hit="42-59"></i><i data-hit="42-60"></i><i data-hit="42-61"></i><i data-hit="42-62"></i><i data-hit="42-63"></i><i data-hit="42-64"></i>
+
+</div>
+</div>
+<p id="beat-info" role="status"></p>
+<div class="choices"><button id="beat-play">네 마디 재생</button><button id="beat-stop">정지</button><button id="beat-save">MIDI 받기</button></div>
+<p>120 BPM · 4/4박자 · 총 8초입니다. 소리는 브라우저에서 만들고 MIDI에는 연주 정보만 넣습니다. 파일을 드럼 트랙에 놓고 킥 36, 스네어 38, 닫힌 하이햇 42가 맞는지 보세요.</p>
+<details><summary>강의 화면과 맞춰 보기</summary>
+<p>기본 연습은 추가 킥을 ‘없음’으로 둡니다. Logic의 매 박 킥 화면은 ‘매 박’과 ‘여덟 번’, Live의 808 예시는 ‘매 박’과 ‘사이 네 번’입니다. 한 줄만 바꿔 가며 몇 칸에서 킥과 하이햇이 동시에 나는지 세어 보세요.</p>
+</details>
+</section>
+<style>
+#beat64 .beat-picks{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr))}
+#beat64 label{margin:0;padding:0}
+#beat64 select{display:block;width:100%;font:inherit;border:1px solid #cec9be;border-radius:10px;padding:.42rem;min-height:44px;background:#fff;color:#212120}
+#beat64 .beat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:.8rem;margin-top:1rem}
+#beat64 [data-beat-bar]{display:grid;grid-template-columns:3.1rem repeat(16,1fr);gap:2px 1px;font-size:.82rem;align-items:center;padding:.45rem .25rem;border-radius:8px;background:#eeeae3}
+#beat64 [data-beat-bar].playing{outline:3px solid #0e7566}
+#beat64 small{text-align:center;white-space:nowrap;font:clamp(9px,2.6vw,12px)/1.5 Arial,sans-serif;font-variant-numeric:tabular-nums}
+#beat64 i{background:#d9d6ce;border-radius:2px;height:1rem}
+#beat64 i:nth-child(17n+2),#beat64 i:nth-child(17n+6),#beat64 i:nth-child(17n+10),#beat64 i:nth-child(17n+14){box-shadow:inset 2px 0 #89847c}
+#beat64 i.hit{background:#155e74;box-shadow:none}
+#beat64 i.hit[data-hit^="36-"]{background:#aa4219}
+#beat64 i.hit[data-hit^="38-"]{background:#70429b}
+</style>
 <section id="routing" class="bay" hidden aria-labelledby="wire-title" data-astro-cid-axl75ppb>
 <h2 id="wire-title" data-astro-cid-axl75ppb>헤드폰엔 들리는데, 녹음은 왜 비었을까?</h2>
 <p data-astro-cid-axl75ppb>마이크는 인터페이스 1번에 꽂았고 전체 녹음 버튼도 눌렀습니다. 목소리 대신 짧은 세 음으로 <strong data-astro-cid-axl75ppb>헤드폰과 녹음 트랙</strong>을 따로 확인해 보세요. 실제 마이크는 쓰지 않습니다.</p>
@@ -372,7 +440,7 @@
 <div class="studio-foot"><button id="quiet">소리 정지</button><label>실습 음량 <input type="range" id="level" min="0" max="100" value="30"></label><span id="sound-status" role="status"></span></div>
 <h2>강의 속 실습 이어 하기</h2><div class="nextlab"><a href="/2026/05/logic-pro-1.html"><small>오디오 · MIDI</small>60초 데모에서 악기가 들어오는 순간 찾기 ↗</a><a href="/2026/06/ableton-live-bass-kick.html"><small>비교 듣기</small>킥과 베이스가 겹칠 때, 길이 바꿔 듣기 ↗</a><a href="/2026/06/sound-basics-phase-changes-sound.html"><small>파형 실습</small>두 파형을 겹쳐서 위상 차이 확인하기 ↗</a><a href="/2026/06/sound-basics-musical-tempo-delay.html"><small>BPM 계산</small>내 곡의 템포에 맞춰 딜레이 시간 구하기 ↗</a><a href="/2026/05/logic-pro-bounce-mp3wav.html"><small>파일 검사</small>내보낸 WAV 파일의 길이와 형식 비교하기 ↗</a><a href="/2026/06/ableton-live-export-audiovideo-wavmp3.html"><small>오디오 비교</small>6초와 8초 WAV에서 잘린 마디 찾기 ↗</a></div>
 </div>
-<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.sHmbwbi8.js"></script>
+<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.iwCKxE32.js"></script>
 </main>
 <footer class="foot"><div class="wrap"><div><a class="logo" href="/"><img src="/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/p/blog-page.html">소개</a><a href="/p/blog-page_31.html">문의</a><a href="/p/blog-page_563.html">개인정보처리방침</a><a href="/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
 <script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
