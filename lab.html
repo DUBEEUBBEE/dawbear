@@ -6,7 +6,7 @@
 <link rel="canonical" href="https://dawbear.tech/lab.html">
 <meta property="og:title" content="음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련 | DAWBEAR"><meta property="og:description" content="곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다."><meta property="og:type" content="website"><meta property="og:url" content="https://dawbear.tech/lab.html"><meta property="og:site_name" content="DAWBEAR">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련","url":"https://dawbear.tech/lab.html","image":"https://dawbear.tech/share-home.png","description":"곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다.","inLanguage":"ko-KR"}]}</script>
-<link rel="stylesheet" href="/_astro/lab.DjOGliBl.css">
+<link rel="stylesheet" href="/_astro/lab.B4rIjreO.css">
 <link rel="stylesheet" href="/_astro/Shell.CH6W2cyY.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
 <header class="mast"><div class="wrap topbar"><a class="logo" href="/"><img src="/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
 <nav aria-label="주 메뉴"><a href="/">홈</a><a href="/p/curriculum.html">전체 강의</a><a href="/lab.html" aria-current="page">실습실</a><a href="/p/blog-page.html">소개</a></nav>
@@ -17,7 +17,7 @@
 <header><a href="/">DAWBEAR</a>　/　실습실<h1>곡을 찾고 소리로 익히는 음악 실습실</h1>
 <p>좋아하는 노래의 키와 템포를 찾거나, 같은 소리에 효과를 걸기 전과 후를 들어 보세요.</p></header>
 <nav class="modes" aria-label="실습 고르기">
-<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#stereo">좌우와 모노</a><a href="#limit">리미터</a><a href="#session">클립 연주</a><a href="#comp">테이크 잇기</a><a href="#form32">후렴의 시작</a><a href="#beat64">드럼 64칸</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
+<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#stereo">좌우와 모노</a><a href="#limit">리미터</a><a href="#phrase">멜로디</a><a href="#session">클립 연주</a><a href="#comp">테이크 잇기</a><a href="#form32">후렴의 시작</a><a href="#beat64">드럼 64칸</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
 <noscript>소리를 만들고 곡을 찾으려면 브라우저에서 JavaScript를 켜 주세요. 아래 강의는 바로 읽을 수 있습니다.</noscript>
 <section class="bay" id="song">
 <h2>곡의 키와 BPM 찾기</h2>
@@ -197,6 +197,55 @@
 <p data-astro-cid-ka6wpxqv>브라우저에서 만든 120 BPM 연습입니다. 두 소리의 합이 −1 dBFS를 넘지 않게 샘플마다 즉시 줄이고 서서히 풀어 줍니다. 회복 시간은 줄어든 선형 게인의 약 63%가 되돌아오는 시간입니다. 실제 플러그인의 트루 피크나 지연 보상은 흉내 내지 않습니다.</p>
 <p data-astro-cid-ka6wpxqv>B는 입력에서 더한 만큼 마지막에 다시 내려 첫 마디의 크기를 A와 맞췄습니다. 건반만 들을 때도 두 악기로 계산한 감쇠를 그대로 적용합니다. 전체 곡의 체감 음량을 맞추는 방식과는 다릅니다.</p>
 <p data-astro-cid-ka6wpxqv>파일은 48 kHz·16비트 양쪽 동일 신호입니다. 120 BPM 프로젝트 첫 박에 넣고 3마디 시작점에서 자르세요. 처음 두 마디가 A, 다음 두 마디가 B입니다.</p>
+</details>
+</section>
+<section class="bay" id="phrase" data-astro-cid-bmllnxxr>
+<span hidden id="phrase-live" data-phrase-preset="live" data-astro-cid-bmllnxxr></span><span hidden id="phrase-scale" data-phrase-preset="scale" data-astro-cid-bmllnxxr></span><span hidden id="phrase-logic" data-phrase-preset="logic" data-astro-cid-bmllnxxr></span>
+<h2 data-astro-cid-bmllnxxr>한 음을 바꿔 듣는 네 마디</h2>
+<p data-astro-cid-bmllnxxr>기준과 바꾼 버전을 번갈아 들어 보세요. 한 칸은 반 박입니다. 막대가 높을수록 높은 음, 길수록 오래 누르는 음입니다.</p>
+<div class="options" data-astro-cid-bmllnxxr>
+<label data-astro-cid-bmllnxxr>연습 고르기<select id="phrase-example" data-astro-cid-bmllnxxr>
+<option value="live" data-astro-cid-bmllnxxr>끝의 레를 반 박 줄이기</option><option value="scale" data-astro-cid-bmllnxxr>셋째 박의 솔을 파로 바꾸기</option><option value="logic" data-astro-cid-bmllnxxr>둘째 마디 끝음을 미로 바꾸기</option>
+</select></label>
+<label data-astro-cid-bmllnxxr>빠르기 <output for="phrase-bpm" id="phrase-tempo" data-astro-cid-bmllnxxr>120 BPM</output>
+<input type="range" min="60" max="160" step="5" value="120" id="phrase-bpm" data-astro-cid-bmllnxxr></label>
+</div>
+<div class="choices" data-astro-cid-bmllnxxr>
+<button data-phrase="a" aria-pressed="true" data-astro-cid-bmllnxxr>A · 기준</button>
+<button data-phrase="b" aria-pressed="false" data-astro-cid-bmllnxxr>B · 한 음 바꾸기</button>
+</div>
+<p id="phrase-guide" aria-live="polite" data-astro-cid-bmllnxxr></p>
+<div class="mel-bars" data-astro-cid-bmllnxxr>
+<div class="mel-bar" data-astro-cid-bmllnxxr>
+<div class="mel-head" data-astro-cid-bmllnxxr><b data-astro-cid-bmllnxxr>1마디</b><span data-astro-cid-bmllnxxr></span></div>
+<div class="roll" data-astro-cid-bmllnxxr></div>
+<div class="ticks" aria-hidden="true" data-astro-cid-bmllnxxr><span data-astro-cid-bmllnxxr>1</span><span data-astro-cid-bmllnxxr>2</span><span data-astro-cid-bmllnxxr>3</span><span data-astro-cid-bmllnxxr>4</span><span data-astro-cid-bmllnxxr>5</span><span data-astro-cid-bmllnxxr>6</span><span data-astro-cid-bmllnxxr>7</span><span data-astro-cid-bmllnxxr>8</span></div>
+</div><div class="mel-bar" data-astro-cid-bmllnxxr>
+<div class="mel-head" data-astro-cid-bmllnxxr><b data-astro-cid-bmllnxxr>2마디</b><span data-astro-cid-bmllnxxr></span></div>
+<div class="roll" data-astro-cid-bmllnxxr></div>
+<div class="ticks" aria-hidden="true" data-astro-cid-bmllnxxr><span data-astro-cid-bmllnxxr>1</span><span data-astro-cid-bmllnxxr>2</span><span data-astro-cid-bmllnxxr>3</span><span data-astro-cid-bmllnxxr>4</span><span data-astro-cid-bmllnxxr>5</span><span data-astro-cid-bmllnxxr>6</span><span data-astro-cid-bmllnxxr>7</span><span data-astro-cid-bmllnxxr>8</span></div>
+</div><div class="mel-bar" data-astro-cid-bmllnxxr>
+<div class="mel-head" data-astro-cid-bmllnxxr><b data-astro-cid-bmllnxxr>3마디</b><span data-astro-cid-bmllnxxr></span></div>
+<div class="roll" data-astro-cid-bmllnxxr></div>
+<div class="ticks" aria-hidden="true" data-astro-cid-bmllnxxr><span data-astro-cid-bmllnxxr>1</span><span data-astro-cid-bmllnxxr>2</span><span data-astro-cid-bmllnxxr>3</span><span data-astro-cid-bmllnxxr>4</span><span data-astro-cid-bmllnxxr>5</span><span data-astro-cid-bmllnxxr>6</span><span data-astro-cid-bmllnxxr>7</span><span data-astro-cid-bmllnxxr>8</span></div>
+</div><div class="mel-bar" data-astro-cid-bmllnxxr>
+<div class="mel-head" data-astro-cid-bmllnxxr><b data-astro-cid-bmllnxxr>4마디</b><span data-astro-cid-bmllnxxr></span></div>
+<div class="roll" data-astro-cid-bmllnxxr></div>
+<div class="ticks" aria-hidden="true" data-astro-cid-bmllnxxr><span data-astro-cid-bmllnxxr>1</span><span data-astro-cid-bmllnxxr>2</span><span data-astro-cid-bmllnxxr>3</span><span data-astro-cid-bmllnxxr>4</span><span data-astro-cid-bmllnxxr>5</span><span data-astro-cid-bmllnxxr>6</span><span data-astro-cid-bmllnxxr>7</span><span data-astro-cid-bmllnxxr>8</span></div>
+</div>
+</div>
+<p class="muted" data-astro-cid-bmllnxxr>주황색은 두 버전에서 달라지는 음입니다. 빈칸은 쉽니다.</p>
+<label class="guide" data-astro-cid-bmllnxxr><input id="phrase-back" type="checkbox" checked data-astro-cid-bmllnxxr>반주 함께 듣기 · MIDI에도 포함</label>
+<div class="choices" data-astro-cid-bmllnxxr>
+<button id="phrase-play" class="go" data-astro-cid-bmllnxxr>네 마디 듣기</button>
+<button id="phrase-stop" data-astro-cid-bmllnxxr>정지</button>
+<button id="phrase-save" data-astro-cid-bmllnxxr>지금 버전 MIDI 받기</button>
+</div>
+<p role="status" id="phrase-status" data-astro-cid-bmllnxxr></p>
+<details data-astro-cid-bmllnxxr><summary data-astro-cid-bmllnxxr>내 프로그램에서 열어 보기</summary>
+<p data-astro-cid-bmllnxxr>멜로디는 Melody, 반주는 Guide 트랙입니다. MIDI에는 소리가 들어 있지 않으니 각 트랙에 악기를 지정하세요. 같은 음끼리 겹치는 곳이 있어 두 트랙은 따로 둡니다. 4/4박자로 불러온 뒤 빠르기를 위와 같게 맞추세요.</p>
+<p data-astro-cid-bmllnxxr>첫 예제는 <a href="/2026/06/ableton-live-midi-clip.html" data-astro-cid-bmllnxxr>Live의 열일곱 음</a>, 둘째는 <a href="/2026/06/ableton-live-scale-mode.html" data-astro-cid-bmllnxxr>파와 솔 비교</a>, 셋째는 <a href="/2026/05/logic-pro_0129585604.html" data-astro-cid-bmllnxxr>Logic의 질문과 대답</a>입니다. 첫 예제는 마디마다 기준음 하나, 나머지는 화음을 깔았습니다.</p>
+<p data-astro-cid-bmllnxxr>높이와 길이를 비교하기 위해 연주 세기를 일정하게 두고 브라우저에서 소리를 만들었습니다. 직접 화음을 고르려면 <a href="#band" data-astro-cid-bmllnxxr>반주 만들기</a>로 가세요.</p>
 </details>
 </section>
 <section class="bay" id="session" hidden aria-labelledby="session-title">
@@ -524,7 +573,7 @@
 <div class="studio-foot"><button id="quiet">소리 정지</button><label>실습 음량 <input type="range" id="level" min="0" max="100" value="30"></label><span id="sound-status" role="status"></span></div>
 <h2>강의 속 실습 이어 하기</h2><div class="nextlab"><a href="/2026/05/logic-pro-1.html"><small>오디오 · MIDI</small>60초 데모에서 악기가 들어오는 순간 찾기 ↗</a><a href="/2026/06/ableton-live-bass-kick.html"><small>비교 듣기</small>킥과 베이스가 겹칠 때, 길이 바꿔 듣기 ↗</a><a href="/2026/06/sound-basics-phase-changes-sound.html"><small>파형 실습</small>두 파형을 겹쳐서 위상 차이 확인하기 ↗</a><a href="/2026/06/sound-basics-musical-tempo-delay.html"><small>BPM 계산</small>내 곡의 템포에 맞춰 딜레이 시간 구하기 ↗</a><a href="/2026/05/logic-pro-bounce-mp3wav.html"><small>파일 검사</small>내보낸 WAV 파일의 길이와 형식 비교하기 ↗</a><a href="/2026/06/ableton-live-export-audiovideo-wavmp3.html"><small>오디오 비교</small>6초와 8초 WAV에서 잘린 마디 찾기 ↗</a></div>
 </div>
-<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.mF9Db8jy.js"></script>
+<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.DA6twt_V.js"></script>
 </main>
 <footer class="foot"><div class="wrap"><div><a class="logo" href="/"><img src="/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/p/blog-page.html">소개</a><a href="/p/blog-page_31.html">문의</a><a href="/p/blog-page_563.html">개인정보처리방침</a><a href="/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
 <script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
