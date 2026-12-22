@@ -6,7 +6,7 @@
 <link rel="canonical" href="https://dawbear.tech/lab.html">
 <meta property="og:title" content="음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련 | DAWBEAR"><meta property="og:description" content="곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다."><meta property="og:type" content="website"><meta property="og:url" content="https://dawbear.tech/lab.html"><meta property="og:site_name" content="DAWBEAR">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련","url":"https://dawbear.tech/lab.html","image":"https://dawbear.tech/share-home.png","description":"곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다.","inLanguage":"ko-KR"}]}</script>
-<link rel="stylesheet" href="/_astro/lab.DEhdo_4A.css">
+<link rel="stylesheet" href="/_astro/lab.1XF7clcC.css">
 <link rel="stylesheet" href="/_astro/Shell.CH6W2cyY.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
 <header class="mast"><div class="wrap topbar"><a class="logo" href="/"><img src="/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
 <nav aria-label="주 메뉴"><a href="/">홈</a><a href="/p/curriculum.html">전체 강의</a><a href="/lab.html" aria-current="page">실습실</a><a href="/p/blog-page.html">소개</a></nav>
@@ -38,11 +38,20 @@
 <p>박자가 일정하고 코드가 잘 들리는 구간을 고르세요. 파일은 브라우저 안에서만 읽습니다.</p>
 <label for="music-file">내가 사용해도 되는 오디오 · 최대 40 MB</label>
 <input id="music-file" type="file" accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg">
-<label for="offset">분석을 시작할 위치 (초)</label>
-<div class="barline"><input type="number" id="offset" value="0" min="0" step="1"><button id="analyze" class="go">최대 45초 분석</button></div>
 <audio controls preload="metadata" hidden id="monitor"></audio>
-<p class="muted">8초 이상, 10분 이내 파일을 권합니다. 박자 변화가 크면 구간을 나눠 보세요. 드럼만 있는 구간에서는 키를 판단하기 어렵습니다.</p>
+<div id="passage-a" hidden></div>
+<div class="passage-fields">
+<label>시작 위치 (초)<input type="number" id="offset" value="0" min="0" step="1"></label>
+<label>분석 길이<select id="span-seconds"><option value="8">8초</option><option value="16">16초</option><option value="30">30초</option><option value="45" selected>45초</option></select></label>
+<button id="use-playhead">재생 위치 가져오기</button>
+<button id="analyze" class="go">구간 분석</button>
+</div>
+<p class="muted">8초 이상, 10분 이내의 파일을 고르세요. 끝까지 남은 시간이 짧으면 남은 부분만 분석합니다. 드럼이나 한 음만 들리면 키를 정하기 어렵습니다.</p>
 <p role="status" id="analysis-status"></p><div id="estimate"></div>
+<p role="status" id="passage-diff"></p>
+<details><summary>도입과 후렴을 비교하려면?</summary>
+<p>처음 16초를 분석하고 ‘이 구간을 A로 고정’을 누르세요. 후렴으로 이동해 ‘재생 위치 가져오기’를 누르면 그 위치에서 시작합니다. 다시 분석해 두 구간의 박자와 키를 비교하세요. 추정값이 달라도 곧바로 전조라고 볼 수는 없어요. 건반으로 끝 화음을 확인해 보세요.</p>
+<p>재생 위치는 초 단위로 내림합니다. A는 이 화면에서만 유지되고 파일을 다시 고르면 지워집니다.</p></details>
 </section>
 <section class="bay" id="tap">
 <h2>손으로 박자를 세고, 귀로 키 찾기</h2>
@@ -440,7 +449,7 @@
 <div class="studio-foot"><button id="quiet">소리 정지</button><label>실습 음량 <input type="range" id="level" min="0" max="100" value="30"></label><span id="sound-status" role="status"></span></div>
 <h2>강의 속 실습 이어 하기</h2><div class="nextlab"><a href="/2026/05/logic-pro-1.html"><small>오디오 · MIDI</small>60초 데모에서 악기가 들어오는 순간 찾기 ↗</a><a href="/2026/06/ableton-live-bass-kick.html"><small>비교 듣기</small>킥과 베이스가 겹칠 때, 길이 바꿔 듣기 ↗</a><a href="/2026/06/sound-basics-phase-changes-sound.html"><small>파형 실습</small>두 파형을 겹쳐서 위상 차이 확인하기 ↗</a><a href="/2026/06/sound-basics-musical-tempo-delay.html"><small>BPM 계산</small>내 곡의 템포에 맞춰 딜레이 시간 구하기 ↗</a><a href="/2026/05/logic-pro-bounce-mp3wav.html"><small>파일 검사</small>내보낸 WAV 파일의 길이와 형식 비교하기 ↗</a><a href="/2026/06/ableton-live-export-audiovideo-wavmp3.html"><small>오디오 비교</small>6초와 8초 WAV에서 잘린 마디 찾기 ↗</a></div>
 </div>
-<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.ROZkiM3Q.js"></script>
+<script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.DfKl0PHq.js"></script>
 </main>
 <footer class="foot"><div class="wrap"><div><a class="logo" href="/"><img src="/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/p/blog-page.html">소개</a><a href="/p/blog-page_31.html">문의</a><a href="/p/blog-page_563.html">개인정보처리방침</a><a href="/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
 <script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
