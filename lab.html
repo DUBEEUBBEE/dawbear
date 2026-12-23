@@ -7,7 +7,7 @@
 <meta property="og:title" content="음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련 | DAWBEAR"><meta property="og:description" content="곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다."><meta property="og:type" content="website"><meta property="og:url" content="https://dawbear.tech/lab.html"><meta property="og:site_name" content="DAWBEAR">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"음악 실습실 · 곡 키와 BPM 찾기, 듣기 훈련","url":"https://dawbear.tech/lab.html","image":"https://dawbear.tech/share-home.png","description":"곡명이나 유튜브 링크로 키와 BPM 후보를 찾고 내 오디오를 직접 분석하세요. 탭 템포와 기준음으로 확인하고 음정과 리듬을 익히고 네 마디 반주를 MIDI로 저장할 수 있습니다.","inLanguage":"ko-KR"}]}</script>
 <link rel="stylesheet" href="/_astro/lab.B4rIjreO.css">
-<link rel="stylesheet" href="/_astro/Shell.CH6W2cyY.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<link rel="stylesheet" href="/_astro/Shell.CH6W2cyY.css"><link rel="stylesheet" href="/lab-navigation.css"></head><body id="top"><a class="skip" href="#main">본문 바로가기</a>
 <header class="mast"><div class="wrap topbar"><a class="logo" href="/"><img src="/bear.svg" width="39" height="36" alt="">DAWBEAR</a>
 <nav aria-label="주 메뉴"><a href="/">홈</a><a href="/p/curriculum.html">전체 강의</a><a href="/lab.html" aria-current="page">실습실</a><a href="/p/blog-page.html">소개</a></nav>
 <div class="actions"><form action="/search.html" role="search"><button aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-2.2 5.3L21 21"></path></svg></button><input type="search" id="topq" name="q" placeholder="강의 검색" aria-label="강의 검색"><kbd>/</kbd></form><a class="library" href="/saved.html" aria-label="저장한 강의"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z"></path></svg></a></div>
@@ -15,9 +15,8 @@
 <main id="main" class="wrap">
 <div class="studio">
 <header><a href="/">DAWBEAR</a>　/　실습실<h1>곡을 찾고 소리로 익히는 음악 실습실</h1>
-<p>좋아하는 노래의 키와 템포를 찾거나, 같은 소리에 효과를 걸기 전과 후를 들어 보세요.</p></header>
-<nav class="modes" aria-label="실습 고르기">
-<a href="#song">곡 찾기</a><a href="#file">파일 분석</a><a href="#tap">탭 템포와 건반</a><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#stereo">좌우와 모노</a><a href="#limit">리미터</a><a href="#phrase">멜로디</a><a href="#session">클립 연주</a><a href="#comp">테이크 잇기</a><a href="#form32">후렴의 시작</a><a href="#beat64">드럼 64칸</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a><a href="#band">반주 만들기</a></nav>
+<p>곡의 키와 BPM을 찾고, 오디오 파일을 분석하거나 탭 템포와 건반으로 직접 확인해 보세요. 강의 속 비교 듣기와 작곡 실습은 별도 메뉴에서 열 수 있어요.</p></header>
+<nav class="modes lab-modes" aria-label="실습 도구 고르기"><div class="lab-main-tools" aria-label="핵심 도구"><a href="#song"><strong>곡 찾기</strong><small>곡명이나 YouTube 링크</small></a><a href="#file"><strong>파일 분석</strong><small>내 오디오의 키와 BPM</small></a><a href="#tap"><strong>탭 템포 · 건반</strong><small>박자와 기준음 직접 확인</small></a></div><details class="lab-extra-tools" id="lab-extra-tools"><summary><span><strong>강의 실습</strong><small id="lab-extra-status">12개 추가 실습</small></span><span class="lab-chevron" aria-hidden="true">⌄</span></summary><div class="lab-extra-menu"><div class="lab-menu-group"><p>듣기 · 음향</p><a href="#ear">듣기 훈련</a><a href="#desk">소리 비교</a><a href="#stereo">좌우와 모노</a><a href="#limit">리미터</a></div><div class="lab-menu-group"><p>작곡 · 편곡</p><a href="#phrase">멜로디</a><a href="#session">클립 연주</a><a href="#form32">후렴의 시작</a><a href="#beat64">드럼 64칸</a><a href="#band">반주 만들기</a></div><div class="lab-menu-group"><p>녹음 · 편집</p><a href="#comp">테이크 잇기</a><a href="#routing">녹음 연결</a><a href="#bounce">바운스 길이</a></div></div></details></nav>
 <noscript>소리를 만들고 곡을 찾으려면 브라우저에서 JavaScript를 켜 주세요. 아래 강의는 바로 읽을 수 있습니다.</noscript>
 <section class="bay" id="song">
 <h2>곡의 키와 BPM 찾기</h2>
@@ -574,6 +573,6 @@
 <h2>강의 속 실습 이어 하기</h2><div class="nextlab"><a href="/2026/05/logic-pro-1.html"><small>오디오 · MIDI</small>60초 데모에서 악기가 들어오는 순간 찾기 ↗</a><a href="/2026/06/ableton-live-bass-kick.html"><small>비교 듣기</small>킥과 베이스가 겹칠 때, 길이 바꿔 듣기 ↗</a><a href="/2026/06/sound-basics-phase-changes-sound.html"><small>파형 실습</small>두 파형을 겹쳐서 위상 차이 확인하기 ↗</a><a href="/2026/06/sound-basics-musical-tempo-delay.html"><small>BPM 계산</small>내 곡의 템포에 맞춰 딜레이 시간 구하기 ↗</a><a href="/2026/05/logic-pro-bounce-mp3wav.html"><small>파일 검사</small>내보낸 WAV 파일의 길이와 형식 비교하기 ↗</a><a href="/2026/06/ableton-live-export-audiovideo-wavmp3.html"><small>오디오 비교</small>6초와 8초 WAV에서 잘린 마디 찾기 ↗</a></div>
 </div>
 <script type="module" src="/_astro/lab.astro_astro_type_script_index_0_lang.DA6twt_V.js"></script>
-</main>
+<script type="module" src="/lab-navigation.js"></script></main>
 <footer class="foot"><div class="wrap"><div><a class="logo" href="/"><img src="/bear.svg" width="31" height="28" alt="">DAWBEAR</a><small>© DAWBEAR · 작곡하는 곰돌이</small></div><nav aria-label="사이트 안내"><a href="/p/blog-page.html">소개</a><a href="/p/blog-page_31.html">문의</a><a href="/p/blog-page_563.html">개인정보처리방침</a><a href="/p/blog-page_48.html">면책 및 저작권</a></nav></div></footer>
 <script type="module">document.addEventListener(`keydown`,e=>{if(e.key===`/`&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){let t=document.querySelector(`#topq`);t?.offsetWidth&&(e.preventDefault(),t.focus())}});</script></body></html>
