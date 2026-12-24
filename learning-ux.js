@@ -13,7 +13,9 @@
       const query=norm(q.value);
       list.replaceChildren();
       if(!query){count.textContent=items.length+'개 강의 · 제목이나 강의 번호를 입력하세요.';return;}
-      const matches=items.filter(item=>norm(item.code+' '+item.title).includes(query));
+      const aliases = {'바운스':'bounce','익스포트':'export','클립게인':'clipgain','게이트':'gate','워프':'warp','컴프레서':'compressor','리버브':'reverb','딜레이':'delay','리미터':'limiter','퀀타이즈':'quantize','오토메이션':'automation','피아노롤':'pianoroll','플렉스':'flex','샘플러':'sampler'};
+      const variants=[query,aliases[query]].filter(Boolean);
+      const matches=items.filter(item=>variants.some(term=>norm(item.code+' '+item.title).includes(term)));
       count.textContent=matches.length ? matches.length+'개 강의'+(matches.length>30?' · 처음 30개 표시':'') : '일치하는 제목이 없습니다. 아래 요약·본문 검색을 이용해 보세요.';
       for(const item of matches.slice(0,30)){
         const li=document.createElement('li'),a=document.createElement('a');
