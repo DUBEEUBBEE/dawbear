@@ -1,354 +1,1419 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://dawbear.tech/</loc></url>
-<url><loc>https://dawbear.tech/lab.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-complete-review-roadmap.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-home-studio-self-checklist.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-reference-track-analysis.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-masking-listening-practice.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-reverb-length-listening.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-compressor-listening.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-frequency-band-ear-training.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-audio-terms-30.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-car-earbuds-translation.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-headphones-vs-speakers.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-room-low-end-buildup-check.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-harsh-sound-check.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-muddy-mix-check.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-thin-recording-check.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-phase-cancellation-check.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-cable-noise-check.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-ground-loop-causes.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-hum-vs-buzz-noise.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-final-file-export-checklist.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-stereo-imager-cautions.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-normalize-vs-loudness.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-limiter-loudness-cautions.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-mastering-compression.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-mastering-eq-vs-mixing-eq.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-before-mastering-mix-check.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-what-mastering-does.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-final-mix-checklist.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-muddy-midrange-check.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-solid-drums-basic-order.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-vocal-forward-basic-order.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-low-end-mix-translation.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-reference-track-comparison.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-automation-when-needed.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-bus-group-tracks.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-front-back-depth-order.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-panning-left-right-space.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-volume-balance-half-mix.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-where-to-start-mixing.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-session-organization-file.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-live-recording-overdubbing.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-room-noise-recording-habits.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-take-management-comping.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-recording-too-loud-clipping.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-recording-too-quiet.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-vocal-recording-level.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-recording-checklist.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-send-reverb-delay.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-spatial-effects-depth.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-chorus-flanger-phaser.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-musical-tempo-delay.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-slapback-doubling.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-delay-time-feedback.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-too-much-reverb-pushes-back.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-predelay-decay.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-room-hall-plate-reverb.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-reverb-delay-difference.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-noise-reduction-caution.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-gate-expander-basics.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-limiter-compressor.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-sidechain-compression.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-parallel-compression-why.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-bass-compression-basics.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-drum-compression-basics.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-vocal-compression-basics.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-makeup-gain-gain-reduction.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-attack-release.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-threshold-ratio.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-why-use-compressor.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-eq-before-after-comparison.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-de-esser-sibilance-basics.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-when-to-use-dynamic-eq.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-too-much-drum-eq.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-kick-bass-eq.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-vocal-eq-starting-order.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-eq-masking-order.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-find-resonance-frequency.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-cut-before-boost.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-bell-shelf-q.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-high-low-pass-filter.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-why-use-eq.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-multi-miking-common.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-room-mic-ambience.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-ab-xy-ortf-stereo-miking.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-overhead-microphones-role.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-snare-drum-mic-placement.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-kick-drum-mic-placement.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-piano-recording-challenges.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-bass-di-amp-recording.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-electric-guitar-amp-mic.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-acoustic-guitar-mic.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-vocal-mic-placement.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-hear-comb-filtering.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-3-to-1-rule.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-two-mic-phase-problems.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-pop-filter-shock-mount.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-microphone-distance-angle.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-proximity-effect-bass.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-off-axis-coloration.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-bidirectional-figure8.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-supercardioid-hypercardioid.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-cardioid-microphone.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-omnidirectional-microphone.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-microphone-polar-patterns.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-home-recording-microphone.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-microphone-transient.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-microphone-frequency.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-microphone-sensitivity.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-mic-high-pass-filter-pad.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-phantom-power-48v.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-ribbon-microphone-sound.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-dynamic-vs-condenser-mics.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-how-microphones-work.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-export-settings.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-recording-file-settings.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-wav-aiff-mp3.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-buffer-size-latency.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-quantization-dithering.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-bit-depth.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-sample-rate.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-analog-digital-audio.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-patchbay-signal-routing.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-xlr-trs-ts-rca-connectors.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-balanced-unbalanced-cables.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-when-use-di-box.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-mic-line-instrument-input.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-gain-volume-fader.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-why-microphone-preamp.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-mic-to-computer-signal.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-audio-interface.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-cue-mix-performer.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-reference-track.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-monitor-volume-too-loud.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-headphone-speaker-mixing.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-desk-wall-bass.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-speaker-placement-triangle.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-nearfield-monitor-home.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-monitor-speaker-role.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-home-studio-room-priorities.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-soundproofing-absorption.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-absorption-diffusion.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-standing-waves-room-modes.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-small-room-bass-buildup.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-flutter-slapback-echo.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-live-dead-room.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-reverb-time-blur.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-critical-distance-mic.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-free-diffuse-field.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-distance-attenuation.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-direct-early-reverb.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-room-acoustics.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-frequency-ear-training.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-spectrum-analyzer.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-synth-pad-mix-blur.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-snare-hihat-cymbal.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-guitar-piano-overlap.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-vocal-frequency-range.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-kick-bass-frequency.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-sub-bass-vs-bass.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-low-mid-high-frequency.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-octave-frequency-bands.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-masking-frequency-overlap.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-equal-loudness-low-volume.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-loudness-perceived-volume.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-clipping.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-headroom.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-dynamic-range.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-mic-line-instrument-levels.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-dbfs-dbu-dbv-db-spl.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-decibel-log-scale.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-volume-level-decibel.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-dynamic-envelope-attack.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-polarity-vs-phase.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-phase-changes-sound.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-period-wavelength.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-frequency-spectrum-ear.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-timbre-instruments.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-fundamental-harmonics.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-frequency-pitch.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-amplitude-loudness.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/sound-basics-what-is-sound.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-locator-arrangement-loop.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-session-view.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_01347827212.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_01748409146.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-1-clip-arrangement.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_01612401819.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_01464422539.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-export-audiovideo-wavmp3.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-headroom.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-limiter.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_01503390740.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-performance-follow-action.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-splice-browser.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-stem-separation.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-warp-slice-simpler.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_0328567768.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-automation.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-delay-echo.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-reverb.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-return-track-send.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-group-track-rack.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-bass-kick.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-eq-compressor-de-essing.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-glue-compressor-drum-bus.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-compressor.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-eq.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-eq-eight.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-gain-staging.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-pan-utility.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_01473125640.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_0369068318.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-gate-clip-gain.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-transpose-detune.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-warp-mode-beats-tones.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-warp.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-automation-clip-envelope.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-grid-snap.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-fade-crossfade.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_01178813227.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-samples-current-project.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_0397402851.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-ampeffect.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-comping.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_01829013560.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-audio-track.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_0505174003.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_02027688328.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_0352186585.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-automation-clip.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-duplicate-consolidate-clip.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-arrangement-view.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-session-view-arrangement_01975165510.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-session-view-scene.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-edm.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-8-clip-scene.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-12-midi-tools-generate.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-simpler.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-pad-strings.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-midi-clip.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live_01644473257.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-chord-scale-midi-effect.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-scale-mode.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-4-8.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-drum-rack.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-velocity-chance-midi.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-quantize-midi.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-midi-clip-note-editor.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-instrument-preset.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-10.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-clip-view-device-view.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-browser-collections-tags.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-control-bar-transport.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-20.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-set-collect-all-and-save.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-bpm-keyscale.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-track-clip-scene-ableton.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-live-set.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-audiomidi.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live-session-view-arrangement.html</loc></url>
-<url><loc>https://dawbear.tech/2026/06/ableton-live.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_096658985.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01321829667.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-1.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0456490164.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0795422897.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-automation_0250096193.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01812449725.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01428281307.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0296974631.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-compressor-threshold-ratio.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-eq.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-marquee-tool.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-snap-grid.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01259848639.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0819842005.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01468241282.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01797281581.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01607121044.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-4-1.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01593246107.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01660053636.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-marker.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-arrangement-track.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-edm.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-4-8.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-velocity-midi.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-quantize-midi.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0812264603.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-bounce-mp3wav.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-limiter.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-mastering-assistant.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01406287395.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0798963737.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-automation.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_025018839.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-bus-send.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-bass-kick.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-deesser.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-compressor.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-eq-channel-eq.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-gain-staging.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-pan.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0895719765.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0883036472.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-stem.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-stem-splitter.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01801259109.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0167583065.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-flex-pitch.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-flex-time.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_02060521877.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-take-region-audio-files.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-amp-designer.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01692285823.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0850354988.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_02009687707.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01082514807.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0614360630.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-8.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-session-players.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-apple-loops.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0798758859.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_01904844738.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0129585604.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_0690923697.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-chord-track.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-drum-machine-designer-step.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-piano-roll-midi.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_96.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-10.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-library-browser.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-inspector.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-control-bar-lcd.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-20.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_82.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro-bpm.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro_1.html</loc></url>
-<url><loc>https://dawbear.tech/2026/05/logic-pro.html</loc></url>
-<url><loc>https://dawbear.tech/2026/04/logic-pro_01028900592.html</loc></url>
-<url><loc>https://dawbear.tech/2026/04/logic-pro_30.html</loc></url>
-<url><loc>https://dawbear.tech/2026/04/logic-pro.html</loc></url>
-<url><loc>https://dawbear.tech/p/sound-basics.html</loc></url>
-<url><loc>https://dawbear.tech/p/curriculum.html</loc></url>
-<url><loc>https://dawbear.tech/p/ableton-live.html</loc></url>
-<url><loc>https://dawbear.tech/p/blog-page_48.html</loc></url>
-<url><loc>https://dawbear.tech/p/blog-page_563.html</loc></url>
-<url><loc>https://dawbear.tech/p/blog-page_31.html</loc></url>
-<url><loc>https://dawbear.tech/p/blog-page.html</loc></url>
-<url><loc>https://dawbear.tech/p/logic-pro.html</loc></url>
+  <url>
+    <loc>https://dawbear.tech/</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/lab.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-complete-review-roadmap.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-home-studio-self-checklist.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-reference-track-analysis.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-masking-listening-practice.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-reverb-length-listening.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-compressor-listening.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-frequency-band-ear-training.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-audio-terms-30.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-car-earbuds-translation.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-headphones-vs-speakers.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-room-low-end-buildup-check.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-harsh-sound-check.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-muddy-mix-check.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-thin-recording-check.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-phase-cancellation-check.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-cable-noise-check.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-ground-loop-causes.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-hum-vs-buzz-noise.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-final-file-export-checklist.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-stereo-imager-cautions.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-normalize-vs-loudness.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-limiter-loudness-cautions.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-mastering-compression.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-mastering-eq-vs-mixing-eq.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-before-mastering-mix-check.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-what-mastering-does.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-final-mix-checklist.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-muddy-midrange-check.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-solid-drums-basic-order.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-vocal-forward-basic-order.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-low-end-mix-translation.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-reference-track-comparison.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-automation-when-needed.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-bus-group-tracks.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-front-back-depth-order.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-panning-left-right-space.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-volume-balance-half-mix.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-where-to-start-mixing.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-session-organization-file.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-live-recording-overdubbing.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-room-noise-recording-habits.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-take-management-comping.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-recording-too-loud-clipping.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-recording-too-quiet.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-vocal-recording-level.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-recording-checklist.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-send-reverb-delay.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-spatial-effects-depth.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-chorus-flanger-phaser.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-musical-tempo-delay.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-slapback-doubling.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-delay-time-feedback.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-too-much-reverb-pushes-back.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-predelay-decay.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-room-hall-plate-reverb.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-reverb-delay-difference.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-noise-reduction-caution.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-gate-expander-basics.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-limiter-compressor.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-sidechain-compression.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-parallel-compression-why.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-bass-compression-basics.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-drum-compression-basics.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-vocal-compression-basics.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-makeup-gain-gain-reduction.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-attack-release.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-threshold-ratio.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-why-use-compressor.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-eq-before-after-comparison.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-de-esser-sibilance-basics.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-when-to-use-dynamic-eq.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-too-much-drum-eq.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-kick-bass-eq.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-vocal-eq-starting-order.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-eq-masking-order.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-find-resonance-frequency.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-cut-before-boost.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-bell-shelf-q.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-high-low-pass-filter.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-why-use-eq.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-multi-miking-common.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-room-mic-ambience.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-ab-xy-ortf-stereo-miking.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-overhead-microphones-role.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-snare-drum-mic-placement.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-kick-drum-mic-placement.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-piano-recording-challenges.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-bass-di-amp-recording.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-electric-guitar-amp-mic.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-acoustic-guitar-mic.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-vocal-mic-placement.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-hear-comb-filtering.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-3-to-1-rule.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-two-mic-phase-problems.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-pop-filter-shock-mount.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-microphone-distance-angle.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-proximity-effect-bass.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-off-axis-coloration.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-bidirectional-figure8.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-supercardioid-hypercardioid.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-cardioid-microphone.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-omnidirectional-microphone.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-microphone-polar-patterns.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-home-recording-microphone.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-microphone-transient.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-microphone-frequency.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-microphone-sensitivity.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-mic-high-pass-filter-pad.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-phantom-power-48v.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-ribbon-microphone-sound.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-dynamic-vs-condenser-mics.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-how-microphones-work.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-export-settings.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-recording-file-settings.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-wav-aiff-mp3.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-buffer-size-latency.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-quantization-dithering.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-bit-depth.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-sample-rate.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-analog-digital-audio.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-patchbay-signal-routing.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-xlr-trs-ts-rca-connectors.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-balanced-unbalanced-cables.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-when-use-di-box.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-mic-line-instrument-input.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-gain-volume-fader.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-why-microphone-preamp.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-mic-to-computer-signal.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-audio-interface.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-cue-mix-performer.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-reference-track.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-monitor-volume-too-loud.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-headphone-speaker-mixing.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-desk-wall-bass.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-speaker-placement-triangle.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-nearfield-monitor-home.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-monitor-speaker-role.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-home-studio-room-priorities.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-soundproofing-absorption.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-absorption-diffusion.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-standing-waves-room-modes.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-small-room-bass-buildup.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-flutter-slapback-echo.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-live-dead-room.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-reverb-time-blur.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-critical-distance-mic.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-free-diffuse-field.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-distance-attenuation.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-direct-early-reverb.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-room-acoustics.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-frequency-ear-training.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-spectrum-analyzer.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-synth-pad-mix-blur.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-snare-hihat-cymbal.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-guitar-piano-overlap.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-vocal-frequency-range.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-kick-bass-frequency.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-sub-bass-vs-bass.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-low-mid-high-frequency.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-octave-frequency-bands.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-masking-frequency-overlap.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-equal-loudness-low-volume.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-loudness-perceived-volume.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-clipping.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-headroom.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-dynamic-range.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-mic-line-instrument-levels.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-dbfs-dbu-dbv-db-spl.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-decibel-log-scale.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-volume-level-decibel.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-dynamic-envelope-attack.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-polarity-vs-phase.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-phase-changes-sound.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-period-wavelength.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-frequency-spectrum-ear.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-timbre-instruments.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-fundamental-harmonics.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-frequency-pitch.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-amplitude-loudness.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/sound-basics-what-is-sound.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-locator-arrangement-loop.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-session-view.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_01347827212.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_01748409146.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-1-clip-arrangement.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_01612401819.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_01464422539.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-export-audiovideo-wavmp3.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-headroom.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-limiter.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_01503390740.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-performance-follow-action.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-splice-browser.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-stem-separation.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-warp-slice-simpler.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_0328567768.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-automation.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-delay-echo.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-reverb.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-return-track-send.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-group-track-rack.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-bass-kick.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-eq-compressor-de-essing.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-glue-compressor-drum-bus.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-compressor.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-eq.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-eq-eight.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-gain-staging.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-pan-utility.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_01473125640.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_0369068318.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-gate-clip-gain.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-transpose-detune.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-warp-mode-beats-tones.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-warp.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-automation-clip-envelope.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-grid-snap.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-fade-crossfade.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_01178813227.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-samples-current-project.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_0397402851.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-ampeffect.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-comping.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_01829013560.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-audio-track.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_0505174003.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_02027688328.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_0352186585.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-automation-clip.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-duplicate-consolidate-clip.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-arrangement-view.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-session-view-arrangement_01975165510.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-session-view-scene.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-edm.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-8-clip-scene.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-12-midi-tools-generate.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-simpler.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-pad-strings.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-midi-clip.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live_01644473257.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-chord-scale-midi-effect.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-scale-mode.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-4-8.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-drum-rack.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-velocity-chance-midi.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-quantize-midi.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-midi-clip-note-editor.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-instrument-preset.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-10.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-clip-view-device-view.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-browser-collections-tags.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-control-bar-transport.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-20.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-set-collect-all-and-save.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-bpm-keyscale.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-track-clip-scene-ableton.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-live-set.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-audiomidi.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live-session-view-arrangement.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/06/ableton-live.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_096658985.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01321829667.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-1.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0456490164.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0795422897.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-automation_0250096193.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01812449725.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01428281307.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0296974631.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-compressor-threshold-ratio.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-eq.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-marquee-tool.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-snap-grid.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01259848639.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0819842005.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01468241282.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01797281581.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01607121044.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-4-1.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01593246107.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01660053636.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-marker.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-arrangement-track.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-edm.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-4-8.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-velocity-midi.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-quantize-midi.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0812264603.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-bounce-mp3wav.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-limiter.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-mastering-assistant.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01406287395.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0798963737.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-automation.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_025018839.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-bus-send.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-bass-kick.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-deesser.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-compressor.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-eq-channel-eq.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-gain-staging.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-pan.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0895719765.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0883036472.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-stem.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-stem-splitter.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01801259109.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0167583065.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-flex-pitch.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-flex-time.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_02060521877.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-take-region-audio-files.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-amp-designer.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01692285823.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0850354988.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_02009687707.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01082514807.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0614360630.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-8.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-session-players.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-apple-loops.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0798758859.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_01904844738.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0129585604.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_0690923697.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-chord-track.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-drum-machine-designer-step.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-piano-roll-midi.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_96.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-10.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-library-browser.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-inspector.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-control-bar-lcd.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-20.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_82.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro-bpm.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro_1.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/05/logic-pro.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/04/logic-pro_01028900592.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/04/logic-pro_30.html</loc>
+    <lastmod>2026-12-25T00:37:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/2026/04/logic-pro.html</loc>
+    <lastmod>2026-12-24T04:25:04+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/p/sound-basics.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/p/curriculum.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/p/ableton-live.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/p/blog-page_48.html</loc>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/p/blog-page_563.html</loc>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/p/blog-page_31.html</loc>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/p/blog-page.html</loc>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/p/logic-pro.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/tools/bpm-key.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/tools/audio-analysis.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/tools/tap-tempo.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://dawbear.tech/tools/online-piano.html</loc>
+    <lastmod>2026-12-25T03:02:20+09:00</lastmod>
+  </url>
 </urlset>
