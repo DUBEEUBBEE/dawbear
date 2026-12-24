@@ -72,3 +72,15 @@
  .desk .tempo button{min-height:28px;min-width:28px;touch-action:manipulation}
  .desk .dial{min-height:32px;min-width:32px}
 }
+
+/* Keep the hero, navigation and primary tool available immediately. Reserve space for offscreen sections. */
+@supports (content-visibility:auto) {
+  main > .homeblock {content-visibility:auto;contain-intrinsic-size:auto 320px}
+  main > .homeblock#lab {contain-intrinsic-size:auto 560px}
+  main > .swing {content-visibility:auto;contain-intrinsic-size:auto 300px}
+  @media(max-width:690px){
+    main > .homeblock {contain-intrinsic-size:auto 620px}
+    main > .homeblock#lab {contain-intrinsic-size:auto 750px}
+    main > .swing {contain-intrinsic-size:auto 440px}
+  }
+}

@@ -58,8 +58,8 @@
     monitor.addEventListener('loadedmetadata',update);monitor.addEventListener('emptied',update);file.addEventListener('change',update);update();
   }
   // Give wide, scrollable tables a discoverable keyboard focus without rewriting the table.
-  function markTables(){
-    document.querySelectorAll('.reader .copy .dawbear-table-wrap').forEach(w=>{
+  function markTables(tables){
+    tables.forEach(w=>{
       if(w.scrollWidth>w.clientWidth+2){
         w.setAttribute('tabindex','0');
         if(!w.hasAttribute('role'))w.setAttribute('role','region');
@@ -72,5 +72,25 @@
       }
     });
   }
-  markTables();window.addEventListener('resize',markTables,{passive:true});window.addEventListener('load',markTables,{once:true});
+  const tables=[...document.querySelectorAll('.reader .copy .dawbear-table-wrap')];
+  if(tables.length){
+    let pending=0;
+    const nearby=new Set();
+    function schedule(){
+      if(!pending)pending=requestAnimationFrame(()=>{pending=0;markTables(nearby)});
+    }
+    if('IntersectionObserver' in window){
+      const observer=new IntersectionObserver(entries=>{
+        for(const entry of entries){
+          if(entry.isIntersecting)nearby.add(entry.target);
+          else nearby.delete(entry.target);
+        }
+        schedule();
+      },{rootMargin:'360px 0px'});
+      tables.forEach(w=>observer.observe(w));
+    }else{tables.forEach(w=>nearby.add(w));schedule()}
+    window.addEventListener('resize',schedule,{passive:true});
+    window.addEventListener('load',schedule,{once:true});
+    document.fonts?.ready.then(schedule);
+  }
 })();
