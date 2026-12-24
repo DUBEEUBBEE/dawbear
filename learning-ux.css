@@ -1,0 +1,74 @@
+/* Shared accessibility and narrow-screen reading controls. */
+:root { --learn-accent:#9a421f; --learn-edge:#dedbd5; --learn-paper:#f6f4ef; }
+[hidden]{display:none!important}
+:where(a,button,input,select,textarea,summary):focus-visible {outline:3px solid #ad4b21;outline-offset:3px}
+#main :where(h2,h3,h4,[id]){scroll-margin-top:96px}
+.reader, .reader article, .reader .copy, .reader .head {min-width:0}
+.reader .copy {overflow-wrap:anywhere}
+.reader .copy :where(img,video,iframe,canvas,audio,svg){max-width:100%}
+.reader .copy pre {max-width:100%;overflow:auto}
+.reader .copy .dawbear-table-wrap {max-width:100%;overflow:auto;overscroll-behavior-inline:contain}
+.reader .copy :where(td,th){overflow-wrap:break-word}
+.reader .copy :where(table):not([data-stack]){max-width:100%}
+.reader .head .by{flex-wrap:wrap}
+.reader .smalltoc summary,.reader .smalltoc a,.reader .head #save{min-height:44px;align-items:center}
+.reader .smalltoc a{display:flex;padding-block:8px}
+.reader .toc nav a{overflow-wrap:anywhere}
+.learn-search{margin:18px 0 12px;max-width:520px}
+.learn-search label,.learn-hub-find label{display:block;font-weight:720;margin-bottom:6px}
+.learn-search>div,.learn-hub-find>div{display:flex;gap:8px}
+.learn-search input,.learn-hub-find input{border:1px solid #9b9993;border-radius:10px;padding:10px 12px;width:100%;min-width:0;min-height:44px;background:#fff;color:#232321;font:inherit}
+.learn-search button,.learn-hub-find button{border-radius:10px;min-height:44px;padding:8px 16px;white-space:nowrap;background:#232321;color:white}
+.learn-examples{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}
+.learn-examples a,.learn-hub-find>a{display:inline-flex;align-items:center;min-height:44px;border-radius:10px;padding:8px 12px;background:var(--learn-paper);border:1px solid var(--learn-edge);color:var(--learn-accent);font-weight:650;text-decoration:none}
+.learn-hub-find{margin:20px 0;padding:16px;border:1px solid var(--learn-edge);border-radius:14px;background:#fff}
+#learn-hub-count{margin:10px 0;color:#56534d;font-size:.92rem}
+#learn-hub-results{list-style:none;margin:0 0 10px;padding:0;max-height:390px;overflow:auto}
+#learn-hub-results li{margin:0;border-top:1px solid var(--learn-edge)}
+#learn-hub-results a{min-height:44px;display:flex;align-items:center;padding:10px 4px;line-height:1.5;font-weight:650}
+.learn-file-state,.learn-empty{border:1px solid var(--learn-edge);border-radius:12px;padding:12px;background:var(--learn-paper);margin:12px 0}
+.learn-file-state strong{display:block;margin-bottom:4px}
+.learn-file-state span{display:block;color:#57544f}
+.learn-path{font-size:.94rem;margin:8px 0}
+.learn-path a{font-weight:700;text-decoration:underline}
+.lookup-info{margin:10px 0}
+.lookup-info summary{min-height:44px;cursor:pointer;display:list-item;padding-block:10px}
+#song #matches,#file #estimate{overflow-wrap:anywhere}
+.studio :where(button,input:not([type=checkbox]),select){min-height:44px}
+.studio input[type=checkbox]{width:20px;height:20px;accent-color:var(--learn-accent)}
+.studio .direct-audio-rights{min-height:44px;align-items:center}
+.finder .filters button,.finder #more,.finder #query button,#results .found button{min-height:44px!important}
+.finder #results .found a{overflow-wrap:anywhere}
+@media(max-width:620px){
+ .reader .copy{font-size:16px;line-height:1.75}
+ .reader .copy :where(h2,h3){line-height:1.4}
+ .reader .copy :where(figure){margin-inline:0}
+ .reader .copy :where(.dbx-grid,.dbx-route-grid){grid-template-columns:minmax(0,1fr)}
+ .reader .copy .dbx-row{min-height:48px;align-items:start}
+ .reader .copy .dbx-tt{min-width:0;overflow-wrap:anywhere}
+ .reader .copy .dbx-module-head{min-height:44px}
+ .reader .copy .dbx-card{min-width:0}
+ .learn-hub-find{padding:12px}
+ .learn-hub-find button{padding-inline:10px}
+ .finder #results .found{gap:8px}
+ .finder #results .found strong{font-size:17px}
+ .studio .passage-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .studio .passage-fields>*{min-width:0}
+ .studio .passage-fields button{white-space:normal}
+ .studio .barline input{min-width:0;width:100%}
+ .studio .barline button{flex-shrink:0}
+ .studio .examples button{min-height:44px;white-space:normal}
+ .mast .actions button,.mast .library{min-width:44px;min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.learn-search *,.learn-hub-find *{transition:none!important}}
+
+/* Keep the original eight-column instrument; improve narrow touch surfaces without changing its pattern. */
+.learn-file-state[data-state="loading"],.learn-file-state[data-state="running"]{border-color:#ba835d;background:#fff4e9}
+.learn-file-state[data-state="ready"]{border-color:#918771;background:#f8f6ef}
+.learn-file-state[data-state="result"]{border-color:#72967c;background:#f1f7ef}
+.reader .copy .dawbear-table-wrap[data-scrollable="true"]::before{content:"옆으로 밀어 표 전체 보기";position:sticky;left:0;display:block;font-size:12px;line-height:1.4;color:#57544f;padding:6px 0}
+@media(max-width:620px){
+ .desk .seq .pad{min-height:28px;touch-action:manipulation}
+ .desk .tempo button{min-height:28px;min-width:28px;touch-action:manipulation}
+ .desk .dial{min-height:32px;min-width:32px}
+}
